@@ -56,240 +56,346 @@
   font-style: normal;
 }
 
+@theme {
+  /* Base Colors */
+  --color-primary: #333333; /* Dark Gray */
+  --color-secondary: #FFFFFF; /* White */
+  --color-accent: #6D7A82; /* Slate Gray */
 
-:root {
-  --link-color: #333333;
-  --contact-btn-color: #ffffff;
-  --intro-text-color: #333333;
-  --heading1-color: #333333;
-  --supporting-text-color: #333333;
-  --cta-btn-color: #333333;
-  --hero-card-text-color: #6D7A82;
-  --hero-card-name-color: #333333;
-  --hero-card-company-color: #6D7A82;
-  --about-heading-color: #333333;
-  --about-subheading-color: #1D64FF;
-  --about-paragraph-color: #6D7A82;
-  --about-span-color: #333333;
-  --section-title-color: #333333;
-  --footer-headline-color: #333333;
+  /* Specific Colors */
+  --color-blue: #1D64FF; /* Bright Blue */
+  --color-lightGray: #ECECEC; /* Light Gray */
+  --color-offWhite: #F4F4F7; /* Off White */
+  --color-yellow: #F6FF7F; /* Yellow */
+
+  /* Custom Shades of Accent Color (6D7A82) */
+  --color-accent-5: rgba(109, 122, 130, 0.05); /* 5% opacity */
+  --color-accent-20: rgba(109, 122, 130, 0.2); /* 20% opacity */
+  --color-accent-10: rgba(109, 122, 130, 0.1); /* 10% opacity */
+  --color-accent-30: rgba(109, 122, 130, 0.3); /* 30% opacity */
+  --color-accent-70: rgba(109, 122, 130, 0.7); /* 70% opacity */
+
+  /* Custom Shades of White (FFFFFF) */
+  --color-white-50: rgba(255, 255, 255, 0.5); /* 50% opacity */
+  --color-white-5: rgba(255, 255, 255, 0.05); /* 5% opacity */
+  --color-white-10: rgba(255, 255, 255, 0.1); /* 10% opacity */
+  --color-white-20: rgba(255, 255, 255, 0.2); /* 20% opacity */
+
+  /* Custom Shades of Dark Gray (333333) */
+  --color-dark-10: rgba(51, 51, 51, 0.1); /* 10% opacity */
+  --color-dark-30: rgba(51, 51, 51, 0.3); /* 30% opacity */
+
+  /* Light Gray Variants */
+  --color-light-gray-10: rgba(236, 236, 236, 0.1); /* 10% opacity */
+  --color-light-gray-20: rgba(236, 236, 236, 0.2); /* 20% opacity */
+
+  /* Other Dark Colors */
+  --color-dark-29: #292929; /* Very Dark Gray */
+  --color-dark-34: #343434; /* Darker Gray */
+  --color-dark-9b: #9B9B9B; /* Mid-tone Gray */
 }
 
-/* Dark Mode Color */
+:root {
+  /* texts */
+  --link-color: var(--color-primary);
+  --contact-btn-color: var(--color-secondary);
+  --intro-text-color: var(--color-primary);
+  --heading1-color: var(--color-primary);
+  --supporting-text-color: var(--color-primary);
+  --cta-btn-color: var(--color-primary);
+  --hero-card-text-color: var(--color-accent);
+  --hero-card-name-color: var(--color-primary);
+  --hero-card-company-color: var(--color-accent);
+  --about-heading-color: var(--color-primary);
+  --about-subheading-color: var(--color-blue);
+  --about-paragraph-color: var(--color-accent);
+  --about-span-color: var(--color-primary);
+  --section-title-color: var(--color-primary);
+  --footer-headline-color: var(--color-primary);
+  --meet-me-subheadline-color: var(--color-accent);
+  --heading-2-color: var(--color-dark);
+  --heading-2-span-color: var(--color-blue);
+
+  /* background */
+  --link-style: var(--color-accent-10); /* 10% opacity */
+  --contact-btn: var(--color-blue);
+  --navbar: var(--color-secondary);
+  --section: var(--color-offWhite);
+
+  /* border */
+  --border: var(--color-lightGray);
+
+  /* components */
+  --cta-md-secondary: var(--color-accent-10);
+  --cta-md-outline: var(--color-dark-10);
+  --cta-arrow-bg: var(--color-secondary);
+}
+
 body.dark {
-  --link-color: #ffffff;
-  --contact-btn-color: #292929;
-  --intro-text-color: #ffffff;
-  --heading1-color: #ffffff;
-  --supporting-text-color: #ffffff;
-  --cta-btn-color: #292929;
-  --hero-card-text-color: #ffffff;
-  --hero-card-name-color: #ffffff;
-  --hero-card-company-color: #9B9B9B;
-  --about-heading-color: #ffffff;
-  --about-subheading-color: #F6FF7F;
-  --about-paragraph-color: #9B9B9B;
-  --about-span-color: #ffffff;
-  --section-title-color: #ffffff;
-  --footer-headline-color: #F4F4F7;
+  /* texts */
+  --link-color: var(--color-secondary);
+  --contact-btn-color: var(--color-dark-29);
+  --intro-text-color: var(--color-secondary);
+  --heading1-color: var(--color-secondary);
+  --supporting-text-color: var(--color-secondary);
+  --cta-btn-color: var(--color-dark-29);
+  --hero-card-text-color: var(--color-secondary);
+  --hero-card-name-color: var(--color-secondary);
+  --hero-card-company-color: var(--color-dark-9b);
+  --about-heading-color: var(--color-secondary);
+  --about-subheading-color: var(--color-yellow);
+  --about-paragraph-color: var(--color-dark-9b);
+  --about-span-color: var(--color-secondary);
+  --section-title-color: var(--color-secondary);
+  --footer-headline-color: var(--color-offWhite);
+  --meet-me-subheadline-color: var(--color-offWhite);
+  --heading-2-color: var(--color-offWhite);
+  --heading-2-span-color: var(--color-yellow);
+
+  /* background */
+  --link-style: var(--color-white-10); /* 10% opacity */
+  --contact-btn: var(--color-yellow);
+  --navbar: var(--color-dark-34);
+  --section: var(--color-dark-29);
+
+  /* border */
+  --border: var(--color-light-gray-10); /* 10% opacity */
+
+  /* components */
+  --cta-md-secondary: var(--color-offWhite);
+  --cta-md-outline: var(--color-dark-30);
+  --cta-arrow-bg: var(--color-dark-34);
 }
 
 body {
   font-family: "Plus Jakarta Sans", sans-serif;
 }
 
-@theme {
-  /* Base Colors */
-  --primary: #333333; /* Dark Gray */
-  --secondary: #FFFFFF; /* White */
-  --accent: #6D7A82; /* Slate Gray */
+@layer components {
+  /* links and buttons */
+  .text-link {
+    @apply text-[14px] font-semibold leading-[100%] tracking-[-0.02em] uppercase;
+    color: var(--link-color); /* Using the link color variable */
+  }
 
-  /* Specific Colors */
-  --blue: #1D64FF; /* Bright Blue */
-  --lightGray: #ECECEC; /* Light Gray */
-  --offWhite: #F4F4F7; /* Off White */
-  --yellow: #F6FF7F; /* Yellow */
+  .contact-btn {
+    @apply text-[14px] font-semibold leading-[100%] tracking-[-0.02em] uppercase;
+    color: var(--contact-btn-color);
+  }
 
-  /* Custom Shades of Accent Color (6D7A82) */
-  --accent-5: rgba(109, 122, 130, 0.05); /* 5% opacity */
-  --accent-20: rgba(109, 122, 130, 0.2); /* 20% opacity */
-  --accent-10: rgba(109, 122, 130, 0.1); /* 10% opacity */
-  --accent-30: rgba(109, 122, 130, 0.3); /* 30% opacity */
-  --accent-70: rgba(109, 122, 130, 0.7); /* 70% opacity */
+  .btn-cta {
+    @apply text-[16px] font-semibold uppercase tracking-tight;
+    color: var(--cta-btn-color); /* Using the CTA button color variable */
+  }
 
-  /* Custom Shades of White (FFFFFF) */
-  --white-50: rgba(255, 255, 255, 0.5); /* 50% opacity */
-  --white-5: rgba(255, 255, 255, 0.05); /* 5% opacity */
-  --white-10: rgba(255, 255, 255, 0.1); /* 10% opacity */
-  --white-20: rgba(255, 255, 255, 0.2); /* 20% opacity */
+  .btn-filter {
+    @apply text-[16px] font-semibold tracking-[-0.02em];
+    color: var(--cta-btn-color); /* Using the CTA button color variable */
+  }
 
-  /* Custom Shades of Dark Gray (333333) */
-  --dark-10: rgba(51, 51, 51, 0.1); /* 10% opacity */
-  --dark-30: rgba(51, 51, 51, 0.3); /* 30% opacity */
+  /* intro, hero, small text */
+  .text-intro,
+  .text-hero-card {
+    @apply text-[16px] font-medium leading-[150%] tracking-[-0.02em];
+    color: var(--intro-text-color); /* Using the intro text color variable */
+  }
 
-  /* Light Gray Variants */
-  --light-gray-10: rgba(236, 236, 236, 0.1); /* 10% opacity */
-  --light-gray-20: rgba(236, 236, 236, 0.2); /* 20% opacity */
+  .text-hero-name {
+    @apply text-[16px] font-bold leading-[150%] tracking-[-0.02em];
+    color: var(--hero-card-name-color); /* Using the hero card name color variable */
+  }
 
-  /* Other Dark Colors */
-  --dark-29: #292929; /* Very Dark Gray */
-  --dark-34: #343434; /* Darker Gray */
-  --dark-9b: #9B9B9B; /* Mid-tone Gray */
+  .text-hero-company {
+    @apply text-[16px] font-medium leading-[150%] tracking-[-0.02em];
+    color: var(--hero-card-company-color); /* Using the hero card company color variable */
+  }
+
+  .text-small-title {
+    @apply text-[16px] font-bold leading-[120%] tracking-[-0.02em];
+    color: var(--heading1-color); /* Using the heading1 color variable */
+  }
+
+  /* project info and tags */
+  .project-name {
+    @apply text-[20px] font-bold leading-[100%] tracking-[-0.02em];
+    color: var(--heading1-color); /* Using the heading1 color variable */
+  }
+
+  .project-desc {
+    @apply text-[16px] font-bold leading-[150%] tracking-[-0.02em];
+    color: var(--heading1-color); /* Using the heading1 color variable */
+  }
+
+  .project-tag {
+    @apply text-[12px] font-medium leading-[100%] tracking-[-0.02em];
+    color: var(--supporting-text-color); /* Using the supporting text color variable */
+  }
+
+  /* headings and sections */
+  .heading-1,
+  .heading-about {
+    @apply text-[48px] font-semibold leading-[130%] tracking-[-0.02em];
+    color: var(--heading1-color); /* Using the about subheading color variable */
+  }
+
+  .heading-about-bold {
+    @apply text-[48px] font-bold leading-[120%] tracking-[-0.02em];
+    color: var(--heading1-color); /* Using the heading1 color variable */
+  }
+
+  .heading-sub {
+    @apply text-[24px] font-bold leading-[150%] tracking-[-0.02em];
+    color: var(--heading1-color); /* Using the heading1 color variable */
+  }
+
+  .section-title {
+    @apply text-[36px] font-bold leading-[120%] tracking-[-0.02em];
+    color: var(--section-title-color); /* Using the section title color variable */
+  }
+
+  .section-desc {
+    @apply text-[20px] font-semibold leading-[150%] tracking-[-0.02em];
+    color: var(--heading1-color); /* Using the heading1 color variable */
+  }
+
+  /* work experience */
+  .work-position,
+  .text-lg-medium {
+    @apply text-[20px] font-medium leading-[150%] tracking-[-0.02em];
+    color: var(--heading1-color); /* Using the heading1 color variable */
+  }
+
+  .work-company {
+    @apply text-[20px] font-bold leading-[150%] tracking-[-0.02em];
+    color: var(--heading1-color); /* Using the heading1 color variable */
+  }
+
+  .work-description,
+  .text-paragraph {
+    @apply text-[16px] font-medium leading-[180%] tracking-[-0.02em];
+    color: var(--heading1-color); /* Using the heading1 color variable */
+  }
+
+  .work-tags {
+    @apply text-[16px] font-semibold leading-[180%] tracking-[-0.02em];
+    color: var(--heading1-color); /* Using the heading1 color variable */
+  }
+
+  /* about section */
+  .about-paragraph {
+    @apply text-[16px] font-medium leading-[180%] tracking-[-0.02em];
+    color: var(--about-paragraph-color); /* Using the about paragraph color variable */
+  }
+
+  .about-span {
+    @apply text-[16px] font-bold leading-[180%] tracking-[-0.02em];
+    color: var(--about-span-color); /* Using the about span color variable */
+  }
+
+  /* testimonials */
+  .testimonial-name {
+    @apply text-[16px] font-bold leading-[120%] tracking-[-0.02em];
+    color: var(--about-span-color); /* Using the about span color variable */
+  }
+
+  .testimonial-company {
+    @apply text-[14px] font-medium leading-[120%] tracking-[-0.02em];
+    color: var(--about-paragraph-color); /* Using the about paragraph color variable */
+  }
+
+  .testimonial-paragraph {
+    @apply text-[14px] font-medium leading-[180%] tracking-[-0.02em];
+    color: var(--about-paragraph-color); /* Using the about paragraph color variable */
+  }
+
+  .testimonial-span {
+    @apply text-[14px] font-bold leading-[180%] tracking-[-0.02em];
+    color: var(--about-span-color); /* Using the about span color variable */
+  }
+
+  /* footer and socials */
+  .footer-heading {
+    @apply text-[48px] font-extrabold leading-[120%] tracking-[-0.02em];
+    color: var(--footer-headline-color); /* Using the footer headline color variable */
+  }
+
+  .footer-supporting {
+    @apply text-[14px] font-semibold leading-[150%] tracking-[-0.02em];
+    color: var(--footer-headline-color); /* Using the footer headline color variable */
+  }
+
+  .footer-btn {
+    @apply text-[20px] font-semibold uppercase tracking-tight;
+    color: var(--footer-headline-color); /* Using the footer headline color variable */
+  }
+
+  .social-headline {
+    @apply text-[20px] font-semibold leading-[150%] tracking-[-0.02em];
+    color: var(--footer-headline-color); /* Using the footer headline color variable */
+  }
+
+  .meet-me-subheadline {
+    @apply font-bold text-[24px] leading-[120%] tracking-[-0.02em] capitalize;
+    color: var(--meet-me-subheadline-color);
+  }
+
+  .heading-2 {
+    @apply font-bold text-[44px] leading-[120%] tracking-[-0.02em];
+    color: var(--heading-2-color);
+  }
+
+  .heading-2 span {
+    @apply font-bold text-[44px] leading-[120%] tracking-[-0.02em];
+    color: var(--heading-2-span-color);
+  }
+
+  /* styles */
+  .navbar-style {
+    @apply bg-[var(--navbar)] border-[var(--border)] dark:bg-[var(--navbar)] dark:border-[var(--border)];
+  }
+
+  .link-style {
+    @apply px-4 py-2.5 rounded flex flex-col justify-center items-center gap-2.5 bg-[var(--link-style)] dark:bg-[var(--link-style)];
+  }
+
+  .contact-btn-style {
+    @apply px-4 py-2.5 rounded flex flex-col justify-center items-center gap-2.5 bg-[var(--contact-btn)] dark:bg-[var(--contact-btn)];
+  }
+
+  .section-border-style {
+    @apply border-l border-r border-b border-[var(--border)] dark:border-[var(--border)];
+  }
+
+  .section-bg-style {
+    @apply bg-[var(--section)] dark:bg-[var(--section)];
+  }
+
+  .cta-md-primary {
+    @apply bg-gradient-to-b from-[#ffffa9] to-[#f6ff7f] rounded-lg shadow-[0px_16px_48px_0px_rgba(246,255,127,1.00)] outline-1 outline-offset-[-1px] outline-[#edff00];
+  }
+
+  .cta-md-secondary {
+    @apply rounded-lg outline-1 outline-offset-[-1px] bg-[var(--cta-md-secondary)] dark:bg-[var(--cta-md-secondary)] outline-[var(--cta-md-outline)] dark:outline-[var(--cta-md-outline)];
+  }
+  
+  .cta-arrow-bg {
+    @apply bg-[var(--cta-arrow-bg)] dark:bg-[var(--cta-arrow-bg)];
+  }
 }
 
-/* links and buttons */
-.text-link {
-  @apply text-[14px] font-semibold leading-[100%] tracking-[-0.02em];
-  color: var(--link-color); /* Using the link color variable */
+/* embla carousel plugin */
+.embla {
+  width: 100%;
 }
-
-.btn-cta {
-  @apply text-[16px] font-semibold uppercase tracking-tight;
-  color: var(--cta-btn-color); /* Using the CTA button color variable */
+.embla__container {
+  display: flex;
+  justify-content: start;
 }
-
-.btn-filter {
-  @apply text-[16px] font-semibold tracking-[-0.02em];
-  color: var(--cta-btn-color); /* Using the CTA button color variable */
-}
-
-/* intro, hero, small text */
-.text-intro,
-.text-hero-card {
-  @apply text-[16px] font-medium leading-[150%] tracking-[-0.02em];
-  color: var(--intro-text-color); /* Using the intro text color variable */
-}
-
-.text-hero-name {
-  @apply text-[16px] font-bold leading-[150%] tracking-[-0.02em];
-  color: var(--hero-card-name-color); /* Using the hero card name color variable */
-}
-
-.text-hero-company {
-  @apply text-[16px] font-medium leading-[150%] tracking-[-0.02em];
-  color: var(--hero-card-company-color); /* Using the hero card company color variable */
-}
-
-.text-small-title {
-  @apply text-[16px] font-bold leading-[120%] tracking-[-0.02em];
-  color: var(--heading1-color); /* Using the heading1 color variable */
-}
-
-/* project info and tags */
-.project-name {
-  @apply text-[20px] font-bold leading-[100%] tracking-[-0.02em];
-  color: var(--heading1-color); /* Using the heading1 color variable */
-}
-
-.project-desc {
-  @apply text-[16px] font-bold leading-[150%] tracking-[-0.02em];
-  color: var(--heading1-color); /* Using the heading1 color variable */
-}
-
-.project-tag {
-  @apply text-[12px] font-medium leading-[100%] tracking-[-0.02em];
-  color: var(--supporting-text-color); /* Using the supporting text color variable */
-}
-
-/* headings and sections */
-.heading-1,
-.heading-about {
-  @apply text-[48px] font-semibold leading-[130%] tracking-[-0.02em];
-  color: var(--heading1-color); /* Using the about subheading color variable */
-}
-
-.heading-about-bold {
-  @apply text-[48px] font-bold leading-[120%] tracking-[-0.02em];
-  color: var(--heading1-color); /* Using the heading1 color variable */
-}
-
-.heading-sub {
-  @apply text-[24px] font-bold leading-[150%] tracking-[-0.02em];
-  color: var(--heading1-color); /* Using the heading1 color variable */
-}
-
-.section-title {
-  @apply text-[36px] font-bold leading-[120%] tracking-[-0.02em];
-  color: var(--section-title-color); /* Using the section title color variable */
-}
-
-.section-desc {
-  @apply text-[20px] font-semibold leading-[150%] tracking-[-0.02em];
-  color: var(--heading1-color); /* Using the heading1 color variable */
-}
-
-/* work experience */
-.work-position,
-.text-lg-medium {
-  @apply text-[20px] font-medium leading-[150%] tracking-[-0.02em];
-  color: var(--heading1-color); /* Using the heading1 color variable */
-}
-
-.work-company {
-  @apply text-[20px] font-bold leading-[150%] tracking-[-0.02em];
-  color: var(--heading1-color); /* Using the heading1 color variable */
-}
-
-.work-description,
-.text-paragraph {
-  @apply text-[16px] font-medium leading-[180%] tracking-[-0.02em];
-  color: var(--heading1-color); /* Using the heading1 color variable */
-}
-
-.work-tags {
-  @apply text-[16px] font-semibold leading-[180%] tracking-[-0.02em];
-  color: var(--heading1-color); /* Using the heading1 color variable */
-}
-
-/* about section */
-.about-paragraph {
-  @apply text-[16px] font-medium leading-[180%] tracking-[-0.02em];
-  color: var(--about-paragraph-color); /* Using the about paragraph color variable */
-}
-
-.about-span {
-  @apply text-[16px] font-bold leading-[180%] tracking-[-0.02em];
-  color: var(--about-span-color); /* Using the about span color variable */
-}
-
-/* testimonials */
-.testimonial-name {
-  @apply text-[16px] font-bold leading-[120%] tracking-[-0.02em];
-  color: var(--about-span-color); /* Using the about span color variable */
-}
-
-.testimonial-company {
-  @apply text-[14px] font-medium leading-[120%] tracking-[-0.02em];
-  color: var(--about-paragraph-color); /* Using the about paragraph color variable */
-}
-
-.testimonial-paragraph {
-  @apply text-[14px] font-medium leading-[180%] tracking-[-0.02em];
-  color: var(--about-paragraph-color); /* Using the about paragraph color variable */
-}
-
-.testimonial-span {
-  @apply text-[14px] font-bold leading-[180%] tracking-[-0.02em];
-  color: var(--about-span-color); /* Using the about span color variable */
-}
-
-/* footer and socials */
-.footer-heading {
-  @apply text-[48px] font-extrabold leading-[120%] tracking-[-0.02em];
-  color: var(--footer-headline-color); /* Using the footer headline color variable */
-}
-
-.footer-supporting {
-  @apply text-[14px] font-semibold leading-[150%] tracking-[-0.02em];
-  color: var(--footer-headline-color); /* Using the footer headline color variable */
-}
-
-.footer-btn {
-  @apply text-[20px] font-semibold uppercase tracking-tight;
-  color: var(--footer-headline-color); /* Using the footer headline color variable */
-}
-
-.social-headline {
-  @apply text-[20px] font-semibold leading-[150%] tracking-[-0.02em];
-  color: var(--footer-headline-color); /* Using the footer headline color variable */
+.embla__slide {
+  flex: 0 0 auto;
+  min-width: 405px;
+  height: 484px;
+  border-radius: 16px;
+  margin: 0 16px;
+  overflow: hidden;
 }
