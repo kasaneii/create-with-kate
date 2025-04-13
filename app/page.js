@@ -2,6 +2,7 @@ import Image from "next/image";
 import Navbar from "./components/Navbar";
 import Hero from "./components/Hero";
 import MeetMe from "./components/MeetMe";
+import AboutMe from "./components/AboutMe";
 
 export default function Home() {
   return (
@@ -9,6 +10,7 @@ export default function Home() {
       <Navbar/>
       <Hero/>
       <MeetMe/>
+      <AboutMe/>
     </main>
   );
 }

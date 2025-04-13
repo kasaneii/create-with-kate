@@ -249,13 +249,18 @@ body {
   }
 
   .section-title {
-    @apply text-[36px] font-bold leading-[120%] tracking-[-0.02em];
+    @apply text-[36px] font-bold leading-[120%] tracking-[-0.02em] capitalize;
     color: var(--section-title-color); /* Using the section title color variable */
   }
 
   .section-desc {
     @apply text-[20px] font-semibold leading-[150%] tracking-[-0.02em];
     color: var(--heading1-color); /* Using the heading1 color variable */
+  }
+
+  .section-subheading {
+    @apply text-[16px] font-bold leading-[150%] tracking-[-0.02em] capitalize;
+    color: var(--about-subheading-color);
   }
 
   /* work experience */
