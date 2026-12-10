@@ -1,0 +1,53 @@
+{
+  "reviewDate": "2026-12-10",
+  "phase1": "finally approved and closed",
+  "phase2": "ready; not started; await separate explicit instruction",
+  "routes": 20,
+  "brokenRoute": "/work/:yIyi0lGqy",
+  "screenshots": 567,
+  "interactionScreenshots": 53,
+  "baselineDownloads": 296,
+  "additionalPosterDownloads": 13,
+  "muxPlaybackIds": 28,
+  "detailVideoIds": 14,
+  "previewVideoIds": 14,
+  "downloadedDirectVideoFiles": 1,
+  "distinctOriginalMasterCount": null,
+  "approvedDeviations": [
+    "Upcountry overflow fix in principle",
+    "Broken navigation repair in principle; destinations unresolved",
+    "Non-disruptive accessibility improvements"
+  ],
+  "remainingEffortDays": [
+    17.5,
+    27.5
+  ],
+  "totalProposedEffortDays": [
+    20,
+    31
+  ],
+  "readiness": "Ready for Phase 2 on separate owner instruction; video delivery explicitly resequenced",
+  "nonBlockingForIsolatedFoundation": [
+    "Rights clearance if assets excluded",
+    "Exact Phase 6 motion calibration",
+    "Later hosting choices"
+  ],
+  "prohibited": [
+    "Phase 2",
+    "production implementation",
+    "dependency installation",
+    "reference deletion",
+    "Vercel/DNS/source changes"
+  ],
+  "videoGate": {
+    "resequenced": true,
+    "blocksInitialization": false,
+    "mandatoryBeforeVideoCompletionAndDeployment": true
+  },
+  "storage": "separation approved; scoped exclusions applied; backup destination pending",
+  "authorizedCheckpoint": {
+    "message": "docs: complete Framer portfolio audit and migration plan",
+    "branch": "migration/framer-to-nextjs",
+    "account": "kasaneii"
+  }
+}

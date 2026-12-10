@@ -1,0 +1,89 @@
+{
+  "generatedAt": "2026-12-09T11:50:19.972Z",
+  "routes": 21,
+  "validPages": 20,
+  "invalidRoutes": 1,
+  "logicalSectionInstances": 129,
+  "homepageSections": 10,
+  "reusablePatterns": 18,
+  "motionFamilies": 16,
+  "typographySnapshots": 181,
+  "assets": 296,
+  "downloaded": 296,
+  "failedDownloads": 0,
+  "uniqueDownloadedFiles": 296,
+  "duplicateUrlRecords": 0,
+  "inlineSvg": 47,
+  "missingOriginalVideos": 15,
+  "expectedScreenshots": 567,
+  "successfulScreenshots": 567,
+  "captureFailures": 0,
+  "extraInteractionScreenshots": 53,
+  "binaryBytes": 741823337,
+  "screenshotBytes": 543770972,
+  "assetBytes": 186797760,
+  "recordingBytes": 10444979,
+  "largestFiles": [
+    {
+      "file": "references/assets/videos/f9539380c826bf83.mp4",
+      "bytes": 50130642
+    },
+    {
+      "file": "references/motion/page@afc31f50471282e99360f919a31224be.webm",
+      "bytes": 10444979
+    },
+    {
+      "file": "screenshots/work--twlvone/1920x1000/revealed-full-page.png",
+      "bytes": 10386159
+    },
+    {
+      "file": "screenshots/work--alex-carter/1920x1000/revealed-full-page.png",
+      "bytes": 9871109
+    },
+    {
+      "file": "references/assets/images/ec74155eaa1e5bab.png",
+      "bytes": 9019110
+    },
+    {
+      "file": "screenshots/work--pink-parlour/1920x1000/revealed-full-page.png",
+      "bytes": 8997889
+    },
+    {
+      "file": "screenshots/work--riceville-autobody-trailer-llc/1920x1000/revealed-full-page.png",
+      "bytes": 8107623
+    },
+    {
+      "file": "screenshots/work--jaruda-aesthetics/1920x1000/revealed-full-page.png",
+      "bytes": 7878321
+    },
+    {
+      "file": "screenshots/work--maxsupport/1920x1000/revealed-full-page.png",
+      "bytes": 7506978
+    },
+    {
+      "file": "screenshots/work--techsourcify/1920x1000/revealed-full-page.png",
+      "bytes": 7407505
+    },
+    {
+      "file": "screenshots/case-study--upcountry-manpower-agency/1920x1000/revealed-full-page.png",
+      "bytes": 7374786
+    },
+    {
+      "file": "screenshots/work--pruvia-marketing/1920x1000/revealed-full-page.png",
+      "bytes": 7061330
+    },
+    {
+      "file": "screenshots/work--twlvone/1440x1000/revealed-full-page.png",
+      "bytes": 7052672
+    },
+    {
+      "file": "screenshots/work--the-builder-brand/1920x1000/revealed-full-page.png",
+      "bytes": 6798765
+    },
+    {
+      "file": "screenshots/home/1440x1000/revealed-full-page.png",
+      "bytes": 6442183
+    }
+  ],
+  "snapshotStatus": "Initial 2026-12-09 audit baseline. Final 2026-12-10 video scope and storage are in video-inventory.json, readiness-status.json and storage-review.json; initial counts are preserved as historical evidence."
+}

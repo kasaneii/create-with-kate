@@ -26,8 +26,59 @@ Dates use Asia/Manila. Confirmed direction does not waive phase, commit, push, m
 | P001 | 2026-12-09 | Prefer static generation/server components with narrow client boundaries | Reduce runtime complexity while supporting interaction | Provisional | Source audit | Pending architecture review |
 | P002 | 2026-12-09 | Prefer typed local content; add CMS only if justified | Keep portfolio maintenance proportionate | Provisional | Content/editing requirements | Pending audit |
 | P003 | 2026-12-09 | Use @gsap/react and ScrollTrigger where appropriate; SplitText only if needed | Match verified effects with managed lifecycle | Provisional | Motion inventory | Pending audit validation |
-| P004 | 2026-12-09 | Add Lenis only with evidence and approval | Avoid unnecessary scroll abstraction | Conditional | Source scroll behavior | Not approved for installation |
+| P004 | 2026-12-09 | Prior conditional Lenis recommendation | Historical planning assumption | Superseded by D020 | None | Owner explicitly superseded |
 | P005 | 2026-12-09 | Proposed app/components/content/lib/public/tests structure | Organize future implementation | Provisional | Actual routes/data/UI | Pending audit |
-| P006 | 2026-12-09 | Target 14–21 working days | Initial planning allowance | Provisional | Audit scope and approvals | Planning target only |
-| P007 | 2026-12-09 | Define visual tolerances, performance budgets, breakpoints, and browser matrix in audit | Avoid invented acceptance criteria | Unresolved | Phase 1 evidence | Pending owner review |
+| P006 | 2026-12-09 | Target 14–21 working days | Initial planning allowance | Superseded by P011 audit proposal | Audit scope and approvals | Planning target only |
+| P007 | 2026-12-09 | Audit comparison criteria and browser matrix | Multi-metric parity assessment | Proposed in Phase 1 plan | Owner review; no parity result yet | Pending |
 | P008 | 2026-12-09 | Verify Vercel plan eligibility before promising zero recurring cost | Hosting suitability is not established | Unresolved | Predeployment review | Pending |
+
+## Additional owner authorization
+| ID | Date | Decision | Rationale | Status | Dependencies | Approval status |
+| --- | --- | --- | --- | --- | --- | --- |
+| D020 | 2026-12-09 | Lenis is the confirmed global smooth scrolling library; GSAP ScrollTrigger is confirmed | Owner-approved enhancement regardless of original scroll engine | Confirmed; supersedes P004 and every optional-Lenis instruction | Audit configuration planning; Phase 2 setup; Phase 6 integration; Phases 7/9 QA | Explicit owner decision |
+| D021 | 2026-12-09 | Begin Phase 1 rendered-site audit and local references/documentation | Approved Phase 0 checkpoint is established | Authorized; no implementation, commit, push, or Phase 2 | Audit scope and final owner review | Explicit owner authorization |
+
+## Phase 1 decisions and review proposals
+| ID | Date | Decision | Status / approval |
+| --- | --- | --- | --- |
+| D022 | 2026-12-09 | Treat genuine responsive blank states as source defects and propose fixes | Owner confirmed; later settled rechecks did not reproduce the suspected blank breakpoint defect |
+| D023 | 2026-12-09 | Record all 15 Mux original exports as required before implementation | Mandatory originals retained; initial sequencing superseded by D031; no stream reconstruction |
+| P009 | 2026-12-09 | Static 20-route structure, typed content, eight templates, narrow client boundaries | Proposed; supersedes unknown scope in P001/P002/P005 |
+| P010 | 2026-12-09 | Source-defect/accessibility/SEO proposals | Partially approved by D025/D026; endpoint destinations, SEO and materially visual changes still pending |
+| P011 | 2026-12-09 | Revise planning allowance to 20–31 working days with dependencies | Proposed; supersedes P006 estimate on approval |
+| P012 | 2026-12-09 | Review ~742 MB local binary references before any staging; decide storage separately | Resolved by D032; no LFS/external storage configured |
+| P013 | 2026-12-09 | Lenis starting lerp .1, native touch, one GSAP ticker, explicit router/anchor/history coordination | Proposed tuning/architecture under confirmed D020; no implementation |
+| P014 | 2026-12-09 | Multi-metric visual acceptance thresholds and controlled dynamic states | Proposed in 05-IMPLEMENTATION-PLAN.md; owner review pending |
+
+Initial Phase 1 deliverables were ready for review with documented limitations. The owner subsequently gave conditional approval under D024; no commit/push or Phase 2 authorization. D019 checkpoint was completed at e3dd687dd565de572a905ddcf2f33683b358eeca; main remains 0bada3c.
+
+P010 includes the confirmed Upcountry case-study horizontal overflow at five tablet/mobile widths. Proposed correction: constrain project-facts layout and wrapping while preserving content; no global clipping. Evidence: migration/evidence/responsive-overflow.json. Repair principle approved under D025; implementation remains pending.
+
+## Final owner review — 2026-12-10
+| ID | Decision | Status |
+| --- | --- | --- |
+| D024 | Phase 1 conditionally approved, subject to final review/decisions; do not start Phase 2 | Historical; final approval supersedes conditional status under D030 |
+| D025 | Fix Upcountry mobile overflow and broken project navigation in principle; preserve design | Owner confirmed; implement later; endpoint destinations require confirmation |
+| D026 | Non-disruptive semantic/label/keyboard/focus/reduced-motion/alt/native-touch accessibility improvements | Owner confirmed; material appearance changes require separate approval |
+| D027 | Exact motion calibration may be completed in Phase 6 if references suffice | Owner confirmed; references suffice for foundation/static layout, not exact motion parity |
+| D028 | Isolate unresolved rights issues where possible rather than unnecessarily blocking initialization | Owner instructed; clear before production use |
+| D029 | Preserve local references; prepare A/B/C storage/backup proposal without deletion, staging or storage configuration | Owner instructed |
+| P015 | Correct media inventory to 28 Mux IDs (14 detail, 14 preview) plus downloaded showreel | Verified audit correction; original identity/export mapping and additional 13 owner requirements pending |
+| P016 | A documentation/manifests/reusable scripts in Git; B local references; C production candidates reviewed individually | Approved under D032; baseline in storage-review.json; scoped exclusions applied at closure |
+| P017 | Permit isolated foundation before media delivery, with dependent media gates later | Explicitly approved under D031; separate Phase 2 start instruction still required |
+| P018 | General Sans official unmodified-kit/self-hosting workflow; avoid unapproved public raw-font redistribution | License review finding; exact file/provenance workflow pending |
+
+The initial 15-stream count was incomplete because iframe players were not captured in the first inventory. Keep prior evidence as history and use video-inventory.json for current scope. All original 15 remain required; no replacement/substitution is authorized. The 13 additional playback IDs may or may not represent distinct master originals; do not invent that mapping.
+
+## Final approval and checkpoint authorization - 2026-12-10
+
+| ID | Decision | Status |
+| --- | --- | --- |
+| D030 | Phase 1 audit finally approved and closed; commit reviewed docs/manifests/reusable tooling/ignore rules with "docs: complete Framer portfolio audit and migration plan"; push only migration/framer-to-nextjs using kasaneii | Explicit owner authorization; supersedes conditional status D024 and prior Phase 1 commit/push prohibition |
+| D031 | Original-video delivery explicitly resequenced for Phase 2 initialization and non-video-dependent work | Approved; original 15 mandatory; no permanent substitutes or unapproved Mux dependency; unresolved originals block video completion and deployment |
+| D032 | A/B/C separation approved against baseline A66/7,411,803 B894/742,881,029 C356/187,520,774 | Reviewed A candidates only in Git; B/C preserved/excluded; machine-specific or historical generators excluded; external backup destination still needs approval |
+| D033 | Endpoint confirmation deferred until before affected navigation/inner-page implementation | Not a Phase 2 blocker; no invented destination |
+| D034 | Motion references sufficient for foundation/layout; exact parity calibrated in Phase 6; Lenis mandatory | Approved; implementation remains pending |
+| D035 | Stop after Phase 1 checkpoint; wait for separate Phase 2 start instruction | No initialization, dependencies, components, animations, deployment or DNS changes |
+
+D025/D026 responsive and accessibility deviations are reaffirmed, not implemented. Rights remain isolated and unresolved before production use. The revised Phase 0-11 estimates remain planning allowances, not delivery guarantees.

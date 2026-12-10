@@ -1,0 +1,67 @@
+{
+  "reviewDate": "2026-12-10",
+  "fonts": [
+    {
+      "family": "Inter Display",
+      "computedWeights": [
+        "400",
+        "500",
+        "600",
+        "700"
+      ],
+      "type": "Inter family, OFL; verify exact retained file provenance",
+      "url": "https://github.com/rsms/inter/blob/master/LICENSE.txt",
+      "verification": "Computed CSS weights, not proof of separate native font files or no synthesis"
+    },
+    {
+      "family": "Instrument Serif",
+      "computedWeights": [
+        "400"
+      ],
+      "type": "Open source — SIL OFL 1.1",
+      "url": "https://github.com/google/fonts/blob/main/ofl/instrumentserif/OFL.txt",
+      "verification": "Computed CSS weights, not proof of separate native font files or no synthesis"
+    },
+    {
+      "family": "Plus Jakarta Sans",
+      "computedWeights": [
+        "400",
+        "600",
+        "700",
+        "800"
+      ],
+      "type": "Open source — SIL OFL 1.1",
+      "url": "https://raw.githubusercontent.com/google/fonts/main/ofl/plusjakartasans/OFL.txt",
+      "verification": "Computed CSS weights, not proof of separate native font files or no synthesis"
+    },
+    {
+      "family": "Inter",
+      "computedWeights": [
+        "400",
+        "500"
+      ],
+      "type": "Open source — SIL OFL 1.1",
+      "url": "https://github.com/rsms/inter/blob/master/LICENSE.txt",
+      "verification": "Computed CSS weights, not proof of separate native font files or no synthesis"
+    },
+    {
+      "family": "Cal Sans",
+      "computedWeights": [
+        "400"
+      ],
+      "type": "Open source — SIL OFL 1.1",
+      "url": "https://raw.githubusercontent.com/google/fonts/main/ofl/calsans/OFL.txt",
+      "verification": "Computed CSS weights, not proof of separate native font files or no synthesis"
+    },
+    {
+      "family": "General Sans",
+      "computedWeights": [
+        "400"
+      ],
+      "type": "Closed source — ITF Free Font License; not OFL",
+      "url": "https://www.fontshare.com/fonts/general-sans",
+      "verification": "Computed CSS weights, not proof of separate native font files or no synthesis"
+    }
+  ],
+  "notes": "General Sans official rendered page permits self-hosting but restricts redistribution/modification. Do not put its raw files in public Git or subset/convert without rights confirmation. Licenses/file provenance must accompany approved production use."
+}

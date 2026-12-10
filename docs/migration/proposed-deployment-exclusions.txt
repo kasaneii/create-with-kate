@@ -1,0 +1,4 @@
+# Proposal only; no Vercel configuration created.
+# Exclude docs/migration and all raw audit references/tooling from deployment inputs/output.
+# Publish only approved production asset copies in the later application structure.
+# Check the selected Git/CLI deployment workflow before applying ignore rules.

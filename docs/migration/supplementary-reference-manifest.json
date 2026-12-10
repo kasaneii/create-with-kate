@@ -1,0 +1,917 @@
+{
+  "screenshots": [
+    {
+      "file": "screenshots/interactions/entrance-1440-no-preference-initial.png",
+      "sourceUrl": "https://katepearzel.framer.website/",
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "dpr": 1,
+      "browser": "Chromium 159.0.8154.6",
+      "capturedAt": "2026-12-09T11:25:35.709Z",
+      "state": "entrance-1440-no-preference-initial",
+      "imageWidth": 1440,
+      "imageHeight": 1000,
+      "bytes": 237230,
+      "sha256": "a30b042b7f8a15351d3ef51798b4385fa0e70f498c16569e615ce6f380f13945",
+      "notes": "Additional interaction snapshot; not part of the 567 matrix."
+    },
+    {
+      "file": "screenshots/interactions/entrance-1440-no-preference-settled.png",
+      "sourceUrl": "https://katepearzel.framer.website/",
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "dpr": 1,
+      "browser": "Chromium 159.0.8154.6",
+      "capturedAt": "2026-12-09T11:25:38.885Z",
+      "state": "entrance-1440-no-preference-settled",
+      "imageWidth": 1440,
+      "imageHeight": 1000,
+      "bytes": 238769,
+      "sha256": "34d869180e2244abdf0a208d084c2059051eb82e0ed4c80dfd0784dc92118a1a",
+      "notes": "Additional interaction snapshot; not part of the 567 matrix."
+    },
+    {
+      "file": "screenshots/interactions/entrance-1440-reduce-initial.png",
+      "sourceUrl": "https://katepearzel.framer.website/",
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "dpr": 1,
+      "browser": "Chromium 159.0.8154.6",
+      "capturedAt": "2026-12-09T11:26:52.954Z",
+      "state": "entrance-1440-reduce-initial",
+      "imageWidth": 1440,
+      "imageHeight": 1000,
+      "bytes": 231396,
+      "sha256": "a2cb449799088325068ad1f84855e6bb2891f02793bdc7ee3a2603673bb890f6",
+      "notes": "Additional interaction snapshot; not part of the 567 matrix."
+    },
+    {
+      "file": "screenshots/interactions/entrance-1440-reduce-settled.png",
+      "sourceUrl": "https://katepearzel.framer.website/",
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "dpr": 1,
+      "browser": "Chromium 159.0.8154.6",
+      "capturedAt": "2026-12-09T11:26:55.967Z",
+      "state": "entrance-1440-reduce-settled",
+      "imageWidth": 1440,
+      "imageHeight": 1000,
+      "bytes": 230583,
+      "sha256": "22d746c80b0a906f174c04775f3e402dc0268c7fe46b9a78a632bb1cb8092210",
+      "notes": "Additional interaction snapshot; not part of the 567 matrix."
+    },
+    {
+      "file": "screenshots/interactions/entrance-1920-no-preference-initial.png",
+      "sourceUrl": "https://katepearzel.framer.website/",
+      "viewport": {
+        "width": 1920,
+        "height": 1000
+      },
+      "dpr": 1,
+      "browser": "Chromium 159.0.8154.6",
+      "capturedAt": "2026-12-09T11:24:50.920Z",
+      "state": "entrance-1920-no-preference-initial",
+      "imageWidth": 1920,
+      "imageHeight": 1000,
+      "bytes": 243559,
+      "sha256": "fcf8803e3accf0a6708cc935c367a668e99843a7e05550dc3742ff30cece9c79",
+      "notes": "Additional interaction snapshot; not part of the 567 matrix."
+    },
+    {
+      "file": "screenshots/interactions/entrance-1920-no-preference-settled.png",
+      "sourceUrl": "https://katepearzel.framer.website/",
+      "viewport": {
+        "width": 1920,
+        "height": 1000
+      },
+      "dpr": 1,
+      "browser": "Chromium 159.0.8154.6",
+      "capturedAt": "2026-12-09T11:24:54.215Z",
+      "state": "entrance-1920-no-preference-settled",
+      "imageWidth": 1920,
+      "imageHeight": 1000,
+      "bytes": 230939,
+      "sha256": "f725707ee46f4d04f1f5e1d38884ee44d3009b31b1a2f2133b75acfe846a7fb5",
+      "notes": "Additional interaction snapshot; not part of the 567 matrix."
+    },
+    {
+      "file": "screenshots/interactions/entrance-390-no-preference-initial.png",
+      "sourceUrl": "https://katepearzel.framer.website/",
+      "viewport": {
+        "width": 390,
+        "height": 900
+      },
+      "dpr": 1,
+      "browser": "Chromium 159.0.8154.6",
+      "capturedAt": "2026-12-09T11:26:16.952Z",
+      "state": "entrance-390-no-preference-initial",
+      "imageWidth": 390,
+      "imageHeight": 900,
+      "bytes": 176358,
+      "sha256": "b371757e3215051c2eb0546386902794a3e6800a9022bd026b3e1af2fbbbc726",
+      "notes": "Additional interaction snapshot; not part of the 567 matrix."
+    },
+    {
+      "file": "screenshots/interactions/entrance-390-no-preference-settled.png",
+      "sourceUrl": "https://katepearzel.framer.website/",
+      "viewport": {
+        "width": 390,
+        "height": 900
+      },
+      "dpr": 1,
+      "browser": "Chromium 159.0.8154.6",
+      "capturedAt": "2026-12-09T11:26:19.812Z",
+      "state": "entrance-390-no-preference-settled",
+      "imageWidth": 390,
+      "imageHeight": 900,
+      "bytes": 237130,
+      "sha256": "53b31e5db418b870d0787742758870de1be5b937669973f3c2861b9e25cce3c4",
+      "notes": "Additional interaction snapshot; not part of the 567 matrix."
+    },
+    {
+      "file": "screenshots/interactions/menu-open-1440-no-preference.png",
+      "sourceUrl": "https://katepearzel.framer.website/",
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "dpr": 1,
+      "browser": "Chromium 159.0.8154.6",
+      "capturedAt": "2026-12-09T11:25:46.043Z",
+      "state": "menu-open-1440-no-preference",
+      "imageWidth": 1440,
+      "imageHeight": 1000,
+      "bytes": 357263,
+      "sha256": "f45f4c9f49f615e7490f2acc1d1a07c79e51bdcce715c7b661f57edd65aa1c49",
+      "notes": "Additional interaction snapshot; not part of the 567 matrix."
+    },
+    {
+      "file": "screenshots/interactions/menu-open-1440-reduce.png",
+      "sourceUrl": "https://katepearzel.framer.website/",
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "dpr": 1,
+      "browser": "Chromium 159.0.8154.6",
+      "capturedAt": "2026-12-09T11:27:02.884Z",
+      "state": "menu-open-1440-reduce",
+      "imageWidth": 1440,
+      "imageHeight": 1000,
+      "bytes": 390130,
+      "sha256": "d6d3ae0c2fa78cfce4f9005a75ceabfe625ee7d0afb7631b7d126c1295ab7757",
+      "notes": "Additional interaction snapshot; not part of the 567 matrix."
+    },
+    {
+      "file": "screenshots/interactions/menu-open-1920-no-preference.png",
+      "sourceUrl": "https://katepearzel.framer.website/",
+      "viewport": {
+        "width": 1920,
+        "height": 1000
+      },
+      "dpr": 1,
+      "browser": "Chromium 159.0.8154.6",
+      "capturedAt": "2026-12-09T11:25:03.139Z",
+      "state": "menu-open-1920-no-preference",
+      "imageWidth": 1920,
+      "imageHeight": 1000,
+      "bytes": 596255,
+      "sha256": "dda9a5da4354e0216f05d8a813e827636821baf37a12b85fa1f682bad12fdf70",
+      "notes": "Additional interaction snapshot; not part of the 567 matrix."
+    },
+    {
+      "file": "screenshots/interactions/menu-open-390-no-preference.png",
+      "sourceUrl": "https://katepearzel.framer.website/",
+      "viewport": {
+        "width": 390,
+        "height": 900
+      },
+      "dpr": 1,
+      "browser": "Chromium 159.0.8154.6",
+      "capturedAt": "2026-12-09T11:26:25.430Z",
+      "state": "menu-open-390-no-preference",
+      "imageWidth": 390,
+      "imageHeight": 900,
+      "bytes": 31646,
+      "sha256": "ed94e9f6c86afa2199ca8d9460538ae008ca98024b36ac41341527d88564b2ce",
+      "notes": "Additional interaction snapshot; not part of the 567 matrix."
+    },
+    {
+      "file": "screenshots/interactions/menu-open-settled.png",
+      "sourceUrl": "https://katepearzel.framer.website/",
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "dpr": 1,
+      "browser": "Chromium 159.0.8154.6",
+      "capturedAt": "2026-12-09T11:43:03.293Z",
+      "state": "menu-open-settled",
+      "imageWidth": 1440,
+      "imageHeight": 1000,
+      "bytes": 449298,
+      "sha256": "994e73ffe8c749e1a3da19683d62a5f341098d203ec5029d4f422a1c1af672f7",
+      "notes": "Additional interaction snapshot; not part of the 567 matrix."
+    },
+    {
+      "file": "screenshots/interactions/menu-toggle-1440-no-preference.png",
+      "sourceUrl": "https://katepearzel.framer.website/",
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "dpr": 1,
+      "browser": "Chromium 159.0.8154.6",
+      "capturedAt": "2026-12-09T11:25:47.669Z",
+      "state": "menu-toggle-1440-no-preference",
+      "imageWidth": 1440,
+      "imageHeight": 1000,
+      "bytes": 528144,
+      "sha256": "ae2a134ab1de42222160ea934632c61a29545717c24470c74bea30fa89a49b33",
+      "notes": "Additional interaction snapshot; not part of the 567 matrix."
+    },
+    {
+      "file": "screenshots/interactions/menu-toggle-1440-reduce.png",
+      "sourceUrl": "https://katepearzel.framer.website/",
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "dpr": 1,
+      "browser": "Chromium 159.0.8154.6",
+      "capturedAt": "2026-12-09T11:27:04.396Z",
+      "state": "menu-toggle-1440-reduce",
+      "imageWidth": 1440,
+      "imageHeight": 1000,
+      "bytes": 529067,
+      "sha256": "2380488e60216c077418f73b9f1a985d2baadc4e1f9fe9831e97fb080c366832",
+      "notes": "Additional interaction snapshot; not part of the 567 matrix."
+    },
+    {
+      "file": "screenshots/interactions/menu-toggle-1920-no-preference.png",
+      "sourceUrl": "https://katepearzel.framer.website/",
+      "viewport": {
+        "width": 1920,
+        "height": 1000
+      },
+      "dpr": 1,
+      "browser": "Chromium 159.0.8154.6",
+      "capturedAt": "2026-12-09T11:25:05.378Z",
+      "state": "menu-toggle-1920-no-preference",
+      "imageWidth": 1920,
+      "imageHeight": 1000,
+      "bytes": 1088890,
+      "sha256": "69c79cbf0ef6a53025ac6357d34bd34854c90d85fb36c4b28287f034d37d2061",
+      "notes": "Additional interaction snapshot; not part of the 567 matrix."
+    },
+    {
+      "file": "screenshots/interactions/menu-toggle-390-no-preference.png",
+      "sourceUrl": "https://katepearzel.framer.website/",
+      "viewport": {
+        "width": 390,
+        "height": 900
+      },
+      "dpr": 1,
+      "browser": "Chromium 159.0.8154.6",
+      "capturedAt": "2026-12-09T11:26:26.710Z",
+      "state": "menu-toggle-390-no-preference",
+      "imageWidth": 390,
+      "imageHeight": 900,
+      "bytes": 145189,
+      "sha256": "ab4b19ae13edac699736bc66fa9d1f85df157b822d4d32d81f6638102f5949b3",
+      "notes": "Additional interaction snapshot; not part of the 567 matrix."
+    },
+    {
+      "file": "screenshots/interactions/playground-drag.png",
+      "sourceUrl": "https://katepearzel.framer.website/playground",
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "dpr": 1,
+      "browser": "Chromium 159.0.8154.6",
+      "capturedAt": "2026-12-09T11:43:11.104Z",
+      "state": "playground-drag",
+      "imageWidth": 1440,
+      "imageHeight": 1000,
+      "bytes": 541567,
+      "sha256": "046c28eeca41075f9e57b5d795c9ff57960a53e0635924c07f0dd8fd9584bd9d",
+      "notes": "Additional interaction snapshot; not part of the 567 matrix."
+    },
+    {
+      "file": "screenshots/interactions/playground-wheel.png",
+      "sourceUrl": "https://katepearzel.framer.website/playground",
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "dpr": 1,
+      "browser": "Chromium 159.0.8154.6",
+      "capturedAt": "2026-12-09T11:43:08.949Z",
+      "state": "playground-wheel",
+      "imageWidth": 1440,
+      "imageHeight": 1000,
+      "bytes": 700832,
+      "sha256": "a853ee9378e73912f2a59e01b0c1076496493e916f2d8fc34492b4443c24db92",
+      "notes": "Additional interaction snapshot; not part of the 567 matrix."
+    },
+    {
+      "file": "screenshots/interactions/project-hover-1440-no-preference.png",
+      "sourceUrl": "https://katepearzel.framer.website/",
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "dpr": 1,
+      "browser": "Chromium 159.0.8154.6",
+      "capturedAt": "2026-12-09T11:26:11.948Z",
+      "state": "project-hover-1440-no-preference",
+      "imageWidth": 1440,
+      "imageHeight": 1000,
+      "bytes": 235981,
+      "sha256": "c9c0602d55ff73a271656ba50ecd9dea3bab7b201a9c61a35e0ecb740471a0de",
+      "notes": "Additional interaction snapshot; not part of the 567 matrix."
+    },
+    {
+      "file": "screenshots/interactions/project-hover-1440-reduce.png",
+      "sourceUrl": "https://katepearzel.framer.website/",
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "dpr": 1,
+      "browser": "Chromium 159.0.8154.6",
+      "capturedAt": "2026-12-09T11:27:28.379Z",
+      "state": "project-hover-1440-reduce",
+      "imageWidth": 1440,
+      "imageHeight": 1000,
+      "bytes": 337679,
+      "sha256": "cf96b1190d9216931bf5df7ac2343dd6d7f45aabd6382bdf0207eb6681b57de7",
+      "notes": "Additional interaction snapshot; not part of the 567 matrix."
+    },
+    {
+      "file": "screenshots/interactions/project-hover-1920-no-preference.png",
+      "sourceUrl": "https://katepearzel.framer.website/",
+      "viewport": {
+        "width": 1920,
+        "height": 1000
+      },
+      "dpr": 1,
+      "browser": "Chromium 159.0.8154.6",
+      "capturedAt": "2026-12-09T11:25:30.294Z",
+      "state": "project-hover-1920-no-preference",
+      "imageWidth": 1920,
+      "imageHeight": 1000,
+      "bytes": 292067,
+      "sha256": "4a7550d9bfb0493dbbba69a91e8a5ebdcc2016d87b35d83edb3cd19aecaadd7f",
+      "notes": "Additional interaction snapshot; not part of the 567 matrix."
+    },
+    {
+      "file": "screenshots/interactions/project-hover-390-no-preference.png",
+      "sourceUrl": "https://katepearzel.framer.website/",
+      "viewport": {
+        "width": 390,
+        "height": 900
+      },
+      "dpr": 1,
+      "browser": "Chromium 159.0.8154.6",
+      "capturedAt": "2026-12-09T11:26:45.421Z",
+      "state": "project-hover-390-no-preference",
+      "imageWidth": 390,
+      "imageHeight": 900,
+      "bytes": 132572,
+      "sha256": "03a5058b15d84c011ac7ab9f83286cb757dd6840b2606e352616c36fe4406e5d",
+      "notes": "Additional interaction snapshot; not part of the 567 matrix."
+    },
+    {
+      "file": "screenshots/interactions/resume-anchor-experience.png",
+      "sourceUrl": "https://katepearzel.framer.website/resume#experience",
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "dpr": 1,
+      "browser": "Chromium 159.0.8154.6",
+      "capturedAt": "2026-12-09T11:43:20.461Z",
+      "state": "resume-anchor-experience",
+      "imageWidth": 1440,
+      "imageHeight": 1000,
+      "bytes": 150783,
+      "sha256": "b7068d9a040b8e98093516c66e570d640b162c20794b404689ad692bc5201340",
+      "notes": "Additional interaction snapshot; not part of the 567 matrix."
+    },
+    {
+      "file": "screenshots/interactions/route-transition-detail.png",
+      "sourceUrl": "https://katepearzel.framer.website/work/lumenvoice#hero",
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "dpr": 1,
+      "browser": "Chromium 159.0.8154.6",
+      "capturedAt": "2026-12-09T11:43:26.159Z",
+      "state": "route-transition-detail",
+      "imageWidth": 1440,
+      "imageHeight": 1000,
+      "bytes": 316540,
+      "sha256": "d54b9b5da71d367468b1d151736bb142a2a7a972d34f6cda21156243ee49c582",
+      "notes": "Additional interaction snapshot; not part of the 567 matrix."
+    },
+    {
+      "file": "screenshots/interactions/section-CTA-1440-no-preference.png",
+      "sourceUrl": "https://katepearzel.framer.website/",
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "dpr": 1,
+      "browser": "Chromium 159.0.8154.6",
+      "capturedAt": "2026-12-09T11:26:07.640Z",
+      "state": "section-CTA-1440-no-preference",
+      "imageWidth": 1440,
+      "imageHeight": 1000,
+      "bytes": 532121,
+      "sha256": "fb19425b37611b997a5dd9bcb80db7f07762b6e0d4409ae3ecee7b52b25f1ec9",
+      "notes": "Additional interaction snapshot; not part of the 567 matrix."
+    },
+    {
+      "file": "screenshots/interactions/section-CTA-1440-reduce.png",
+      "sourceUrl": "https://katepearzel.framer.website/",
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "dpr": 1,
+      "browser": "Chromium 159.0.8154.6",
+      "capturedAt": "2026-12-09T11:27:25.059Z",
+      "state": "section-CTA-1440-reduce",
+      "imageWidth": 1440,
+      "imageHeight": 1000,
+      "bytes": 618278,
+      "sha256": "522736ce011c365e6cb0c497c9f611a5f492b9956a8d43b8d63e3a42a6235192",
+      "notes": "Additional interaction snapshot; not part of the 567 matrix."
+    },
+    {
+      "file": "screenshots/interactions/section-CTA-1920-no-preference.png",
+      "sourceUrl": "https://katepearzel.framer.website/",
+      "viewport": {
+        "width": 1920,
+        "height": 1000
+      },
+      "dpr": 1,
+      "browser": "Chromium 159.0.8154.6",
+      "capturedAt": "2026-12-09T11:25:26.179Z",
+      "state": "section-CTA-1920-no-preference",
+      "imageWidth": 1920,
+      "imageHeight": 1000,
+      "bytes": 186865,
+      "sha256": "c2d89f42e33f7ccc5f6235cc4316082e33105d2f12a23537c5b18c4463fe2b50",
+      "notes": "Additional interaction snapshot; not part of the 567 matrix."
+    },
+    {
+      "file": "screenshots/interactions/section-CTA-390-no-preference.png",
+      "sourceUrl": "https://katepearzel.framer.website/",
+      "viewport": {
+        "width": 390,
+        "height": 900
+      },
+      "dpr": 1,
+      "browser": "Chromium 159.0.8154.6",
+      "capturedAt": "2026-12-09T11:26:41.510Z",
+      "state": "section-CTA-390-no-preference",
+      "imageWidth": 390,
+      "imageHeight": 900,
+      "bytes": 193978,
+      "sha256": "8002ae19729f0b966b78b3fa738b7245d2db20d2881be6a3cc01c1459acd3dda",
+      "notes": "Additional interaction snapshot; not part of the 567 matrix."
+    },
+    {
+      "file": "screenshots/interactions/section-Intro-1440-no-preference.png",
+      "sourceUrl": "https://katepearzel.framer.website/",
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "dpr": 1,
+      "browser": "Chromium 159.0.8154.6",
+      "capturedAt": "2026-12-09T11:25:51.216Z",
+      "state": "section-Intro-1440-no-preference",
+      "imageWidth": 1440,
+      "imageHeight": 1000,
+      "bytes": 221211,
+      "sha256": "7aeeba5b07d4c54839d17a5daee089137381932fcaf4a88e9bb60e763105f21c",
+      "notes": "Additional interaction snapshot; not part of the 567 matrix."
+    },
+    {
+      "file": "screenshots/interactions/section-Intro-1440-reduce.png",
+      "sourceUrl": "https://katepearzel.framer.website/",
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "dpr": 1,
+      "browser": "Chromium 159.0.8154.6",
+      "capturedAt": "2026-12-09T11:27:07.090Z",
+      "state": "section-Intro-1440-reduce",
+      "imageWidth": 1440,
+      "imageHeight": 1000,
+      "bytes": 243739,
+      "sha256": "b467e26dc40793beeb605eca4528c16a9844430c5f97bb8630f6a11c852b9677",
+      "notes": "Additional interaction snapshot; not part of the 567 matrix."
+    },
+    {
+      "file": "screenshots/interactions/section-Intro-1920-no-preference.png",
+      "sourceUrl": "https://katepearzel.framer.website/",
+      "viewport": {
+        "width": 1920,
+        "height": 1000
+      },
+      "dpr": 1,
+      "browser": "Chromium 159.0.8154.6",
+      "capturedAt": "2026-12-09T11:25:09.988Z",
+      "state": "section-Intro-1920-no-preference",
+      "imageWidth": 1920,
+      "imageHeight": 1000,
+      "bytes": 258108,
+      "sha256": "c5e463a5f7e26161a6333417852e0af195e6b6d74745dc3750976b609acd8835",
+      "notes": "Additional interaction snapshot; not part of the 567 matrix."
+    },
+    {
+      "file": "screenshots/interactions/section-Intro-390-no-preference.png",
+      "sourceUrl": "https://katepearzel.framer.website/",
+      "viewport": {
+        "width": 390,
+        "height": 900
+      },
+      "dpr": 1,
+      "browser": "Chromium 159.0.8154.6",
+      "capturedAt": "2026-12-09T11:26:29.195Z",
+      "state": "section-Intro-390-no-preference",
+      "imageWidth": 390,
+      "imageHeight": 900,
+      "bytes": 177793,
+      "sha256": "a023957e4966c13723716bfc297a3deb1094a86e8f4ac3e805d4e416017f4bfa",
+      "notes": "Additional interaction snapshot; not part of the 567 matrix."
+    },
+    {
+      "file": "screenshots/interactions/section-Services_section-1440-no-preference.png",
+      "sourceUrl": "https://katepearzel.framer.website/",
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "dpr": 1,
+      "browser": "Chromium 159.0.8154.6",
+      "capturedAt": "2026-12-09T11:25:59.651Z",
+      "state": "section-Services_section-1440-no-preference",
+      "imageWidth": 1440,
+      "imageHeight": 1000,
+      "bytes": 645268,
+      "sha256": "339204d8af43879c0673dcf2ace09d386af4d7ed1dfb08758061a56e39e6f7cb",
+      "notes": "Additional interaction snapshot; not part of the 567 matrix."
+    },
+    {
+      "file": "screenshots/interactions/section-Services_section-1440-reduce.png",
+      "sourceUrl": "https://katepearzel.framer.website/",
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "dpr": 1,
+      "browser": "Chromium 159.0.8154.6",
+      "capturedAt": "2026-12-09T11:27:15.084Z",
+      "state": "section-Services_section-1440-reduce",
+      "imageWidth": 1440,
+      "imageHeight": 1000,
+      "bytes": 647373,
+      "sha256": "a9aa3958df98f8b2e042f77150f9b3f7ea84bcc99f66fb514031209a25d02b10",
+      "notes": "Additional interaction snapshot; not part of the 567 matrix."
+    },
+    {
+      "file": "screenshots/interactions/section-Services_section-1920-no-preference.png",
+      "sourceUrl": "https://katepearzel.framer.website/",
+      "viewport": {
+        "width": 1920,
+        "height": 1000
+      },
+      "dpr": 1,
+      "browser": "Chromium 159.0.8154.6",
+      "capturedAt": "2026-12-09T11:25:17.848Z",
+      "state": "section-Services_section-1920-no-preference",
+      "imageWidth": 1920,
+      "imageHeight": 1000,
+      "bytes": 172049,
+      "sha256": "7a07400dc208a30563319471c1c1acf3e377d2b598c32ebdc35c0db1fd222a73",
+      "notes": "Additional interaction snapshot; not part of the 567 matrix."
+    },
+    {
+      "file": "screenshots/interactions/section-Services_section-390-no-preference.png",
+      "sourceUrl": "https://katepearzel.framer.website/",
+      "viewport": {
+        "width": 390,
+        "height": 900
+      },
+      "dpr": 1,
+      "browser": "Chromium 159.0.8154.6",
+      "capturedAt": "2026-12-09T11:26:34.803Z",
+      "state": "section-Services_section-390-no-preference",
+      "imageWidth": 390,
+      "imageHeight": 900,
+      "bytes": 128512,
+      "sha256": "73b28e10cd01f6c147234cb6cc63fb7bc1ef300610eee2d727cc43543fefd4b2",
+      "notes": "Additional interaction snapshot; not part of the 567 matrix."
+    },
+    {
+      "file": "screenshots/interactions/section-Tech_Stack-1440-no-preference.png",
+      "sourceUrl": "https://katepearzel.framer.website/",
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "dpr": 1,
+      "browser": "Chromium 159.0.8154.6",
+      "capturedAt": "2026-12-09T11:26:01.935Z",
+      "state": "section-Tech_Stack-1440-no-preference",
+      "imageWidth": 1440,
+      "imageHeight": 1000,
+      "bytes": 160727,
+      "sha256": "dbda0652aa3b5a35eacf1d2f14628e1a26b9877c8a3dbde34ce23e9c8707a062",
+      "notes": "Additional interaction snapshot; not part of the 567 matrix."
+    },
+    {
+      "file": "screenshots/interactions/section-Tech_Stack-1440-reduce.png",
+      "sourceUrl": "https://katepearzel.framer.website/",
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "dpr": 1,
+      "browser": "Chromium 159.0.8154.6",
+      "capturedAt": "2026-12-09T11:27:20.061Z",
+      "state": "section-Tech_Stack-1440-reduce",
+      "imageWidth": 1440,
+      "imageHeight": 1000,
+      "bytes": 77823,
+      "sha256": "9d1976914dd14566517d8e4c59b026e4be8404d3ecf25cc80c4d9c9516b40a79",
+      "notes": "Additional interaction snapshot; not part of the 567 matrix."
+    },
+    {
+      "file": "screenshots/interactions/section-Tech_Stack-1920-no-preference.png",
+      "sourceUrl": "https://katepearzel.framer.website/",
+      "viewport": {
+        "width": 1920,
+        "height": 1000
+      },
+      "dpr": 1,
+      "browser": "Chromium 159.0.8154.6",
+      "capturedAt": "2026-12-09T11:25:20.650Z",
+      "state": "section-Tech_Stack-1920-no-preference",
+      "imageWidth": 1920,
+      "imageHeight": 1000,
+      "bytes": 1285206,
+      "sha256": "458294a4247a82d35ea5f79241d994190aeb4d5351ca2d67b3417e09299660c0",
+      "notes": "Additional interaction snapshot; not part of the 567 matrix."
+    },
+    {
+      "file": "screenshots/interactions/section-Tech_Stack-390-no-preference.png",
+      "sourceUrl": "https://katepearzel.framer.website/",
+      "viewport": {
+        "width": 390,
+        "height": 900
+      },
+      "dpr": 1,
+      "browser": "Chromium 159.0.8154.6",
+      "capturedAt": "2026-12-09T11:26:36.689Z",
+      "state": "section-Tech_Stack-390-no-preference",
+      "imageWidth": 390,
+      "imageHeight": 900,
+      "bytes": 137544,
+      "sha256": "b48771b005eb9580a20cfeaaee484f7a0324d7cca89fbf52ae63767698b8d49c",
+      "notes": "Additional interaction snapshot; not part of the 567 matrix."
+    },
+    {
+      "file": "screenshots/interactions/section-Testimonial-1440-no-preference.png",
+      "sourceUrl": "https://katepearzel.framer.website/",
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "dpr": 1,
+      "browser": "Chromium 159.0.8154.6",
+      "capturedAt": "2026-12-09T11:26:04.697Z",
+      "state": "section-Testimonial-1440-no-preference",
+      "imageWidth": 1440,
+      "imageHeight": 1000,
+      "bytes": 166094,
+      "sha256": "b12002f6ac51cf550204c3f38dd328725cdae41db638080c638293062432f9cf",
+      "notes": "Additional interaction snapshot; not part of the 567 matrix."
+    },
+    {
+      "file": "screenshots/interactions/section-Testimonial-1440-reduce.png",
+      "sourceUrl": "https://katepearzel.framer.website/",
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "dpr": 1,
+      "browser": "Chromium 159.0.8154.6",
+      "capturedAt": "2026-12-09T11:27:22.778Z",
+      "state": "section-Testimonial-1440-reduce",
+      "imageWidth": 1440,
+      "imageHeight": 1000,
+      "bytes": 161810,
+      "sha256": "027c673ca75a6ba9053150c548a990454dc149facf7436d687f904bb7412a7c0",
+      "notes": "Additional interaction snapshot; not part of the 567 matrix."
+    },
+    {
+      "file": "screenshots/interactions/section-Testimonial-1920-no-preference.png",
+      "sourceUrl": "https://katepearzel.framer.website/",
+      "viewport": {
+        "width": 1920,
+        "height": 1000
+      },
+      "dpr": 1,
+      "browser": "Chromium 159.0.8154.6",
+      "capturedAt": "2026-12-09T11:25:23.636Z",
+      "state": "section-Testimonial-1920-no-preference",
+      "imageWidth": 1920,
+      "imageHeight": 1000,
+      "bytes": 152521,
+      "sha256": "22b60ff4bf992f6ba830b69bc4299c86b774ad1dab64143f328392a0318274a6",
+      "notes": "Additional interaction snapshot; not part of the 567 matrix."
+    },
+    {
+      "file": "screenshots/interactions/section-Testimonial-390-no-preference.png",
+      "sourceUrl": "https://katepearzel.framer.website/",
+      "viewport": {
+        "width": 390,
+        "height": 900
+      },
+      "dpr": 1,
+      "browser": "Chromium 159.0.8154.6",
+      "capturedAt": "2026-12-09T11:26:39.075Z",
+      "state": "section-Testimonial-390-no-preference",
+      "imageWidth": 390,
+      "imageHeight": 900,
+      "bytes": 140857,
+      "sha256": "28484e328d8b4d0526885b20737907c8f85b3409c67e0d457dce7f3bfe26a769",
+      "notes": "Additional interaction snapshot; not part of the 567 matrix."
+    },
+    {
+      "file": "screenshots/interactions/section-Works-Section-1440-no-preference.png",
+      "sourceUrl": "https://katepearzel.framer.website/",
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "dpr": 1,
+      "browser": "Chromium 159.0.8154.6",
+      "capturedAt": "2026-12-09T11:25:56.590Z",
+      "state": "section-Works-Section-1440-no-preference",
+      "imageWidth": 1440,
+      "imageHeight": 1000,
+      "bytes": 259487,
+      "sha256": "f20ca1e36641da7f51662bbb283b47993b7d1424b12c0c150269df4531ef1dc3",
+      "notes": "Additional interaction snapshot; not part of the 567 matrix."
+    },
+    {
+      "file": "screenshots/interactions/section-Works-Section-1440-reduce.png",
+      "sourceUrl": "https://katepearzel.framer.website/",
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "dpr": 1,
+      "browser": "Chromium 159.0.8154.6",
+      "capturedAt": "2026-12-09T11:27:12.234Z",
+      "state": "section-Works-Section-1440-reduce",
+      "imageWidth": 1440,
+      "imageHeight": 1000,
+      "bytes": 279750,
+      "sha256": "938bc46e637d8aecc617b3c449c78deb8d3b151fc6a9b0001ab7ad0d9c94db81",
+      "notes": "Additional interaction snapshot; not part of the 567 matrix."
+    },
+    {
+      "file": "screenshots/interactions/section-Works-Section-1920-no-preference.png",
+      "sourceUrl": "https://katepearzel.framer.website/",
+      "viewport": {
+        "width": 1920,
+        "height": 1000
+      },
+      "dpr": 1,
+      "browser": "Chromium 159.0.8154.6",
+      "capturedAt": "2026-12-09T11:25:15.281Z",
+      "state": "section-Works-Section-1920-no-preference",
+      "imageWidth": 1920,
+      "imageHeight": 1000,
+      "bytes": 327723,
+      "sha256": "b944585dae599886eef0339d722fb0fe5470e47580c7a092e314cfa7086d9be8",
+      "notes": "Additional interaction snapshot; not part of the 567 matrix."
+    },
+    {
+      "file": "screenshots/interactions/section-Works-Section-390-no-preference.png",
+      "sourceUrl": "https://katepearzel.framer.website/",
+      "viewport": {
+        "width": 390,
+        "height": 900
+      },
+      "dpr": 1,
+      "browser": "Chromium 159.0.8154.6",
+      "capturedAt": "2026-12-09T11:26:32.902Z",
+      "state": "section-Works-Section-390-no-preference",
+      "imageWidth": 390,
+      "imageHeight": 900,
+      "bytes": 109942,
+      "sha256": "38739b5f49483bfe1a4aa6ffcf68629d84655603c673e619ce2d60f79e4aad87",
+      "notes": "Additional interaction snapshot; not part of the 567 matrix."
+    },
+    {
+      "file": "screenshots/interactions/section-Work_History-1440-no-preference.png",
+      "sourceUrl": "https://katepearzel.framer.website/",
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "dpr": 1,
+      "browser": "Chromium 159.0.8154.6",
+      "capturedAt": "2026-12-09T11:25:54.200Z",
+      "state": "section-Work_History-1440-no-preference",
+      "imageWidth": 1440,
+      "imageHeight": 1000,
+      "bytes": 159694,
+      "sha256": "81a5073fb77484bdcb40e0ff8c2d9f16b1ba90b61b740a0b0d4e56d3e47c92e4",
+      "notes": "Additional interaction snapshot; not part of the 567 matrix."
+    },
+    {
+      "file": "screenshots/interactions/section-Work_History-1440-reduce.png",
+      "sourceUrl": "https://katepearzel.framer.website/",
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "dpr": 1,
+      "browser": "Chromium 159.0.8154.6",
+      "capturedAt": "2026-12-09T11:27:09.928Z",
+      "state": "section-Work_History-1440-reduce",
+      "imageWidth": 1440,
+      "imageHeight": 1000,
+      "bytes": 159757,
+      "sha256": "352f44dcbca103bedac249f1a42cd92c86bfe3f2faf97cff2f308c1e1163e034",
+      "notes": "Additional interaction snapshot; not part of the 567 matrix."
+    },
+    {
+      "file": "screenshots/interactions/section-Work_History-1920-no-preference.png",
+      "sourceUrl": "https://katepearzel.framer.website/",
+      "viewport": {
+        "width": 1920,
+        "height": 1000
+      },
+      "dpr": 1,
+      "browser": "Chromium 159.0.8154.6",
+      "capturedAt": "2026-12-09T11:25:12.664Z",
+      "state": "section-Work_History-1920-no-preference",
+      "imageWidth": 1920,
+      "imageHeight": 1000,
+      "bytes": 307404,
+      "sha256": "6d4cccf98415451e5c815e1fa8c8cab582642e5d71d3a2b0bfc1d8d1cd346368",
+      "notes": "Additional interaction snapshot; not part of the 567 matrix."
+    },
+    {
+      "file": "screenshots/interactions/section-Work_History-390-no-preference.png",
+      "sourceUrl": "https://katepearzel.framer.website/",
+      "viewport": {
+        "width": 390,
+        "height": 900
+      },
+      "dpr": 1,
+      "browser": "Chromium 159.0.8154.6",
+      "capturedAt": "2026-12-09T11:26:31.036Z",
+      "state": "section-Work_History-390-no-preference",
+      "imageWidth": 390,
+      "imageHeight": 900,
+      "bytes": 174703,
+      "sha256": "67f58b50d723088c8d9510e79b75349d4c20db49f14237fea184bbf82e10c577",
+      "notes": "Additional interaction snapshot; not part of the 567 matrix."
+    }
+  ],
+  "recording": {
+    "file": "references/motion/page@afc31f50471282e99360f919a31224be.webm",
+    "size": {
+      "width": 1280,
+      "height": 888
+    },
+    "notes": "Browser recording of focused desktop interactions; capture timing is lab evidence, not exact authored durations.",
+    "bytes": 10444979,
+    "sha256": "545dc96d65d574e059744704443ea6fbe7d0678d25683ff0d114d07528021f2c",
+    "startedAt": "2026-12-09T11:42:55.852Z",
+    "finishedAt": "2026-12-09T11:43:31.365Z"
+  }
+}

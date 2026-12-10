@@ -1,45 +1,30 @@
 # Progress Tracker
 
-Updated: 2026-12-09 (Asia/Manila).
-Phase 0 — Project Preparation: completed and approved by the owner.
-Next phase: Phase 1 — Existing Framer Website Audit, pending the owner's next instruction.
-No Phase 1 work is authorized or started.
+Updated: 2026-12-10 (Asia/Manila). Phase 0 completed/approved. Phase 1 audit completed and finally approved. Phase 2 ready, not started; await a separate explicit instruction.
 
-## Verified completed work
-- [x] Environment, authorized root, origin, history, and original working-tree inventory inspected.
-- [x] Both GitHub accounts authenticated; ax-support remains active and kasaneii remains available.
-- [x] Repository-specific Git credential resolution verified through GitHub's identity API as kasaneii.
-- [x] Repository owner and admin/write permissions verified independently of author configuration.
-- [x] Repository-local author name/email and credential isolation configured.
-- [x] Original main baseline recorded and preserved.
-- [x] Owner explicitly waived backup branch and file backups.
-- [x] migration/framer-to-nextjs created and authorized legacy cleanup completed.
-- [x] All eight required documentation/configuration files created and reviewed.
-- [x] Preparation integrity, whitespace, links, file scope, and ignore rules validated.
-- [x] Codex installation and ChatGPT sign-in confirmed by the owner.
-- [x] Owner approved Phase 0 and separately authorized its checkpoint commit and migration-only push.
+## Checkpoints
 
-## Approved Git checkpoint
-Commit message: chore: prepare repository for Framer portfolio migration.
-Branch: migration/framer-to-nextjs.
-Intended remote branch: origin/migration/framer-to-nextjs.
-The exact resulting hash, push result, and clean-working-tree verification are recorded in the final execution summary and Git history. This document does not embed its own commit hash.
-The original main baseline remains 0bada3cccb1cb7594e09e17bc4bfd3dc2250909b. Do not merge, push main, force-push, or delete remote branches.
+Phase 0 checkpoint: e3dd687dd565de572a905ddcf2f33683b358eeca. Main remains 0bada3cccb1cb7594e09e17bc4bfd3dc2250909b. The Phase 1 checkpoint is authorized on migration/framer-to-nextjs with message "docs: complete Framer portfolio audit and migration plan"; its resulting hash and live synchronization are reported after execution. No main merge/push or deployment is authorized.
 
-## Pending work
-- [ ] Receive the next explicit instruction before starting Phase 1.
-- [ ] Audit the Framer source only after that authorization.
-- [ ] Validate provisional architecture, detailed specifications, versions, and estimates during the audit.
-- [ ] Initialize the application only in approved Phase 2.
-All Phase 1–11 implementation tasks remain pending.
+## Completed audit and resolved decisions
 
-## Known issues and limits
-PowerShell blocks npm.ps1; use npm.cmd/npx.cmd. No system policy was changed.
-The owner waived legacy backups; discarded uncommitted work has no promised recovery path. Committed history remains intact.
-Repository-local authentication depends on the installed GitHub CLI path and stored kasaneii credentials. Ordinary gh commands still default to ax-support; use the account-specific workflow in the closure report.
-Pre-push GitHub inspection found no webhooks, deployments, environments, Actions workflows, checks, or statuses suggesting an automatic deployment. Installed-app listing returned HTTP 403, so absence of all external integrations could not be independently established. No Vercel configuration or deployment was requested.
-No application exists, so build, lint, visual comparison, and browser tests are not applicable to this checkpoint.
+- [x] 20 valid routes and one discovered 404; 10 homepage sections, 18 patterns and 8 template families.
+- [x] 567 matrix screenshots, 53 interaction screenshots, recording, 296 initial downloads, 47 inline references and 13 extra posters preserved.
+- [x] 28 Mux references (14 details / 14 previews) and downloaded showreel inventoried; master count/size explicitly unknown.
+- [x] Final audit approval; original-video delivery explicitly resequenced for initialization and non-video work.
+- [x] Overflow and navigation repairs plus non-disruptive accessibility approved for later implementation.
+- [x] Motion evidence approved for foundation/layout; exact calibration deferred to Phase 6.
+- [x] Lenis remains mandatory with one GSAP ticker, ScrollTrigger, cleanup, native touch/reduced motion, anchors/history/restoration, nested/horizontal/sticky compatibility.
+- [x] A/B/C storage separation approved; scoped local-reference exclusions applied.
 
-## Next steps
-Wait for the owner's next instruction. Phase 0 approval does not start Phase 1.
-See [Phase 0 report](migration/PHASE-0-REPORT.md) for the approved cleanup inventory, validation, authentication workflow, and checkpoint authorization.
+## Deferred requirements
+
+- [ ] Separate Phase 2 start instruction.
+- [ ] Mandatory original 15 videos delivered; original-to-preview mapping, total size and production hosting resolved before video-dependent completion and deployment.
+- [ ] LumenVoice Previous / Techsourcify Next destinations confirmed before affected navigation/inner-page implementation; not an initialization blocker.
+- [ ] External backup destination approved, copy created and hash/restore verification completed.
+- [ ] Owner/client/photo/icon/music/font rights and exact provenance cleared before affected production use; General Sans restrictions handled.
+- [ ] Exact motion calibrated in Phase 6; browser/touch/accessibility/performance QA in later phases.
+- [ ] Remaining material visual, SEO/contact, badge/telemetry, hosting and acceptance decisions resolved before dependent work.
+
+The revised estimate remains 17.5-27.5 working days for Phases 2-11 (20-31 total planning allowance), excluding delays. No unresolved requirement is marked completed. See [closure decisions](migration/PHASE-1-CLOSURE.md).

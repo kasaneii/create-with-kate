@@ -45,8 +45,26 @@ Thumbs.db
 Desktop.ini
 $RECYCLE.BIN/
 
-# Playwright generated results (reference screenshots remain tracked)
+# Playwright generated results
 /playwright-report/
 /test-results/
 /blob-report/
 /playwright/.cache/
+
+# Phase 1 owner-approved local references: preserve on disk, exclude from Git
+/docs/migration/screenshots/
+/docs/migration/evidence/
+/docs/migration/references/
+# Historical snapshot generators/validators; superseded by closure validation
+/docs/migration/tooling/update-project-docs.cjs
+/docs/migration/tooling/record-overflow.cjs
+/docs/migration/tooling/final-polish.cjs
+/docs/migration/tooling/apply-final-review-decisions.cjs
+/docs/migration/tooling/build-readiness-details.cjs
+/docs/migration/tooling/build-readiness-report.cjs
+/docs/migration/tooling/build-storage-review.cjs
+/docs/migration/tooling/build-report.cjs
+/docs/migration/tooling/validate.cjs
+/docs/migration/tooling/validate-readiness.cjs
+/docs/migration/validation.json
+/docs/migration/readiness-validation.json

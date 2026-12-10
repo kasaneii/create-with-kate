@@ -1,0 +1,180 @@
+{
+  "count": 18,
+  "countingRule": "18 reusable visual/behavioral patterns, not implementation file count",
+  "components": [
+    {
+      "id": "C01",
+      "name": "Site header",
+      "evidenceRoute": "/",
+      "evidence": "evidence/pages-wide/home.json",
+      "behavior": "Fixed identity, PH clock, email CTA, menu trigger; mobile condenses identity",
+      "classification": "Verified pattern; proposed component boundary"
+    },
+    {
+      "id": "C02",
+      "name": "Overlay navigation",
+      "evidenceRoute": "/",
+      "evidence": "evidence/pages-wide/home.json",
+      "behavior": "Six route links; desktop two-column and mobile single-column variants",
+      "classification": "Verified pattern; proposed component boundary"
+    },
+    {
+      "id": "C03",
+      "name": "Live clock",
+      "evidenceRoute": "/",
+      "evidence": "evidence/pages-wide/home.json",
+      "behavior": "Based in PH time display",
+      "classification": "Verified pattern; proposed component boundary"
+    },
+    {
+      "id": "C04",
+      "name": "Site footer",
+      "evidenceRoute": "/work",
+      "evidence": "evidence/pages-wide/work.json",
+      "behavior": "Brand, navigation/social/back-to-top links",
+      "classification": "Verified pattern; proposed component boundary"
+    },
+    {
+      "id": "C05",
+      "name": "Contact CTA",
+      "evidenceRoute": "/work",
+      "evidence": "evidence/pages-wide/work.json",
+      "behavior": "Large heading, contact tags, booking avatar control",
+      "classification": "Verified pattern; proposed component boundary"
+    },
+    {
+      "id": "C06",
+      "name": "Project card",
+      "evidenceRoute": "/work",
+      "evidence": "evidence/pages-wide/work.json",
+      "behavior": "Media, title, category, year, roles; hover preview",
+      "classification": "Verified pattern; proposed component boundary"
+    },
+    {
+      "id": "C07",
+      "name": "Role ticker",
+      "evidenceRoute": "/work",
+      "evidence": "evidence/pages-wide/work.json",
+      "behavior": "Repeating horizontal role labels",
+      "classification": "Verified pattern; proposed component boundary"
+    },
+    {
+      "id": "C08",
+      "name": "Link/button label",
+      "evidenceRoute": "/",
+      "evidence": "evidence/pages-wide/home.json",
+      "behavior": "Duplicated text for hover transitions and underline",
+      "classification": "Verified pattern; proposed component boundary"
+    },
+    {
+      "id": "C09",
+      "name": "Project facts",
+      "evidenceRoute": "/work/lumenvoice",
+      "evidence": "evidence/pages-wide/work--lumenvoice.json",
+      "behavior": "Year, roles/services, niche, external link",
+      "classification": "Verified pattern; proposed component boundary"
+    },
+    {
+      "id": "C10",
+      "name": "Media gallery",
+      "evidenceRoute": "/work/lumenvoice",
+      "evidence": "evidence/pages-wide/work--lumenvoice.json",
+      "behavior": "Original image/video compositions with source-specific crop",
+      "classification": "Verified pattern; proposed component boundary"
+    },
+    {
+      "id": "C11",
+      "name": "Related collection",
+      "evidenceRoute": "/work/lumenvoice",
+      "evidence": "evidence/pages-wide/work--lumenvoice.json",
+      "behavior": "Two related project cards; case variant",
+      "classification": "Verified pattern; proposed component boundary"
+    },
+    {
+      "id": "C12",
+      "name": "Previous/next controls",
+      "evidenceRoute": "/work/lumenvoice",
+      "evidence": "evidence/pages-wide/work--lumenvoice.json",
+      "behavior": "Project sequence controls; source malformed URL defect",
+      "classification": "Verified pattern; proposed component boundary"
+    },
+    {
+      "id": "C13",
+      "name": "Case-study card",
+      "evidenceRoute": "/case-study",
+      "evidence": "evidence/pages-wide/case-study.json",
+      "behavior": "Case image, title, stack and category",
+      "classification": "Verified pattern; proposed component boundary"
+    },
+    {
+      "id": "C14",
+      "name": "Custom cursor",
+      "evidenceRoute": "/",
+      "evidence": "evidence/pages-wide/home.json",
+      "behavior": "Fixed pointer-following visual on desktop",
+      "classification": "Verified pattern; proposed component boundary"
+    },
+    {
+      "id": "C15",
+      "name": "Avatar booking control",
+      "evidenceRoute": "/",
+      "evidence": "evidence/pages-wide/home.json",
+      "behavior": "Portrait plus YOU and booking link",
+      "classification": "Verified pattern; proposed component boundary"
+    },
+    {
+      "id": "C16",
+      "name": "Social icon link",
+      "evidenceRoute": "/contact",
+      "evidence": "evidence/pages-wide/contact.json",
+      "behavior": "External destination icons and labels",
+      "classification": "Verified pattern; proposed component boundary"
+    },
+    {
+      "id": "C17",
+      "name": "Tag/pill",
+      "evidenceRoute": "/",
+      "evidence": "evidence/pages-wide/home.json",
+      "behavior": "Service, role and contact label variants",
+      "classification": "Verified pattern; proposed component boundary"
+    },
+    {
+      "id": "C18",
+      "name": "Responsive page hero",
+      "evidenceRoute": "/work",
+      "evidence": "evidence/pages-wide/work.json",
+      "behavior": "Listing/title variants; preserve distinctions",
+      "classification": "Verified pattern; proposed component boundary"
+    }
+  ],
+  "pageSpecific": {
+    "home": [
+      "Hero artwork/text",
+      "Experience/service introduction",
+      "Showreel expansion",
+      "Work history",
+      "Services panel",
+      "Technology letter composition",
+      "Testimonial stack"
+    ],
+    "resume": [
+      "Profile introduction",
+      "Resume section navigation",
+      "Experience and education entries",
+      "CV download"
+    ],
+    "playground": [
+      "Pannable image field"
+    ],
+    "contact": [
+      "Contact action panel",
+      "Contact graphic"
+    ],
+    "case-detail": [
+      "Editorial overview/challenges/final thoughts"
+    ],
+    "work-detail": [
+      "Overview/tool/problem/solution/impact facts"
+    ]
+  }
+}

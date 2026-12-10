@@ -1,0 +1,26 @@
+const {chromium,save,slug,settle,snapshot,OUT}=require('./audit-common.cjs');const fs=require('fs'),path=require('path');
+(async()=>{
+const browser=await chromium.launch({headless:true});const out={boundaries:[],navigation:[],menu:[],scroll:[],renderRechecks:[]};const ctx=await browser.newContext({viewport:{width:1440,height:1000},deviceScaleFactor:1,locale:'en-US',timezoneId:'Asia/Manila'});
+const page=await ctx.newPage();page.setDefaultTimeout(15000);
+for(const route of ['/resume','/work','/contact','/case-study','/case-study/molly','/playground','/work/:yIyi0lGqy']){
+const r=await page.goto('https://katepearzel.framer.website'+route,{waitUntil:'domcontentloaded'});await page.waitForTimeout(3500);await settle(page);const d=await snapshot(page);d.route=route;d.httpStatus=r.status();save('evidence/pages-settled/'+slug(route)+'.json',d);out.renderRechecks.push({route,status:r.status(),textLength:d.text.length,height:d.scroll.height,title:d.title,images:d.images.length});
+}
+for(const route of ['/','/work','/work/lumenvoice']){
+ await page.goto('https://katepearzel.framer.website'+route,{waitUntil:'domcontentloaded'});await page.waitForTimeout(3500);
+ for(const width of [809,810,1199,1200,1727,1728]){
+ await page.setViewportSize({width,height:1000});await page.waitForTimeout(500);const d=await snapshot(page);save('evidence/breakpoints/'+slug(route)+'-'+width+'.json',{route,width,nodes:d.nodes,typography:d.typography,scroll:d.scroll,scrollables:d.scrollables,headings:d.headings});
+ out.boundaries.push({route,width,documentWidth:d.scroll.width,height:d.scroll.height,visibleH1:d.headings.filter(h=>h.visible&&h.tag==='h1').map(h=>h.text.slice(0,60)),sticky:d.nodes.filter(n=>n.style.position==='sticky').map(n=>n.name),textLength:d.text.length});
+ }
+}
+await page.setViewportSize({width:1440,height:1000});await page.goto('https://katepearzel.framer.website/',{waitUntil:'domcontentloaded'});await page.waitForTimeout(3500);
+out.scrollSource=await page.evaluate(()=>({htmlClass:document.documentElement.className,globalLenisConstructor:typeof window.Lenis,inlineMentions:[...document.scripts].filter(s=>!s.src&&/lenis/i.test(s.textContent)).map(s=>({length:s.textContent.length,options:s.textContent.match(/(?:lerp|smoothWheel|syncTouch|duration|wheelMultiplier|touchMultiplier)\s*:\s*[\w.]+/g)})),lenisResources:performance.getEntriesByType('resource').filter(r=>/lenis/i.test(r.name)).map(r=>r.name)}));
+await page.mouse.click(1410,30);await page.waitForTimeout(1800);
+out.menu.push({state:'opened',data:await page.evaluate(()=>{const a=[...document.querySelectorAll('a')].find(a=>a.textContent.includes('Case Studies'));const parent=a?.closest('[data-framer-name]');return{menuLinkPresent:!!a,rect:a?.getBoundingClientRect().toJSON(),bodyOverflow:getComputedStyle(document.body).overflow,htmlOverflow:getComputedStyle(document.documentElement).overflow,ariaModal:document.querySelectorAll('[aria-modal=true]').length,dialogs:document.querySelectorAll('[role=dialog]').length}})});
+await page.keyboard.press('Escape');await page.waitForTimeout(800);out.menu.push({state:'after-escape',data:await page.evaluate(()=>{const a=[...document.querySelectorAll('a')].find(a=>a.textContent.includes('Case Studies'));return{exists:!!a,rect:a?.getBoundingClientRect().toJSON()}})});
+const menuWork=page.locator('a').filter({hasText:/^Work\s*Work$/}).first();if(await menuWork.count()){try{await menuWork.click();await page.waitForURL('**/work',{timeout:15000});await page.waitForTimeout(1200);out.navigation.push({test:'menu-work',url:page.url(),y:await page.evaluate(()=>scrollY)});}catch(e){out.navigation.push({test:'menu-work',url:page.url(),error:e.message.split('\n')[0]});}}
+await page.goto('https://katepearzel.framer.website/work',{waitUntil:'domcontentloaded'});await page.waitForTimeout(3500);
+let link=page.locator('a[href*="/work/lumenvoice"]').first();if(await link.count()){const start=Date.now();await link.click();try{await page.waitForURL('**/work/lumenvoice**',{timeout:15000})}catch{}await page.waitForTimeout(1500);out.navigation.push({test:'work-card',url:page.url(),elapsedMs:Date.now()-start,y:await page.evaluate(()=>scrollY)});await page.goBack({waitUntil:'domcontentloaded'});await page.waitForTimeout(1500);out.navigation.push({test:'back',url:page.url(),y:await page.evaluate(()=>scrollY)});await page.goForward({waitUntil:'domcontentloaded'});await page.waitForTimeout(1500);out.navigation.push({test:'forward',url:page.url(),y:await page.evaluate(()=>scrollY)});}
+await page.goto('https://katepearzel.framer.website/',{waitUntil:'domcontentloaded'});await page.waitForTimeout(3500);await page.mouse.move(700,500);await page.mouse.wheel(0,1200);await page.waitForTimeout(1800);const before=await page.evaluate(()=>scrollY);await page.keyboard.press('PageDown');await page.waitForTimeout(1800);out.scroll.push({test:'settled-PageDown',before,after:await page.evaluate(()=>scrollY)});
+const clock=await page.locator('body').innerText();out.clockSample=clock.match(/\b\d{1,2}:\d{2}\s?[AP]M\b/)?.[0]||null;
+save('evidence/supplemental.json',out);await browser.close();console.log(JSON.stringify({boundaries:out.boundaries.length,renderRechecks:out.renderRechecks,navigation:out.navigation,scroll:out.scroll,scrollSource:out.scrollSource}));
+})().catch(e=>{console.error(e.message);process.exitCode=1});

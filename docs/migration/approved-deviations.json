@@ -1,0 +1,76 @@
+{
+  "reviewDate": "2026-12-10",
+  "upcountry": {
+    "status": "Approved in principle; implementation pending",
+    "widths": [
+      {
+        "route": "/case-study/upcountry-manpower-agency",
+        "viewport": 768,
+        "documentWidth": 1500,
+        "file": "screenshots/case-study--upcountry-manpower-agency/768x900/revealed-full-page.png",
+        "evidence": "evidence/viewports/case-study--upcountry-manpower-agency/768.json"
+      },
+      {
+        "route": "/case-study/upcountry-manpower-agency",
+        "viewport": 430,
+        "documentWidth": 824,
+        "file": "screenshots/case-study--upcountry-manpower-agency/430x900/revealed-full-page.png",
+        "evidence": "evidence/viewports/case-study--upcountry-manpower-agency/430.json"
+      },
+      {
+        "route": "/case-study/upcountry-manpower-agency",
+        "viewport": 390,
+        "documentWidth": 744,
+        "file": "screenshots/case-study--upcountry-manpower-agency/390x900/revealed-full-page.png",
+        "evidence": "evidence/viewports/case-study--upcountry-manpower-agency/390.json"
+      },
+      {
+        "route": "/case-study/upcountry-manpower-agency",
+        "viewport": 375,
+        "documentWidth": 714,
+        "file": "screenshots/case-study--upcountry-manpower-agency/375x900/revealed-full-page.png",
+        "evidence": "evidence/viewports/case-study--upcountry-manpower-agency/375.json"
+      },
+      {
+        "route": "/case-study/upcountry-manpower-agency",
+        "viewport": 320,
+        "documentWidth": 604,
+        "file": "screenshots/case-study--upcountry-manpower-agency/320x900/revealed-full-page.png",
+        "evidence": "evidence/viewports/case-study--upcountry-manpower-agency/320.json"
+      }
+    ],
+    "rootCause": "Mobile .framer-1ehgxp6 Content rule sets width:200%; at 390 viewport, 366px Core Info parent produces 732px child at x=12 and 744px scroll width. Flex shrink 0 and visible overflow permit the excess.",
+    "evidence": "evidence/upcountry-root-cause.json",
+    "fix": "Use available-width content (100%, min-width:0) and preserve intended wrapping/flex sizing at mobile; avoid global overflow hiding.",
+    "phase": "3 shared responsive foundation; 5 case-study implementation; 7 boundary validation",
+    "visualImpact": "Removes unintended horizontal expansion/panning and restores facts within existing gutters; typography/color/content unchanged; expected line wraps follow available width."
+  },
+  "brokenNavigation": {
+    "status": "Repair approved in principle; destinations unresolved",
+    "links": [
+      {
+        "page": "/work/lumenvoice",
+        "label": "Previous",
+        "currentDestination": "https://katepearzel.framer.website/work/:yIyi0lGqy#hero",
+        "status": 404,
+        "intendedDestination": null,
+        "proposedDestination": null,
+        "decision": "Owner confirmation required: no verified predecessor before LumenVoice or successor after Techsourcify. Do not invent wrap-around or redirect."
+      },
+      {
+        "page": "/work/techsourcify",
+        "label": "Next",
+        "currentDestination": "https://katepearzel.framer.website/work/:yIyi0lGqy#hero",
+        "status": 404,
+        "intendedDestination": null,
+        "proposedDestination": null,
+        "decision": "Owner confirmation required: no verified predecessor before LumenVoice or successor after Techsourcify. Do not invent wrap-around or redirect."
+      }
+    ]
+  },
+  "accessibility": {
+    "approved": "Semantic HTML, labels, keyboard/focus/visible focus, reduced motion, alt text, accessible components and native touch when visually non-disruptive",
+    "separateApproval": "Material appearance changes such as contrast palette, persistent control changes, layout/type changes or prominent alternate navigation",
+    "implementation": "Later phases only"
+  }
+}

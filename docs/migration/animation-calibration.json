@@ -1,0 +1,298 @@
+{
+  "reviewDate": "2026-12-10",
+  "familyCount": 16,
+  "fullyExactSpecifications": 0,
+  "runtimeMeasuredFamilies": 7,
+  "visualOnlyPrimaryFamilies": 9,
+  "additionalInvestigationFamilies": 5,
+  "calibrations": [
+    {
+      "id": "A01",
+      "name": "Global wheel smoothing",
+      "classification": [
+        "Runtime behavior measured",
+        "Requires implementation-stage calibration"
+      ],
+      "exactSpecificationsVerified": "No complete exact authored specification",
+      "evidence": [
+        "evidence/interactions.json",
+        "screenshots/interactions/section-Intro-1440-no-preference.png"
+      ],
+      "missingSpecifications": "Exact source Lenis version/config; response across real devices",
+      "proposedImplementation": "Lenis single GSAP ticker",
+      "calibrationMethod": "Compare implementation with saved numeric/visual references at matched viewport/input; log state samples, adjust owned timeline/config, test reverse/repeat/reduced motion and navigation cleanup.",
+      "implementationBlocker": "No foundation blocker; Phase 6 calibration and later QA required"
+    },
+    {
+      "id": "A02",
+      "name": "Entrance/loader layers",
+      "classification": [
+        "Visual reference available",
+        "Requires implementation-stage calibration",
+        "Requires additional investigation"
+      ],
+      "exactSpecificationsVerified": "No complete exact authored specification",
+      "evidence": [
+        "evidence/interactions.json",
+        "screenshots/interactions/entrance-1440-no-preference-initial.png",
+        "screenshots/interactions/entrance-1440-no-preference-settled.png"
+      ],
+      "missingSpecifications": "Loader/hero start/end sequence, duration, delay, easing and split granularity",
+      "proposedImplementation": "GSAP timeline only after timing follow-up",
+      "calibrationMethod": "Before Phase 6 acceptance, recapture isolated source at fixed scroll/time samples and slow/reverse input; log bounding boxes/transforms/opacity, fit timeline, compare side-by-side and approve deviation if source becomes unavailable.",
+      "implementationBlocker": "Does not block app foundation/static layout; blocks claiming calibrated motion parity until investigated"
+    },
+    {
+      "id": "A03",
+      "name": "Intro scale with sticky layout",
+      "classification": [
+        "Runtime behavior measured",
+        "Requires implementation-stage calibration"
+      ],
+      "exactSpecificationsVerified": "No complete exact authored specification",
+      "evidence": [
+        "evidence/interactions.json",
+        "screenshots/interactions/section-Intro-1920-no-preference.png"
+      ],
+      "missingSpecifications": "Exact scroll start/end and scale curve at each breakpoint",
+      "proposedImplementation": "ScrollTrigger scrub with CSS sticky; measure endpoints",
+      "calibrationMethod": "Compare implementation with saved numeric/visual references at matched viewport/input; log state samples, adjust owned timeline/config, test reverse/repeat/reduced motion and navigation cleanup.",
+      "implementationBlocker": "No foundation blocker; Phase 6 calibration and later QA required"
+    },
+    {
+      "id": "A04",
+      "name": "Showreel sticky/size composition",
+      "classification": [
+        "Visual reference available",
+        "Requires implementation-stage calibration",
+        "Requires additional investigation"
+      ],
+      "exactSpecificationsVerified": "No complete exact authored specification",
+      "evidence": [
+        "evidence/pages-wide/home.json"
+      ],
+      "missingSpecifications": "Video expansion geometry, pin/sticky transitions and scrub curve",
+      "proposedImplementation": "ScrollTrigger size/transform mapping; CSS sticky",
+      "calibrationMethod": "Before Phase 6 acceptance, recapture isolated source at fixed scroll/time samples and slow/reverse input; log bounding boxes/transforms/opacity, fit timeline, compare side-by-side and approve deviation if source becomes unavailable.",
+      "implementationBlocker": "Does not block app foundation/static layout; blocks claiming calibrated motion parity until investigated"
+    },
+    {
+      "id": "A05",
+      "name": "Project hover image and preview",
+      "classification": [
+        "Runtime behavior measured",
+        "Requires implementation-stage calibration"
+      ],
+      "exactSpecificationsVerified": "No complete exact authored specification",
+      "evidence": [
+        "evidence/interactions.json",
+        "screenshots/interactions/project-hover-1440-no-preference.png"
+      ],
+      "missingSpecifications": "Authored easing/duration and preview playback/focus policy",
+      "proposedImplementation": "GSAP tween or CSS transition with media play/pause",
+      "calibrationMethod": "Compare implementation with saved numeric/visual references at matched viewport/input; log state samples, adjust owned timeline/config, test reverse/repeat/reduced motion and navigation cleanup.",
+      "implementationBlocker": "No foundation blocker; Phase 6 calibration and later QA required"
+    },
+    {
+      "id": "A06",
+      "name": "Menu transition",
+      "classification": [
+        "Visual reference available",
+        "Requires implementation-stage calibration"
+      ],
+      "exactSpecificationsVerified": "No complete exact authored specification",
+      "evidence": [
+        "evidence/focused-interactions.json",
+        "screenshots/interactions/menu-open-1440-no-preference.png",
+        "screenshots/interactions/menu-toggle-1440-no-preference.png",
+        "references/motion/page@afc31f50471282e99360f919a31224be.webm"
+      ],
+      "missingSpecifications": "Overlay sequence/easing, keyboard/focus behavior for approved accessible version",
+      "proposedImplementation": "Scoped GSAP timeline plus semantic dialog/focus handling",
+      "calibrationMethod": "Compare implementation with saved numeric/visual references at matched viewport/input; log state samples, adjust owned timeline/config, test reverse/repeat/reduced motion and navigation cleanup.",
+      "implementationBlocker": "No foundation blocker; Phase 6 calibration and later QA required"
+    },
+    {
+      "id": "A07",
+      "name": "Navigation page transition",
+      "classification": [
+        "Visual reference available",
+        "Requires implementation-stage calibration",
+        "Requires additional investigation"
+      ],
+      "exactSpecificationsVerified": "No complete exact authored specification",
+      "evidence": [
+        "evidence/focused-interactions.json",
+        "screenshots/interactions/route-transition-detail.png",
+        "references/motion/page@afc31f50471282e99360f919a31224be.webm"
+      ],
+      "missingSpecifications": "Exit/entry curve and race-free navigation/history policy",
+      "proposedImplementation": "Next navigation plus scoped exit/enter if confirmed; no arbitrary loader",
+      "calibrationMethod": "Before Phase 6 acceptance, recapture isolated source at fixed scroll/time samples and slow/reverse input; log bounding boxes/transforms/opacity, fit timeline, compare side-by-side and approve deviation if source becomes unavailable.",
+      "implementationBlocker": "Does not block app foundation/static layout; blocks claiming calibrated motion parity until investigated"
+    },
+    {
+      "id": "A08",
+      "name": "Horizontal repeating tickers",
+      "classification": [
+        "Runtime behavior measured",
+        "Requires implementation-stage calibration"
+      ],
+      "exactSpecificationsVerified": "Partial: sampled linear timing/keyframes exact; full responsive authored specification not verified",
+      "evidence": [
+        "evidence/pages-wide/home.json",
+        "screenshots/interactions/section-CTA-1440-no-preference.png"
+      ],
+      "missingSpecifications": "All track lengths/speeds/repeat/resume at each layout",
+      "proposedImplementation": "CSS/GSAP loop with duplicated visual track and one accessible copy",
+      "calibrationMethod": "Compare implementation with saved numeric/visual references at matched viewport/input; log state samples, adjust owned timeline/config, test reverse/repeat/reduced motion and navigation cleanup.",
+      "implementationBlocker": "No foundation blocker; Phase 6 calibration and later QA required"
+    },
+    {
+      "id": "A09",
+      "name": "Custom cursor follow",
+      "classification": [
+        "Runtime behavior measured",
+        "Requires implementation-stage calibration"
+      ],
+      "exactSpecificationsVerified": "No complete exact authored specification",
+      "evidence": [
+        "evidence/focused-interactions.json",
+        "references/motion/page@afc31f50471282e99360f919a31224be.webm"
+      ],
+      "missingSpecifications": "Pointer smoothing/easing and interaction variants",
+      "proposedImplementation": "GSAP quickTo or pointer transform; disable coarse pointer",
+      "calibrationMethod": "Compare implementation with saved numeric/visual references at matched viewport/input; log state samples, adjust owned timeline/config, test reverse/repeat/reduced motion and navigation cleanup.",
+      "implementationBlocker": "No foundation blocker; Phase 6 calibration and later QA required"
+    },
+    {
+      "id": "A10",
+      "name": "Technology letter composition",
+      "classification": [
+        "Visual reference available",
+        "Requires implementation-stage calibration",
+        "Requires additional investigation"
+      ],
+      "exactSpecificationsVerified": "No complete exact authored specification",
+      "evidence": [
+        "evidence/interactions.json",
+        "screenshots/interactions/section-Tech_Stack-1920-no-preference.png"
+      ],
+      "missingSpecifications": "Letter ordering, stagger, scrubbing and responsive timeline",
+      "proposedImplementation": "GSAP scoped letters; assess SplitText only if needed",
+      "calibrationMethod": "Before Phase 6 acceptance, recapture isolated source at fixed scroll/time samples and slow/reverse input; log bounding boxes/transforms/opacity, fit timeline, compare side-by-side and approve deviation if source becomes unavailable.",
+      "implementationBlocker": "Does not block app foundation/static layout; blocks claiming calibrated motion parity until investigated"
+    },
+    {
+      "id": "A11",
+      "name": "Testimonial sticky composition",
+      "classification": [
+        "Visual reference available",
+        "Requires implementation-stage calibration"
+      ],
+      "exactSpecificationsVerified": "No complete exact authored specification",
+      "evidence": [
+        "evidence/viewports/home/1920.json",
+        "screenshots/interactions/section-Testimonial-1920-no-preference.png"
+      ],
+      "missingSpecifications": "Sticky thresholds and any transform/reverse behavior",
+      "proposedImplementation": "CSS sticky with ScrollTrigger only for measured transforms",
+      "calibrationMethod": "Compare implementation with saved numeric/visual references at matched viewport/input; log state samples, adjust owned timeline/config, test reverse/repeat/reduced motion and navigation cleanup.",
+      "implementationBlocker": "No foundation blocker; Phase 6 calibration and later QA required"
+    },
+    {
+      "id": "A12",
+      "name": "Contact/footer sticky composition",
+      "classification": [
+        "Visual reference available",
+        "Requires implementation-stage calibration"
+      ],
+      "exactSpecificationsVerified": "No complete exact authored specification",
+      "evidence": [
+        "evidence/viewports/home/1920.json",
+        "screenshots/interactions/section-CTA-1920-no-preference.png"
+      ],
+      "missingSpecifications": "Stacking thresholds and footer overlap behavior",
+      "proposedImplementation": "CSS sticky; measure stacking and refresh",
+      "calibrationMethod": "Compare implementation with saved numeric/visual references at matched viewport/input; log state samples, adjust owned timeline/config, test reverse/repeat/reduced motion and navigation cleanup.",
+      "implementationBlocker": "No foundation blocker; Phase 6 calibration and later QA required"
+    },
+    {
+      "id": "A13",
+      "name": "Link label hover",
+      "classification": [
+        "Visual reference available",
+        "Requires implementation-stage calibration",
+        "Requires additional investigation"
+      ],
+      "exactSpecificationsVerified": "No complete exact authored specification",
+      "evidence": [
+        "evidence/pages-wide/contact.json"
+      ],
+      "missingSpecifications": "Exact label transition direction/easing/duration across controls",
+      "proposedImplementation": "CSS transition; preserve keyboard equivalent",
+      "calibrationMethod": "Before Phase 6 acceptance, recapture isolated source at fixed scroll/time samples and slow/reverse input; log bounding boxes/transforms/opacity, fit timeline, compare side-by-side and approve deviation if source becomes unavailable.",
+      "implementationBlocker": "Does not block app foundation/static layout; blocks claiming calibrated motion parity until investigated"
+    },
+    {
+      "id": "A14",
+      "name": "Playground image field pan",
+      "classification": [
+        "Runtime behavior measured",
+        "Requires implementation-stage calibration"
+      ],
+      "exactSpecificationsVerified": "No complete exact authored specification",
+      "evidence": [
+        "evidence/focused-interactions.json",
+        "screenshots/interactions/playground-wheel.png",
+        "screenshots/interactions/playground-drag.png",
+        "references/motion/page@afc31f50471282e99360f919a31224be.webm"
+      ],
+      "missingSpecifications": "Drag/wheel inertia, wrapping and touch/keyboard-equivalent behavior",
+      "proposedImplementation": "Dedicated pointer/gesture controller, Lenis exclusion",
+      "calibrationMethod": "Compare implementation with saved numeric/visual references at matched viewport/input; log state samples, adjust owned timeline/config, test reverse/repeat/reduced motion and navigation cleanup.",
+      "implementationBlocker": "No foundation blocker; Phase 6 calibration and later QA required"
+    },
+    {
+      "id": "A15",
+      "name": "Anchor scrolling",
+      "classification": [
+        "Runtime behavior measured",
+        "Requires implementation-stage calibration"
+      ],
+      "exactSpecificationsVerified": "No complete exact authored specification",
+      "evidence": [
+        "evidence/focused-interactions.json",
+        "screenshots/interactions/resume-anchor-experience.png",
+        "references/motion/page@afc31f50471282e99360f919a31224be.webm"
+      ],
+      "missingSpecifications": "Anchor offsets/focus/restoration policy across navigation",
+      "proposedImplementation": "Single route/hash scroll coordinator with Lenis/native fallback",
+      "calibrationMethod": "Compare implementation with saved numeric/visual references at matched viewport/input; log state samples, adjust owned timeline/config, test reverse/repeat/reduced motion and navigation cleanup.",
+      "implementationBlocker": "No foundation blocker; Phase 6 calibration and later QA required"
+    },
+    {
+      "id": "A16",
+      "name": "Video playback",
+      "classification": [
+        "Visual reference available",
+        "Requires implementation-stage calibration"
+      ],
+      "exactSpecificationsVerified": "No complete exact authored specification",
+      "evidence": [
+        "asset-manifest.json"
+      ],
+      "missingSpecifications": "Original files, exact clip identity, in-view triggers and all playback conditions",
+      "proposedImplementation": "Native video after originals supplied; preserve source controls/autoplay",
+      "calibrationMethod": "Compare implementation with saved numeric/visual references at matched viewport/input; log state samples, adjust owned timeline/config, test reverse/repeat/reduced motion and navigation cleanup.",
+      "implementationBlocker": "Blocks media-specific implementation until approved originals/mapping; does not technically block isolated app foundation"
+    }
+  ],
+  "ownerDecision": {
+    "date": "2026-12-10",
+    "foundationLayoutEvidenceApproved": true,
+    "exactParityVerified": false,
+    "calibrationPhase": 6,
+    "lenisMandatory": true
+  }
+}

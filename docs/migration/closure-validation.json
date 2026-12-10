@@ -1,0 +1,86 @@
+{
+  "reviewDate": "2026-12-10",
+  "checkedAt": "2026-12-10T08:03:53.199Z",
+  "failures": [],
+  "warnings": [
+    "Original/export identities and sizes unknown for 28 Mux references.",
+    "Rights, navigation endpoints, original delivery/mapping/hosting and external backup remain deferred; video delivery does not block initialization.",
+    "Exact motion parity not verified; Phase 6 calibration permitted."
+  ],
+  "checks": {
+    "preservedReferences": {
+      "matrix": 567,
+      "interactionScreenshots": 53,
+      "recordings": 1,
+      "initialDownloads": 296,
+      "inlineSnapshots": 47,
+      "additionalPosters": 13
+    },
+    "videoInventory": {
+      "previousMuxIds": 15,
+      "additionalMuxIds": 13,
+      "totalMuxIds": 28,
+      "detailVideos": 14,
+      "previewClips": 14,
+      "downloadedMp4": 1
+    },
+    "calibration": {
+      "families": 16,
+      "fullyExact": 0,
+      "runtimeMeasured": 7,
+      "requiresInvestigation": 5
+    },
+    "text": {
+      "jsonCount": 289,
+      "jsonErrors": [],
+      "brokenLinks": [],
+      "secretPatternFiles": [],
+      "syntaxErrors": []
+    },
+    "noApplicationOrDeployment": true,
+    "allBaselineLocalReferences": {
+      "files": 1250,
+      "bytes": 930401803,
+      "hashes": "checked against pre-closure snapshot"
+    },
+    "referenceExclusions": {
+      "records": 977,
+      "allIgnored": true
+    },
+    "videoGateResequenced": true,
+    "noDeletion": true
+  },
+  "git": {
+    "root": "C:/Users/Pearzel/Documents/GitHub/create-with-kate",
+    "branch": "migration/framer-to-nextjs",
+    "head": "e3dd687dd565de572a905ddcf2f33683b358eeca",
+    "main": "0bada3cccb1cb7594e09e17bc4bfd3dc2250909b",
+    "staged": "",
+    "trackedModified": [
+      ".gitignore",
+      "AGENTS.md",
+      "README.md",
+      "docs/BLUEPRINT.md",
+      "docs/DECISION-LOG.md",
+      "docs/PROGRESS.md",
+      "docs/ROADMAP.md"
+    ],
+    "whitespace": "passed",
+    "identity": {
+      "name": "Kate Pearzel Cayabyab",
+      "email": "101380124+kasaneii@users.noreply.github.com"
+    },
+    "authentication": {
+      "accounts": [
+        "ax-support",
+        "kasaneii"
+      ],
+      "activeCliAccount": "ax-support",
+      "helperPinnedToKasaneii": true,
+      "repositoryCredentialUsername": "kasaneii",
+      "liveIdentityPermissionEvidence": "Live kasaneii identity/admin/write permission verified at closure; evidence/closure-preflight.json is local only"
+    },
+    "integrity": "passed"
+  },
+  "status": "passed with documented deferred requirements"
+}

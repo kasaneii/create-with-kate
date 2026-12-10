@@ -1,22 +1,22 @@
 # Migration Roadmap
 
-Planning target: 14–21 working days, provisional and subject to Phase 1 findings.
-No exact page, component, asset, or animation counts are assumed. Effort ranges below total 14–21 working days; approval waits, external access delays, and DNS propagation may extend elapsed time. Responsive and accessibility work occurs throughout implementation; dedicated phases consolidate verification.
+Revised proposal: 20–31 working days total, subject to owner review and the dependencies below. Supersedes the initial 14–21-day planning assumption.
+Audit scope: 20 valid pages across eight templates, ten homepage regions, 18 shared patterns and 16 motion families with partial timing uncertainty. Effort ranges below total 20–31 working days; approval waits, original-video delivery, rights/access delays and DNS propagation extend elapsed time. Responsive and accessibility work occurs throughout implementation; dedicated phases consolidate verification.
 
 For every phase: review changes, run applicable checks, update the decision/progress logs, publish a phase report, and obtain approval. Commit only approved changes; push only with explicit authorization. Approval of one phase does not automatically start another.
 
 | Phase | Working-day allowance | Current state |
 | --- | --- | --- |
 | 0 — Preparation | 0.5 | Completed and approved |
-| 1 — Source audit | 2–3 | Not started |
+| 1 — Source audit | 2–3 | Completed and finally approved; checkpoint authorized |
 | 2 — Initialization | 0.5 | Not started |
-| 3 — Design system and global components | 1.5–2 | Not started |
-| 4 — Homepage | 2–3 | Not started |
-| 5 — Inner pages | 2–3 | Not started; scope unknown |
-| 6 — Animations and interactions | 1.5–2.5 | Not started |
-| 7 — Responsive verification | 1–1.5 | Not started |
-| 8 — SEO, accessibility, performance | 1–1.5 | Not started |
-| 9 — QA and visual comparison | 1–2 | Not started |
+| 3 — Design system and global components | 2–3 | Not started |
+| 4 — Homepage | 3–4 | Not started |
+| 5 — Inner pages | 3–4 | Not started; 19 inner pages across seven templates |
+| 6 — Animations and interactions | 3–5 | Not started |
+| 7 — Responsive verification | 1.5–2.5 | Not started |
+| 8 — SEO, accessibility, performance | 1.5–2.5 | Not started |
+| 9 — QA and visual comparison | 2–4.5 | Not started |
 | 10 — Deployment/domain migration | 0.5–1 | Not started |
 | 11 — Post-launch verification | 0.5 | Not started |
 
@@ -32,24 +32,24 @@ Dependencies: existing repository, local access, personal GitHub authentication,
 - [x] Validate final scope, documentation, history, authentication, and Git status.
 - [x] Obtain owner approval of completed Phase 0 deliverables (2026-12-09).
 Deliverables: documentation-only migration working tree and [Phase 0 report](migration/PHASE-0-REPORT.md).
-Checkpoint: Phase 0 approved. The owner separately authorized the named checkpoint commit and migration-branch-only push. Phase 1 remains pending the next instruction.
+Checkpoint: Phase 0 approved. The owner separately authorized the named checkpoint commit and migration-branch-only push. Phase 1 is now authorized; its audit must be approved before Phase 2.
 
 ## Phase 1 — Existing Framer Website Audit
 Dependencies: approved Phase 0 and explicit Phase 1 authorization.
-- [ ] Enumerate all pages, navigation paths, external links, and conditional states.
-- [ ] Capture desktop, tablet, mobile, and intermediate-width references.
-- [ ] Measure typography, colors, spacing, layout, borders, shadows, and breakpoint behavior.
-- [ ] Inventory assets/fonts, source locations, rights, variants, and independent hosting needs.
-- [ ] Record motion timing, triggers, scroll behavior, hover/touch states, reduced-motion behavior, and forms if present.
-- [ ] Audit metadata, accessibility concerns, integrations, and runtime/backend requirements.
-- [ ] Validate stack/plugins, route/content architecture, test matrix, tolerances, and schedule.
+- [x] Enumerate publicly discovered pages, navigation links and observed conditional states; record coverage limits.
+- [x] Capture desktop, tablet, mobile, and intermediate-width references.
+- [x] Measure typography, colors, spacing, layout, borders, shadows, and breakpoint behavior.
+- [x] Inventory assets/fonts, source locations, rights, variants, and independent hosting needs.
+- [x] Record observed motion/input states and measured timing; explicitly list unverified sequences, thresholds and reduced-motion coverage.
+- [x] Audit metadata, accessibility concerns, integrations, and runtime/backend requirements.
+- [x] Assess the stack and propose route/content architecture, plugins, test matrix, tolerances and schedule for review.
 Deliverables: source inventory, screenshots/evidence, interaction specifications, asset register, revised blueprint/estimates, Phase 1 report.
-Checkpoint: approve audited specification and unresolved design/accessibility decisions before initialization.
+Recorded findings include explicit timing, browser, rights and asset limitations; checked audit tasks do not certify implementation readiness. Checkpoint: audit finally approved; storage separation and foundation-first video sequencing explicitly approved. Preserve detailed acceptance decisions and dependent asset/endpoint gates. Complete documentation checkpoint, then wait for the explicit Phase 2 instruction.
 
 ## Phase 2 — Next.js Project Initialization
-Dependencies: approved audit and stack/versions.
+Dependencies: approved audit; separate explicit start instruction; select and pin stack versions. Missing videos, isolated rights and navigation endpoints do not block initialization.
 - [ ] Initialize Next.js App Router with strict TypeScript in the existing repository.
-- [ ] Install only approved dependencies and establish the lockfile.
+- [ ] Install approved dependencies including Lenis and ScrollTrigger, pin versions and establish the lockfile; configure the future provider interface without prematurely completing Phase 6 motion.
 - [ ] Configure Tailwind/custom CSS, linting, formatting conventions, and path aliases as justified.
 - [ ] Establish route/component/content/asset/test directories based on the audit.
 - [ ] Configure Playwright and meaningful initial validation.
@@ -90,7 +90,7 @@ Checkpoint: approve page coverage; do not invent pages when the audit finds none
 ## Phase 6 — GSAP Animations and Interactions
 Dependencies: approved page foundations and measured interaction specifications.
 - [ ] Implement verified effects with scoped ownership and lifecycle cleanup.
-- [ ] Add ScrollTrigger, SplitText, or other approved integrations only where needed.
+- [ ] Complete confirmed Lenis/ScrollTrigger integration with one provider/ticker and cleanup; add SplitText only if separately justified and approved.
 - [ ] Validate thresholds, timing, easing, sequence, hover/touch, scroll, and resize behavior.
 - [ ] Provide reduced-motion behavior without hiding required content.
 - [ ] Test route navigation, remounts, focus, and cleanup for leaks or duplicate effects.
@@ -147,3 +147,18 @@ Dependencies: approved launch with production access.
 - [ ] Obtain explicit closure approval; discuss Framer retirement only if requested.
 Deliverables: post-launch verification evidence, handover, Phase 11 report.
 Checkpoint: owner accepts project completion.
+
+## Owner-approved smooth scrolling requirement
+Lenis is the sole global smooth scrolling library; GSAP ScrollTrigger is confirmed. This intentionally enhances the source regardless of its original scrolling engine. No Lenis installation or implementation is allowed in Phase 1.
+Plan one reusable App Router provider, one GSAP ticker-driven animation-frame loop, explicit initialization/destruction, and no duplicate instance on navigation or hot reload. Preserve native mobile touch and keyboard scrolling, reduced motion, anchors, back/forward navigation and restoration, nested containers, horizontal gestures, overlays, sticky/pinned behavior, and layout stability. Avoid excessive inertia and input delay.
+Phase 2 installs/configures the dependency; Phase 6 completes integration; Phase 7 validates responsive/touch behavior; Phase 9 validates final motion, accessibility, browser coverage, and performance. No ScrollSmoother or Locomotive Scroll.
+
+## Audit scope, complexity and dependencies
+[Route inventory](migration/route-inventory.md): home, work listing, 11 work details, case listing, three case details, resume, contact, playground. [Components](migration/component-inventory.md): 18 recurring patterns; [motion](migration/animation-inventory.md): 16 families, with high effort in hero/loader calibration, showreel/sticky composition, technology lettering, route transitions and playground gesture isolation. Breakpoints: 810/1728, nested 1200. References: 567 matrix plus 53 interaction screenshots.
+
+The increase from the initial estimate reflects 20 routes, independent video migration, a distinct resume/playground, exact typography/crops, gesture/history coordination and remaining motion calibration. Shared templates reduce duplication; no schedule is guaranteed. Later dependent requirements: original exports/mapping for the initial 15 and 13 additional playback references, font/client asset rights, approved-in-principle source-defect repairs with unresolved endpoints, and pending SEO/contact destinations, backup destination, package versions and later hosting eligibility. Asset availability can change the schedule. Phases 7 and 9 include the explicitly required Lenis touch, keyboard, reduced-motion, anchor/history, nested/overlay, sticky and cross-browser checks.
+
+## Final review refinement — 2026-12-10
+Remaining Phase 2–11 allowance is 17.5–27.5 working days (20–31 total including Phase 0/1 planning allowances). Shared templates cover 11 work details and three case details; resume/playground remain distinct. Media scope is 14 detail and 14 preview references plus one showreel. Missing original sizes/encoding work may alter effort; delivery/rights/approval waits extend elapsed time.
+Phase 3: approved accessible primitives and font provenance. Phase 5: Upcountry width correction and owner-confirmed endpoint links. Phase 6: exact calibration allowed, including targeted evidence for five uncertain families; one Lenis/GSAP ticker. Phase 7: overflow/boundary/touch/sticky/horizontal checks. Phase 8–9: complete rights-safe assets, semantic/focus/reduced-motion and parity QA. Phase 10: recheck current platform limits and keep audit artifacts out of deployment.
+Audit approval and video gate resequencing are final. Rights, video delivery and navigation endpoints can be isolated from initialization. Only the separate explicit Phase 2 start instruction remains before initialization. [Final readiness report](migration/PHASE-1-READINESS-REPORT.md) is the controlling status; no phase starts automatically.

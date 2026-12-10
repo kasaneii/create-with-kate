@@ -1,0 +1,53 @@
+{
+  "count": 8,
+  "templates": [
+    {
+      "name": "Home",
+      "route": "/",
+      "count": 1,
+      "unique": "Ten sections, complex sticky/showreel/technology motion"
+    },
+    {
+      "name": "Work listing",
+      "route": "/work",
+      "count": 1,
+      "unique": "11 repeated project cards"
+    },
+    {
+      "name": "Work detail",
+      "route": "/work/[slug]",
+      "count": 11,
+      "unique": "Shared facts/overview/gallery/navigation/related template; content/media vary"
+    },
+    {
+      "name": "Case-study listing",
+      "route": "/case-study",
+      "count": 1,
+      "unique": "3 case cards"
+    },
+    {
+      "name": "Case-study detail",
+      "route": "/case-study/[slug]",
+      "count": 3,
+      "unique": "Shared editorial overview/challenges/final-thoughts/gallery; Upcountry overflow exception"
+    },
+    {
+      "name": "Resume",
+      "route": "/resume",
+      "count": 1,
+      "unique": "Distinct profile and 8-anchor layout"
+    },
+    {
+      "name": "Contact",
+      "route": "/contact",
+      "count": 1,
+      "unique": "Contact links, decorative graphic, ticker/footer"
+    },
+    {
+      "name": "Playground",
+      "route": "/playground",
+      "count": 1,
+      "unique": "Distinct nested pannable image field"
+    }
+  ]
+}

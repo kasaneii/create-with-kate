@@ -1,0 +1,3 @@
+# Approved and applied through scoped .gitignore rules on 2026-12-10.
+# See .gitignore and PHASE-1-CLOSURE.md for the authoritative exclusions.
+# Preserve all excluded files locally; production assets require individual later review.

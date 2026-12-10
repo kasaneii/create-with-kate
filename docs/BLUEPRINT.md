@@ -1,6 +1,6 @@
 # Technical Blueprint
 
-Status: technology direction confirmed; detailed architecture provisional pending Phase 1.
+Status: Phase 1 finally approved; foundation/layout architecture ready; Phase 2 awaits a separate start instruction.
 Planning date: 2026-12-09 (Asia/Manila).
 
 ## Objectives and migration strategy
@@ -13,19 +13,19 @@ Provisional structure after Phase 2: app/ for routes and layouts; components/ fo
 
 ## Proposed component and content architecture
 Create layout primitives and global components from measured recurring source patterns. Compose page-specific sections without forcing unrelated designs into one abstraction.
-Prefer typed local content for a portfolio unless the audit reveals a meaningful editing or CMS requirement. Do not select a CMS or invent a content schema before discovering actual pages and content relationships. Preserve text, links, ordering, and media associations.
+Prefer typed local content for a portfolio unless the audit reveals a meaningful editing or CMS requirement. The audit found 20 valid pages across eight template families and no form/backend requirement; typed local content is the current proposal. Preserve text, links, ordering, and media associations.
 
 ## Proposed asset management
 Audit and map every used image, video, icon, font, variant, and source URL. Record provenance and usage rights, local filenames, dimensions, responsive variants, and where each asset appears.
-Store required production assets independently of Framer. Use font and media optimizations only when they preserve verified appearance and behavior. Preserve reference screenshots in documentation; do not ignore them by default. Missing or unlicensed assets are blockers, not invitations to substitute artwork.
+Store required production assets independently of Framer. Use font and media optimizations only when they preserve verified appearance and behavior. Preserve reference screenshots in documentation; do not ignore them by default. Missing/uncleared assets block dependent production use, not necessarily isolated application initialization. Do not substitute artwork.
 
 ## Proposed animation architecture
 GSAP is the confirmed primary motion library. Scope motion to owning components and use reliable lifecycle cleanup, preferably @gsap/react where applicable. Separate static rendering from browser animation setup.
-Evaluate ScrollTrigger for measured scroll behavior and SplitText for verified text effects. Lenis is conditional on audit evidence and approval. Preserve trigger thresholds, direction, easing, timing, stagger, repeat, scroll relationships, hover/touch behavior, and responsive variants. Provide reduced-motion alternatives and test navigation/resizing cleanup.
+GSAP ScrollTrigger and Lenis are confirmed. Use ScrollTrigger for verified scroll-based motion; evaluate SplitText only for verified text effects. Lenis global smooth scrolling is an explicitly approved enhancement even if the source is native-scrolling. Preserve trigger thresholds, direction, easing, timing, stagger, repeat, scroll relationships, hover/touch behavior, and responsive variants. Provide reduced-motion alternatives and test navigation/resizing cleanup.
 Do not assume which effects exist or assign unmeasured values.
 
 ## Proposed routing and SEO
-Derive route inventory and navigation relationships from the audit; the exact page count is unknown. Keep source paths where feasible. Record justified URL changes and redirects for later approval.
+Preserve the 20 routes in migration/route-manifest.json: eight top-level/template families, 11 work details and three case-study details. Repair the malformed project links after the owner confirms their destinations; the repair principle is approved. Keep source paths where feasible. Record justified URL changes and redirects for later approval.
 Preserve and validate titles, descriptions, canonical URLs, social previews, robots behavior, sitemap needs, structured data where warranted, favicon, and semantic headings. Production canonical domain is katepearzel.com; preview environments should not compete with production indexing. Final SEO values and redirect mappings remain unverified.
 
 ## Responsive development and accessibility
@@ -35,7 +35,7 @@ Use semantic elements, keyboard access, visible focus, accessible labels, suitab
 ## Testing strategy
 Phase 0 checks repository identity, history, authentication, cleanup scope, documentation, and ignore rules; there is no application to build or test.
 Later phases add strict type checking, linting, production builds, and behavior-focused tests when justified. Use Playwright to verify navigation, interactions, responsive layouts, browser errors, media, and forms if present.
-Capture reference and implementation screenshots with controlled browser version, viewport, device scale, fonts, content, and animation state. Audit establishes comparison tolerances and review criteria; none are claimed yet. Include keyboard, touch, reduced-motion, and relevant browser coverage. Log unresolved differences rather than declaring unverified parity.
+Capture reference and implementation screenshots with controlled browser version, viewport, device scale, fonts, content, and animation state. Proposed comparison tolerances and dynamic controls are in migration/05-IMPLEMENTATION-PLAN.md; no implementation parity is claimed. Include keyboard, touch, reduced-motion, and relevant browser coverage. Log unresolved differences rather than declaring unverified parity.
 
 ## Deployment strategy
 Vercel is the target, subject to plan eligibility and verified configuration. Confirm production build settings and any environment requirements after initialization.
@@ -50,5 +50,22 @@ After approved QA, establish preview/production handling, review redirects and i
 - Deployment, domain, HTTPS, redirects, indexing behavior, and rollback are verified after authorization.
 - Documentation and handover are current; the owner approves final QA, launch, and closure.
 
-## Open audit decisions
-Page/component/effect counts, breakpoints, exact asset inventory, versions, form/backend needs, CMS necessity, plugin selection, performance budgets, visual tolerances, and hosting eligibility are unresolved. The 14–21 working-day target is provisional.
+## Remaining implementation decisions
+The approved audit identifies 20 valid pages, 18 reusable patterns, 16 motion families and source boundaries at 810/1728 with nested 1200. Static routes/content and shared templates are supported by the audit. Detailed acceptance tolerances, package versions, exact motion calibration, required video delivery/mapping, rights, endpoint/SEO decisions and hosting eligibility remain for dependent work. Storage separation and video sequencing are approved. The revised estimate remains 20-31 working days total, with 17.5-27.5 remaining; it is not a delivery guarantee.
+
+## Owner-approved smooth scrolling requirement
+Lenis is the sole global smooth scrolling library; GSAP ScrollTrigger is confirmed. This intentionally enhances the source regardless of its original scrolling engine. No Lenis installation or implementation is allowed in Phase 1.
+Plan one reusable App Router provider, one GSAP ticker-driven animation-frame loop, explicit initialization/destruction, and no duplicate instance on navigation or hot reload. Preserve native mobile touch and keyboard scrolling, reduced motion, anchors, back/forward navigation and restoration, nested containers, horizontal gestures, overlays, sticky/pinned behavior, and layout stability. Avoid excessive inertia and input delay.
+Phase 2 installs/configures the dependency; Phase 6 completes integration; Phase 7 validates responsive/touch behavior; Phase 9 validates final motion, accessibility, browser coverage, and performance. No ScrollSmoother or Locomotive Scroll.
+
+## Audit-backed implementation proposal
+See [implementation plan](migration/05-IMPLEMENTATION-PLAN.md) and [source specifications](migration/PHASE-1-REPORT.md). Use static work/case-study slug generation, a separate resume and playground composition, server-rendered content and narrow client islands. One provider owns Lenis and the GSAP ticker; individual components own scoped timelines/ScrollTriggers. Retain native touch, reduced motion, keyboard, anchors/history/restoration, overlay locks, nested/horizontal gestures and sticky geometry.
+Map 296 retained downloads to licensed production assets after approval. Resolve export identity/delivery for the original 15 plus 13 newly discovered iframe references; delivery is explicitly resequenced to dependent completion and deployment. Preserve original typography/gradient artwork; approved non-disruptive semantic fixes must retain appearance. No production structure has been created.
+
+## Final review — 2026-12-10
+The complete media map has 28 Mux references (14 details, 14 previews) plus the downloaded showreel. These are not a verified master-file count. Use [video register](migration/video-inventory.json), [rights review](migration/11-RIGHTS-REVIEW.md) and [storage plan](migration/10-STORAGE-PLAN.md). General Sans requires closed-source license handling; other identified families have upstream OFL evidence with exact-file provenance still to verify.
+Upcountry width:200% overflow and broken endpoint links are approved repairs in principle. Endpoint destinations remain unverified. Non-disruptive accessibility is approved; materially visual changes remain separate. Exact motion calibration may occur in Phase 6, with five families requiring targeted investigation before acceptance. Final readiness does not authorize initialization.
+
+## Final approval and dependency sequencing
+The owner explicitly resequenced original-video delivery: Phase 2 initialization and non-video-dependent development may proceed after the separate start instruction. All original 15 videos remain mandatory. The 28 Mux references comprise 14 details and 14 previews plus one downloaded showreel; they do not establish 29 distinct masters. Export mapping, original delivery, total original size and production hosting remain unresolved. Do not substitute unrelated footage or permanent screenshot replacements, depend permanently on Mux without approval, mark video-dependent sections complete before integration/validation, or approve deployment with mandatory videos unresolved.
+A/B/C storage separation is approved. Reviewed documentation/manifests/reusable tooling are checkpoint candidates; narrowly scoped .gitignore rules exclude local screenshots, recordings, raw evidence, asset candidates and historical generators. Preserve every local reference. A second-location backup is planned but not created; its external destination needs approval. Rights remain unresolved until individually cleared before production use.

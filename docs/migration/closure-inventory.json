@@ -1,0 +1,453 @@
+{
+  "date": "2026-12-10",
+  "scope": "Closure working-tree filesystem snapshot excluding .git; bytes are uncompressed and can differ from normalized Git blob sizes. Unchanged Phase 0 files count in A but are not in this commit. Historical storage-review.json remains the approved baseline.",
+  "approvedBaseline": [
+    {
+      "category": "A",
+      "files": 66,
+      "bytes": 7411803
+    },
+    {
+      "category": "B",
+      "files": 894,
+      "bytes": 742881029
+    },
+    {
+      "category": "C",
+      "files": 356,
+      "bytes": 187520774
+    }
+  ],
+  "groups": [
+    {
+      "category": "A",
+      "files": 64,
+      "bytes": 7358703,
+      "largest": [
+        {
+          "path": "docs/migration/design-manifest.json",
+          "bytes": 4258357,
+          "category": "A"
+        },
+        {
+          "path": "docs/migration/asset-manifest.json",
+          "bytes": 642183,
+          "category": "A"
+        },
+        {
+          "path": "docs/migration/rights-inventory.json",
+          "bytes": 597070,
+          "category": "A"
+        },
+        {
+          "path": "docs/migration/route-manifest.json",
+          "bytes": 451936,
+          "category": "A"
+        },
+        {
+          "path": "docs/migration/storage-review.json",
+          "bytes": 356883,
+          "category": "A"
+        }
+      ]
+    },
+    {
+      "category": "B",
+      "files": 903,
+      "bytes": 742983310,
+      "largest": [
+        {
+          "path": "docs/migration/references/motion/page@afc31f50471282e99360f919a31224be.webm",
+          "bytes": 10444979,
+          "category": "B"
+        },
+        {
+          "path": "docs/migration/screenshots/work--twlvone/1920x1000/revealed-full-page.png",
+          "bytes": 10386159,
+          "category": "B"
+        },
+        {
+          "path": "docs/migration/screenshots/work--alex-carter/1920x1000/revealed-full-page.png",
+          "bytes": 9871109,
+          "category": "B"
+        },
+        {
+          "path": "docs/migration/screenshots/work--pink-parlour/1920x1000/revealed-full-page.png",
+          "bytes": 8997889,
+          "category": "B"
+        },
+        {
+          "path": "docs/migration/screenshots/work--riceville-autobody-trailer-llc/1920x1000/revealed-full-page.png",
+          "bytes": 8107623,
+          "category": "B"
+        }
+      ]
+    },
+    {
+      "category": "C",
+      "files": 356,
+      "bytes": 187520774,
+      "largest": [
+        {
+          "path": "docs/migration/references/assets/videos/f9539380c826bf83.mp4",
+          "bytes": 50130642,
+          "category": "C"
+        },
+        {
+          "path": "docs/migration/references/assets/images/ec74155eaa1e5bab.png",
+          "bytes": 9019110,
+          "category": "C"
+        },
+        {
+          "path": "docs/migration/references/assets/images/ccbadc7b122b292f.png",
+          "bytes": 5418266,
+          "category": "C"
+        },
+        {
+          "path": "docs/migration/references/assets/images/867998122627747a.png",
+          "bytes": 5352126,
+          "category": "C"
+        },
+        {
+          "path": "docs/migration/references/assets/images/0225ab4790786617.png",
+          "bytes": 5122861,
+          "category": "C"
+        }
+      ]
+    }
+  ],
+  "totalWorkingTreeFiles": 1323,
+  "totalWorkingTreeBytes": 937862787,
+  "auditFolderBytes": 937801391,
+  "excludedReferenceFiles": 1259,
+  "excludedReferenceBytes": 930504084,
+  "candidateFiles": 63,
+  "candidateFilesystemBytes": 7333888,
+  "candidates": [
+    {
+      "path": ".gitignore",
+      "bytes": 1362,
+      "purpose": "Approved scoped local-reference exclusions"
+    },
+    {
+      "path": "AGENTS.md",
+      "bytes": 12458,
+      "purpose": "Approved project/audit decisions and specifications"
+    },
+    {
+      "path": "README.md",
+      "bytes": 6222,
+      "purpose": "Approved project/audit decisions and specifications"
+    },
+    {
+      "path": "docs/BLUEPRINT.md",
+      "bytes": 11325,
+      "purpose": "Approved project/audit decisions and specifications"
+    },
+    {
+      "path": "docs/DECISION-LOG.md",
+      "bytes": 12279,
+      "purpose": "Approved project/audit decisions and specifications"
+    },
+    {
+      "path": "docs/PROGRESS.md",
+      "bytes": 2670,
+      "purpose": "Approved project/audit decisions and specifications"
+    },
+    {
+      "path": "docs/ROADMAP.md",
+      "bytes": 15080,
+      "purpose": "Approved project/audit decisions and specifications"
+    },
+    {
+      "path": "docs/migration/01-WEBSITE-AUDIT.md",
+      "bytes": 6086,
+      "purpose": "Approved project/audit decisions and specifications"
+    },
+    {
+      "path": "docs/migration/02-DESIGN-SYSTEM.md",
+      "bytes": 6191,
+      "purpose": "Approved project/audit decisions and specifications"
+    },
+    {
+      "path": "docs/migration/03-ANIMATION-AUDIT.md",
+      "bytes": 7554,
+      "purpose": "Approved project/audit decisions and specifications"
+    },
+    {
+      "path": "docs/migration/04-ASSET-INVENTORY.md",
+      "bytes": 5523,
+      "purpose": "Approved project/audit decisions and specifications"
+    },
+    {
+      "path": "docs/migration/05-IMPLEMENTATION-PLAN.md",
+      "bytes": 9735,
+      "purpose": "Approved project/audit decisions and specifications"
+    },
+    {
+      "path": "docs/migration/06-FUNCTIONALITY-AUDIT.md",
+      "bytes": 9454,
+      "purpose": "Approved project/audit decisions and specifications"
+    },
+    {
+      "path": "docs/migration/07-VISUAL-REFERENCE-MANIFEST.md",
+      "bytes": 5720,
+      "purpose": "Approved project/audit decisions and specifications"
+    },
+    {
+      "path": "docs/migration/09-VIDEO-INVENTORY.md",
+      "bytes": 69143,
+      "purpose": "Approved project/audit decisions and specifications"
+    },
+    {
+      "path": "docs/migration/10-STORAGE-PLAN.md",
+      "bytes": 7969,
+      "purpose": "Approved project/audit decisions and specifications"
+    },
+    {
+      "path": "docs/migration/11-RIGHTS-REVIEW.md",
+      "bytes": 5162,
+      "purpose": "Approved project/audit decisions and specifications"
+    },
+    {
+      "path": "docs/migration/12-ANIMATION-CALIBRATION.md",
+      "bytes": 13968,
+      "purpose": "Approved project/audit decisions and specifications"
+    },
+    {
+      "path": "docs/migration/13-APPROVED-DEVIATIONS.md",
+      "bytes": 3744,
+      "purpose": "Approved project/audit decisions and specifications"
+    },
+    {
+      "path": "docs/migration/PHASE-1-CLOSURE.md",
+      "bytes": 6209,
+      "purpose": "Approved project/audit decisions and specifications"
+    },
+    {
+      "path": "docs/migration/PHASE-1-READINESS-REPORT.md",
+      "bytes": 20405,
+      "purpose": "Approved project/audit decisions and specifications"
+    },
+    {
+      "path": "docs/migration/PHASE-1-REPORT.md",
+      "bytes": 14783,
+      "purpose": "Approved project/audit decisions and specifications"
+    },
+    {
+      "path": "docs/migration/animation-calibration.json",
+      "bytes": 16278,
+      "purpose": "Structured evidence/specification/index; reviewed schema and text"
+    },
+    {
+      "path": "docs/migration/animation-inventory.md",
+      "bytes": 2409,
+      "purpose": "Approved project/audit decisions and specifications"
+    },
+    {
+      "path": "docs/migration/animation-manifest.json",
+      "bytes": 28616,
+      "purpose": "Structured evidence/specification/index; reviewed schema and text"
+    },
+    {
+      "path": "docs/migration/approved-deviations.json",
+      "bytes": 3825,
+      "purpose": "Structured evidence/specification/index; reviewed schema and text"
+    },
+    {
+      "path": "docs/migration/asset-manifest.json",
+      "bytes": 642183,
+      "purpose": "Structured evidence/specification/index; reviewed schema and text"
+    },
+    {
+      "path": "docs/migration/audit-summary.json",
+      "bytes": 2653,
+      "purpose": "Structured evidence/specification/index; reviewed schema and text"
+    },
+    {
+      "path": "docs/migration/closure-inventory.json",
+      "bytes": 14529,
+      "purpose": "Structured evidence/specification/index; reviewed schema and text"
+    },
+    {
+      "path": "docs/migration/closure-validation.json",
+      "bytes": 2516,
+      "purpose": "Structured evidence/specification/index; reviewed schema and text"
+    },
+    {
+      "path": "docs/migration/component-inventory.md",
+      "bytes": 2356,
+      "purpose": "Approved project/audit decisions and specifications"
+    },
+    {
+      "path": "docs/migration/component-manifest.json",
+      "bytes": 6080,
+      "purpose": "Structured evidence/specification/index; reviewed schema and text"
+    },
+    {
+      "path": "docs/migration/design-manifest.json",
+      "bytes": 4258357,
+      "purpose": "Structured evidence/specification/index; reviewed schema and text"
+    },
+    {
+      "path": "docs/migration/font-rights.json",
+      "bytes": 2392,
+      "purpose": "Structured evidence/specification/index; reviewed schema and text"
+    },
+    {
+      "path": "docs/migration/proposed-deployment-exclusions.txt",
+      "bytes": 306,
+      "purpose": "Approved exclusion or future deployment policy"
+    },
+    {
+      "path": "docs/migration/proposed-git-exclusions.txt",
+      "bytes": 234,
+      "purpose": "Approved exclusion or future deployment policy"
+    },
+    {
+      "path": "docs/migration/readiness-status.json",
+      "bytes": 1586,
+      "purpose": "Structured evidence/specification/index; reviewed schema and text"
+    },
+    {
+      "path": "docs/migration/rights-inventory.json",
+      "bytes": 597070,
+      "purpose": "Structured evidence/specification/index; reviewed schema and text"
+    },
+    {
+      "path": "docs/migration/route-inventory.md",
+      "bytes": 7521,
+      "purpose": "Approved project/audit decisions and specifications"
+    },
+    {
+      "path": "docs/migration/route-manifest.json",
+      "bytes": 451936,
+      "purpose": "Structured evidence/specification/index; reviewed schema and text"
+    },
+    {
+      "path": "docs/migration/screenshot-manifest.json",
+      "bytes": 324365,
+      "purpose": "Structured evidence/specification/index; reviewed schema and text"
+    },
+    {
+      "path": "docs/migration/storage-inventory.md",
+      "bytes": 2655,
+      "purpose": "Approved project/audit decisions and specifications"
+    },
+    {
+      "path": "docs/migration/storage-review.json",
+      "bytes": 356883,
+      "purpose": "Structured evidence/specification/index; reviewed schema and text"
+    },
+    {
+      "path": "docs/migration/supplementary-reference-manifest.json",
+      "bytes": 33337,
+      "purpose": "Structured evidence/specification/index; reviewed schema and text"
+    },
+    {
+      "path": "docs/migration/template-inventory.json",
+      "bytes": 1271,
+      "purpose": "Structured evidence/specification/index; reviewed schema and text"
+    },
+    {
+      "path": "docs/migration/tooling/README.md",
+      "bytes": 1925,
+      "purpose": "Tool operation and preservation instructions"
+    },
+    {
+      "path": "docs/migration/tooling/additional-video-metadata.cjs",
+      "bytes": 3955,
+      "purpose": "Reusable guarded audit method; no installation/production code"
+    },
+    {
+      "path": "docs/migration/tooling/assets.cjs",
+      "bytes": 6503,
+      "purpose": "Reusable guarded audit method; no installation/production code"
+    },
+    {
+      "path": "docs/migration/tooling/audit-common.cjs",
+      "bytes": 7660,
+      "purpose": "Reusable guarded audit method; no installation/production code"
+    },
+    {
+      "path": "docs/migration/tooling/capture.cjs",
+      "bytes": 3996,
+      "purpose": "Reusable guarded audit method; no installation/production code"
+    },
+    {
+      "path": "docs/migration/tooling/discover.cjs",
+      "bytes": 4117,
+      "purpose": "Reusable guarded audit method; no installation/production code"
+    },
+    {
+      "path": "docs/migration/tooling/final-observations.cjs",
+      "bytes": 3240,
+      "purpose": "Reusable guarded audit method; no installation/production code"
+    },
+    {
+      "path": "docs/migration/tooling/focused-interactions.cjs",
+      "bytes": 6496,
+      "purpose": "Reusable guarded audit method; no installation/production code"
+    },
+    {
+      "path": "docs/migration/tooling/interactions.cjs",
+      "bytes": 8434,
+      "purpose": "Reusable guarded audit method; no installation/production code"
+    },
+    {
+      "path": "docs/migration/tooling/inventory-closure.cjs",
+      "bytes": 4139,
+      "purpose": "Reusable guarded audit method; no installation/production code"
+    },
+    {
+      "path": "docs/migration/tooling/repository-root.cjs",
+      "bytes": 805,
+      "purpose": "Reusable guarded audit method; no installation/production code"
+    },
+    {
+      "path": "docs/migration/tooling/review-causes.cjs",
+      "bytes": 2369,
+      "purpose": "Reusable guarded audit method; no installation/production code"
+    },
+    {
+      "path": "docs/migration/tooling/supplement-assets.cjs",
+      "bytes": 4836,
+      "purpose": "Reusable guarded audit method; no installation/production code"
+    },
+    {
+      "path": "docs/migration/tooling/supplemental.cjs",
+      "bytes": 5340,
+      "purpose": "Reusable guarded audit method; no installation/production code"
+    },
+    {
+      "path": "docs/migration/tooling/validate-closure.cjs",
+      "bytes": 9170,
+      "purpose": "Reusable guarded audit method; no installation/production code"
+    },
+    {
+      "path": "docs/migration/tooling/video-review-frames.cjs",
+      "bytes": 4946,
+      "purpose": "Reusable guarded audit method; no installation/production code"
+    },
+    {
+      "path": "docs/migration/tooling/video-review.cjs",
+      "bytes": 4135,
+      "purpose": "Reusable guarded audit method; no installation/production code"
+    },
+    {
+      "path": "docs/migration/video-inventory.json",
+      "bytes": 239422,
+      "purpose": "Structured evidence/specification/index; reviewed schema and text"
+    }
+  ],
+  "extraLocalOnly": "Browser temporary artifacts and closure validation/preservation records under .git are additional; never staged or deployed.",
+  "backup": {
+    "status": "proposed, not created",
+    "destination": "See 10-STORAGE-PLAN.md for the proposed, unapproved external destination",
+    "outsideAuthorizedRoot": true,
+    "requiresApprovalBeforeCreation": true,
+    "recommendedFreeBytes": 1200000000,
+    "originalVideoAdditionalBytes": null
+  },
+  "deployment": "Exclude all audit documentation/tooling/raw references from future production output; individually approved production asset copies only."
+}
