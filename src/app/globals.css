@@ -1,0 +1,8 @@
+@import "tailwindcss" source(none);
+@source "../";
+
+/* Neutral foundation only. Approved portfolio fonts/tokens await their phase. */
+:root { color-scheme: light; }
+body { margin: 0; color: #171717; background: #fff; font-family: system-ui, sans-serif; }
+:focus-visible { outline: 2px solid currentColor; outline-offset: 4px; }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }

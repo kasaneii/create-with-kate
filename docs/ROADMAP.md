@@ -9,7 +9,7 @@ For every phase: review changes, run applicable checks, update the decision/prog
 | --- | --- | --- |
 | 0 — Preparation | 0.5 | Completed and approved |
 | 1 — Source audit | 2–3 | Completed and finally approved; checkpoint authorized |
-| 2 — Initialization | 0.5 | Not started |
+| 2 — Initialization | 0.5 | Completed and approved; checkpoint authorized |
 | 3 — Design system and global components | 2–3 | Not started |
 | 4 — Homepage | 3–4 | Not started |
 | 5 — Inner pages | 3–4 | Not started; 19 inner pages across seven templates |
@@ -48,14 +48,14 @@ Recorded findings include explicit timing, browser, rights and asset limitations
 
 ## Phase 2 — Next.js Project Initialization
 Dependencies: approved audit; separate explicit start instruction; select and pin stack versions. Missing videos, isolated rights and navigation endpoints do not block initialization.
-- [ ] Initialize Next.js App Router with strict TypeScript in the existing repository.
-- [ ] Install approved dependencies including Lenis and ScrollTrigger, pin versions and establish the lockfile; configure the future provider interface without prematurely completing Phase 6 motion.
-- [ ] Configure Tailwind/custom CSS, linting, formatting conventions, and path aliases as justified.
-- [ ] Establish route/component/content/asset/test directories based on the audit.
-- [ ] Configure Playwright and meaningful initial validation.
-- [ ] Verify development startup, type checks, linting, and production build; document real commands.
+- [x] Initialize Next.js App Router with strict TypeScript in the existing repository.
+- [x] Install approved dependencies including Lenis and ScrollTrigger, pin versions and establish the lockfile; configure the future provider interface without prematurely completing Phase 6 motion.
+- [x] Configure Tailwind/custom CSS, linting, formatting conventions, and path aliases as justified.
+- [x] Establish route/component/content/asset/test directories based on the audit.
+- [x] Configure Playwright and meaningful initial validation.
+- [x] Verify development startup, type checks, linting, and production build; document real commands.
 Deliverables: functioning project foundation, reproducible setup, Phase 2 report.
-Checkpoint: approve foundation before implementing global UI.
+Checkpoint: final verification passed and Phase 2 is approved. D039 authorizes the reviewed commit/push only. Phase 3 is ready but not started or authorized.
 
 ## Phase 3 — Design System and Global Components
 Dependencies: approved initialization and measured design specifications.
@@ -156,9 +156,9 @@ Phase 2 installs/configures the dependency; Phase 6 completes integration; Phase
 ## Audit scope, complexity and dependencies
 [Route inventory](migration/route-inventory.md): home, work listing, 11 work details, case listing, three case details, resume, contact, playground. [Components](migration/component-inventory.md): 18 recurring patterns; [motion](migration/animation-inventory.md): 16 families, with high effort in hero/loader calibration, showreel/sticky composition, technology lettering, route transitions and playground gesture isolation. Breakpoints: 810/1728, nested 1200. References: 567 matrix plus 53 interaction screenshots.
 
-The increase from the initial estimate reflects 20 routes, independent video migration, a distinct resume/playground, exact typography/crops, gesture/history coordination and remaining motion calibration. Shared templates reduce duplication; no schedule is guaranteed. Later dependent requirements: original exports/mapping for the initial 15 and 13 additional playback references, font/client asset rights, approved-in-principle source-defect repairs with unresolved endpoints, and pending SEO/contact destinations, backup destination, package versions and later hosting eligibility. Asset availability can change the schedule. Phases 7 and 9 include the explicitly required Lenis touch, keyboard, reduced-motion, anchor/history, nested/overlay, sticky and cross-browser checks.
+The increase from the initial estimate reflects 20 routes, independent video migration, a distinct resume/playground, exact typography/crops, gesture/history coordination and remaining motion calibration. Shared templates reduce duplication; no schedule is guaranteed. Later dependent requirements: original exports/mapping for the initial 15 and 13 additional playback references, font/client asset rights, approved-in-principle source-defect repairs with unresolved endpoints, and pending SEO/contact destinations, backup destination and later hosting eligibility. Asset availability can change the schedule. Phases 7 and 9 include the explicitly required Lenis touch, keyboard, reduced-motion, anchor/history, nested/overlay, sticky and cross-browser checks.
 
 ## Final review refinement — 2026-12-10
 Remaining Phase 2–11 allowance is 17.5–27.5 working days (20–31 total including Phase 0/1 planning allowances). Shared templates cover 11 work details and three case details; resume/playground remain distinct. Media scope is 14 detail and 14 preview references plus one showreel. Missing original sizes/encoding work may alter effort; delivery/rights/approval waits extend elapsed time.
 Phase 3: approved accessible primitives and font provenance. Phase 5: Upcountry width correction and owner-confirmed endpoint links. Phase 6: exact calibration allowed, including targeted evidence for five uncertain families; one Lenis/GSAP ticker. Phase 7: overflow/boundary/touch/sticky/horizontal checks. Phase 8–9: complete rights-safe assets, semantic/focus/reduced-motion and parity QA. Phase 10: recheck current platform limits and keep audit artifacts out of deployment.
-Audit approval and video gate resequencing are final. Rights, video delivery and navigation endpoints can be isolated from initialization. Only the separate explicit Phase 2 start instruction remains before initialization. [Final readiness report](migration/PHASE-1-READINESS-REPORT.md) is the controlling status; no phase starts automatically.
+Audit approval and video gate resequencing are final. Rights, video delivery and navigation endpoints can be isolated from initialization. The explicit Phase 2 start instruction has been received (D036). Phase 2 review passed; Phase 3 remains gated by a separate start instruction. [Final readiness report](migration/PHASE-1-READINESS-REPORT.md) is the controlling status; no phase starts automatically.

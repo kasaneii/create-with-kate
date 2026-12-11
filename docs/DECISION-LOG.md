@@ -82,3 +82,22 @@ The initial 15-stream count was incomplete because iframe players were not captu
 | D035 | Stop after Phase 1 checkpoint; wait for separate Phase 2 start instruction | No initialization, dependencies, components, animations, deployment or DNS changes |
 
 D025/D026 responsive and accessibility deviations are reaffirmed, not implemented. Rights remain isolated and unresolved before production use. The revised Phase 0-11 estimates remain planning allowances, not delivery guarantees.
+
+## Phase 2 authorization - 2026-12-10
+
+| ID | Decision | Status |
+| --- | --- | --- |
+| D036 | Begin Phase 2 Tasks 2.1-2.7: Next App Router/src/strict TypeScript/npm/Tailwind/ESLint, required GSAP/@gsap/react/Lenis foundation, local browser testing and docs | Explicit owner authorization; supersedes wait-for-Phase-2 wording only |
+| D037 | No Phase 2 stage/commit/push, portfolio pages/final motion, unapproved assets, external backup, Vercel/DNS/deployment or Phase 3 | Owner restriction; stop after closure report |
+| P019 | Pin TypeScript 6.0.3 and ESLint 9.39.5 for current Next/plugin peer compatibility; newer TS7/ESLint10 incompatible with current peers | Verified package metadata; ESLint9 support warning documented; audit reports no vulnerability at installation |
+| P020 | One Lenis provider/GSAP ticker; provisional lerp .1, native touch/reduced-motion, Next/browser restoration ownership | Foundation under approved architecture; final tuning remains Phase 6 |
+| D038 | Retain gensync@1.0.0-beta.2 and resolve@2.0.0-next.7, required transitively by the stable Next ESLint toolchain | Explicit owner approval on 2026-12-10; development-only exception, no broader prerelease authorization; absent from production output |
+
+## Phase 2 final approval and checkpoint - 2026-12-10
+
+| ID | Decision | Status |
+| --- | --- | --- |
+| D039 | Approve Phase 2 after final dependency, browser, preservation, animation, build and Git checks; commit with feat: initialize Next.js portfolio foundation with GSAP and Lenis and normally push only migration/framer-to-nextjs using kasaneii | Explicit owner authorization; final required checks passed; supersedes D037 only for reviewed Phase 2 staging/commit/push |
+| D040 | Stop after Phase 2 checkpoint; Phase 3 requires a separate explicit instruction | No design system, portfolio pages/final animation, unapproved assets, Vercel/deployment/DNS or Framer cancellation |
+
+D038 remains restricted to the same two development-only transitive packages. ESLint 9 is EOL; upgrade the compatible Next ESLint/plugin set together when all installed peer constraints accept a supported ESLint release, validate without force/peer overrides, and review the change separately. Videos/mapping/hosting, rights/fonts, both navigation endpoints, external backup, final motion and external deployment-integration visibility remain open.

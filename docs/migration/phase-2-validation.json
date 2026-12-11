@@ -1,0 +1,210 @@
+{
+  "reviewDate": "2026-12-11 Asia/Manila",
+  "status": "passed; Phase 2 approved, pre-checkpoint snapshot",
+  "failures": [],
+  "referenceRecordsVerified": 977,
+  "originalLocalFilesVerified": {
+    "files": 1250,
+    "bytes": 930401803
+  },
+  "referencesIgnored": true,
+  "dependencies": {
+    "next": "16.5.1",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "gsap": "3.15.1",
+    "@gsap/react": "2.1.2",
+    "lenis": "1.3.30",
+    "typescript": "6.0.3",
+    "@types/node": "24.19.4",
+    "@types/react": "19.3.3",
+    "@types/react-dom": "19.3.0",
+    "tailwindcss": "4.3.5",
+    "@tailwindcss/postcss": "4.3.5",
+    "postcss": "8.5.34",
+    "eslint": "9.39.5",
+    "eslint-config-next": "16.5.1",
+    "@playwright/test": "1.65.2"
+  },
+  "git": {
+    "branch": "migration/framer-to-nextjs",
+    "head": "2d1d624612112de3fae367d3defc97923517fa22",
+    "main": "0bada3cccb1cb7594e09e17bc4bfd3dc2250909b",
+    "stagedFiles": 0,
+    "integrity": "passed",
+    "whitespace": "passed",
+    "accounts": [
+      "ax-support",
+      "kasaneii"
+    ],
+    "activeDefault": "ax-support",
+    "personalHelperVerified": true
+  },
+  "production": {
+    "clientJsFiles": 11,
+    "clientJsRawBytes": 710997,
+    "clientJsGzipSumBytes": 228471,
+    "serverTracesReviewed": 3,
+    "publicAssetFiles": 0,
+    "temporaryHarness": false,
+    "note": "Aggregate static JS output, not a measured per-navigation transfer budget."
+  },
+  "changedFiles": [
+    {
+      "path": ".gitignore",
+      "bytes": 1466
+    },
+    {
+      "path": "AGENTS.md",
+      "bytes": 15448
+    },
+    {
+      "path": "README.md",
+      "bytes": 7954
+    },
+    {
+      "path": "docs/BLUEPRINT.md",
+      "bytes": 12326
+    },
+    {
+      "path": "docs/DECISION-LOG.md",
+      "bytes": 14650
+    },
+    {
+      "path": "docs/PROGRESS.md",
+      "bytes": 4609
+    },
+    {
+      "path": "docs/ROADMAP.md",
+      "bytes": 15251
+    },
+    {
+      "path": "docs/ANIMATION-GUIDELINES.md",
+      "bytes": 5958
+    },
+    {
+      "path": "docs/ARCHITECTURE.md",
+      "bytes": 4572
+    },
+    {
+      "path": "docs/TESTING-GUIDELINES.md",
+      "bytes": 6485
+    },
+    {
+      "path": "docs/migration/PHASE-2-CLOSURE.md",
+      "bytes": 16277
+    },
+    {
+      "path": "docs/migration/PHASE-2-REPORT.md",
+      "bytes": 20563
+    },
+    {
+      "path": "docs/migration/phase-2-validation.json",
+      "bytes": 4359
+    },
+    {
+      "path": "eslint.config.mjs",
+      "bytes": 422
+    },
+    {
+      "path": "next.config.ts",
+      "bytes": 371
+    },
+    {
+      "path": "package-lock.json",
+      "bytes": 246327
+    },
+    {
+      "path": "package.json",
+      "bytes": 991
+    },
+    {
+      "path": "playwright.config.ts",
+      "bytes": 1363
+    },
+    {
+      "path": "playwright.visual.config.ts",
+      "bytes": 632
+    },
+    {
+      "path": "postcss.config.mjs",
+      "bytes": 83
+    },
+    {
+      "path": "scripts/validate-foundation.mjs",
+      "bytes": 8842
+    },
+    {
+      "path": "src/app/globals.css",
+      "bytes": 404
+    },
+    {
+      "path": "src/app/layout.tsx",
+      "bytes": 541
+    },
+    {
+      "path": "src/app/page.tsx",
+      "bytes": 316
+    },
+    {
+      "path": "src/components/providers/scroll-context.ts",
+      "bytes": 388
+    },
+    {
+      "path": "src/components/providers/smooth-scroll-provider.tsx",
+      "bytes": 4360
+    },
+    {
+      "path": "src/data/routes.ts",
+      "bytes": 814
+    },
+    {
+      "path": "src/data/video-requirements.ts",
+      "bytes": 7564
+    },
+    {
+      "path": "src/hooks/use-smooth-scroll.ts",
+      "bytes": 316
+    },
+    {
+      "path": "src/lib/animation/gsap.ts",
+      "bytes": 456
+    },
+    {
+      "path": "src/types/assets.ts",
+      "bytes": 737
+    },
+    {
+      "path": "tests/e2e/foundation.spec.ts",
+      "bytes": 4311
+    },
+    {
+      "path": "tests/e2e/provider-contract.spec.ts",
+      "bytes": 2801
+    },
+    {
+      "path": "tests/fixtures/scroll-harness.tsx",
+      "bytes": 1264
+    },
+    {
+      "path": "tests/helpers/browser.ts",
+      "bytes": 1564
+    },
+    {
+      "path": "tests/helpers/references.ts",
+      "bytes": 1284
+    },
+    {
+      "path": "tests/helpers/temporary-harness.ts",
+      "bytes": 975
+    },
+    {
+      "path": "tests/visual/reference-comparison.spec.ts",
+      "bytes": 1509
+    },
+    {
+      "path": "tsconfig.json",
+      "bytes": 775
+    }
+  ]
+}

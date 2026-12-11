@@ -68,3 +68,7 @@ $RECYCLE.BIN/
 /docs/migration/tooling/validate-readiness.cjs
 /docs/migration/validation.json
 /docs/migration/readiness-validation.json
+
+# Phase 2 local browser installations and visual outputs
+/playwright/.browsers/
+/tests/visual/results/

@@ -1,10 +1,10 @@
 # Progress Tracker
 
-Updated: 2026-12-10 (Asia/Manila). Phase 0 completed/approved. Phase 1 audit completed and finally approved. Phase 2 ready, not started; await a separate explicit instruction.
+Updated: 2026-12-11 (Asia/Manila). Phase 0 completed/approved. Phase 1 audit completed and finally approved. Phase 2 foundation implementation/validation complete; owner approval confirmed; Phase 3 is ready but awaits explicit authorization.
 
 ## Checkpoints
 
-Phase 0 checkpoint: e3dd687dd565de572a905ddcf2f33683b358eeca. Main remains 0bada3cccb1cb7594e09e17bc4bfd3dc2250909b. The Phase 1 checkpoint is authorized on migration/framer-to-nextjs with message "docs: complete Framer portfolio audit and migration plan"; its resulting hash and live synchronization are reported after execution. No main merge/push or deployment is authorized.
+Phase 0 checkpoint: e3dd687dd565de572a905ddcf2f33683b358eeca. Main remains 0bada3cccb1cb7594e09e17bc4bfd3dc2250909b. The approved Phase 1 checkpoint is 2d1d624612112de3fae367d3defc97923517fa22 on migration/framer-to-nextjs, with message "docs: complete Framer portfolio audit and migration plan"; synchronization was verified during Phase 1 closure. No main merge/push or deployment is authorized.
 
 ## Completed audit and resolved decisions
 
@@ -19,7 +19,7 @@ Phase 0 checkpoint: e3dd687dd565de572a905ddcf2f33683b358eeca. Main remains 0bada
 
 ## Deferred requirements
 
-- [ ] Separate Phase 2 start instruction.
+- [x] Separate Phase 2 start instruction received (D036); D039 now authorizes the reviewed Phase 2 checkpoint.
 - [ ] Mandatory original 15 videos delivered; original-to-preview mapping, total size and production hosting resolved before video-dependent completion and deployment.
 - [ ] LumenVoice Previous / Techsourcify Next destinations confirmed before affected navigation/inner-page implementation; not an initialization blocker.
 - [ ] External backup destination approved, copy created and hash/restore verification completed.
@@ -28,3 +28,20 @@ Phase 0 checkpoint: e3dd687dd565de572a905ddcf2f33683b358eeca. Main remains 0bada
 - [ ] Remaining material visual, SEO/contact, badge/telemetry, hosting and acceptance decisions resolved before dependent work.
 
 The revised estimate remains 17.5-27.5 working days for Phases 2-11 (20-31 total planning allowance), excluding delays. No unresolved requirement is marked completed. See [closure decisions](migration/PHASE-1-CLOSURE.md).
+
+## Phase 2 completed and approved
+
+- [x] Safe manual App Router initialization in the existing repository; src/, strict TypeScript, npm lockfile, Tailwind/PostCSS and ESLint.
+- [x] Approved stable direct dependencies installed and peer/lock compatibility reviewed; D038 narrowly approves two upstream transitive dev prereleases.
+- [x] Typed route and media-readiness data; no production project routes, unapproved assets or fonts.
+- [x] One Lenis/GSAP ticker provider with native reduced-motion/touch defaults, lifecycle cleanup and future navigation/overlay integration contracts.
+- [x] Chromium, Firefox and WebKit installed locally and ignored.
+- [x] Development tests 21 passed; production 18 passed / 3 deliberate fixture skips; parity tests 27 deliberately skipped.
+- [x] Build, TypeScript, ESLint, clean dependency tree and vulnerability audit passed; Fast Refresh verified without duplicate listeners.
+- [x] Architecture, animation/testing guidelines and Phase 2 report prepared.
+- [x] Owner final-review conditions passed; Phase 2 approved and checkpoint commit/push authorized (D039).
+- [ ] Phase 3 explicitly authorized and started.
+
+Mandatory original videos, endpoint destinations, rights/font clearance, external backup and exact Phase 6 motion calibration remain open. The reviewed Phase 2 checkpoint commit/push is authorized; execution results accompany [closure](migration/PHASE-2-CLOSURE.md). No deployment or Phase 3 work is authorized.
+
+Reference reconciliation: 1,250 original B/C files + eight reclassified generators/validation files + one closure-preflight record = 1,259 excluded local files. All remain accessible; original reference hashes passed. External deployment-app enumeration still returns HTTP 403 and remains an unresolved visibility limitation.

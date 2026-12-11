@@ -1,0 +1,39 @@
+import { defineConfig } from "@playwright/test";
+import path from "node:path";
+
+process.env.PLAYWRIGHT_BROWSERS_PATH ??= path.resolve("playwright/.browsers");
+const production = process.env.PW_SERVER_MODE === "production";
+const port = Number(process.env.PW_PORT ?? (production ? 3101 : 3100));
+export default defineConfig({
+  testDir: "./tests/e2e",
+  globalSetup: "./tests/helpers/temporary-harness.ts",
+  outputDir: "./test-results",
+  fullyParallel: true,
+  workers: 2,
+  forbidOnly: !!process.env.CI,
+  retries: 0,
+  timeout: 30_000,
+  reporter: [["list"], ["json", { outputFile: "test-results/results.json" }], ["html", { open: "never" }]],
+  use: {
+    baseURL: "http://127.0.0.1:" + port,
+    viewport: { width: 1440, height: 1000 },
+    deviceScaleFactor: 1,
+    locale: "en-US",
+    timezoneId: "Asia/Manila",
+    reducedMotion: "no-preference",
+    trace: "retain-on-failure",
+    screenshot: "only-on-failure",
+  },
+  projects: [
+    { name: "chromium", use: { browserName: "chromium" } },
+    { name: "firefox", use: { browserName: "firefox" } },
+    { name: "webkit", use: { browserName: "webkit" } },
+  ],
+  webServer: {
+    command: (production ? "npm run start" : "npm run dev") + " -- --port " + port,
+    url: "http://127.0.0.1:" + port,
+    reuseExistingServer: false,
+    timeout: 120_000,
+    env: { NEXT_TELEMETRY_DISABLED: "1" },
+  },
+});

@@ -1,0 +1,47 @@
+# Testing Guidelines
+
+## Commands
+
+Use npm.cmd on Windows: npm.cmd run dev, npm.cmd run build, npm.cmd run start, npm.cmd run lint, npm.cmd run typecheck and npm.cmd test. The lint command runs ESLint directly; no deprecated next lint. Run npm.cmd run test:visual for the explicitly skipped Phase 2 parity suite.
+
+Playwright starts its own development server at 127.0.0.1:3100. For production tests, build first and set PW_SERVER_MODE=production; the suite starts next start at 127.0.0.1:3101. PW_PORT overrides the test port. Servers are bound to localhost and reused servers are rejected to avoid testing the wrong application.
+
+Browser binaries are stored at playwright/.browsers, ignored from Git. Set PLAYWRIGHT_BROWSERS_PATH to that absolute path when installing with npx.cmd playwright install chromium firefox webkit. Configuration sets the same path when running tests. No binaries or test outputs belong in production.
+
+## Coverage and diagnostics
+
+Chromium, Firefox and WebKit run foundation smoke tests. Tests check HTTP/root rendering, Tailwind application, console/page/hydration/resource failures, nine-width overflow, wheel/keyboard scrolling, reduced-motion preference changes, nested native scrolling, anchors and no-JavaScript content. Failure traces/screenshots and browser-errors attachments are local outputs.
+
+Reference settings are read from the immutable Phase 1 manifest: widths 1920/1440/1280/1024/768/430/390/375/320, heights 1000 for widths above 768 and 900 otherwise, DPR 1, en-US and Asia/Manila. Chromium is primary for visual comparison. Emulated narrow desktop viewports are not real mobile-device coverage.
+
+## Future visual comparisons
+
+tests/helpers/references.ts validates source SHA-256 and byte counts. The separate visual config reads existing Framer PNGs as expected snapshots; updateSnapshots is none and update-snapshots CLI flags are rejected. Actual/expected/diff outputs go under tests/visual/results. Never overwrite the Phase 1 captures.
+
+PORTFOLIO_VISUAL_PARITY=1 is a future explicit opt-in after page implementation; REFERENCE_ROUTE selects a route. It is intentionally unset in Phase 2 because a minimal foundation cannot yield a meaningful portfolio parity score. Missing references are failures, never new baselines.
+
+Before accepting comparisons, reproduce the recorded initial/settled/revealed state, font readiness, scroll position and DPR. Freeze/normalize clocks, cursor, video frames and looping motion with a documented capture policy. Preserve original captures, record approved overflow/accessibility deviations, and separate engine rendering differences. Exact acceptance thresholds and dynamic-state masks remain implementation-stage decisions, not a Phase 2 parity claim.
+
+## Limits
+
+Full multi-route history restoration, real touch devices, final assets/fonts, modal focus behavior, pinned sections, all portfolio motion and visual parity require later implemented pages. No passing foundation test clears those requirements.
+
+## Development-only provider fixture
+
+A guarded global setup temporarily creates src/app/foundation-validation/page.tsx from a test fixture. It refuses existing paths and removes only its exact unchanged file and empty directory afterward. The fixture checks ScrollTrigger progress, scroll locking/release and coordinated scrollTo. It is never created in production mode; its three browser cases are intentionally skipped there. Production build validation rejects a leftover fixture. The separate listener-count test runs in both modes and checks repeated reduced-motion teardown/reinitialization.
+
+Final results: development 21 passed; production 18 passed / 3 intentional fixture skips; Chromium visual parity 27 intentionally skipped. The original reference hashes are rechecked separately. Run node scripts/validate-foundation.mjs for Phase 2 integrity/output checks; --check-only avoids updating the validation report. It requires the locally preserved references and the installed foundation/build, and is a Phase 2 checkpoint check rather than a future all-phases validator.
+
+## Final checkpoint skip review
+
+| Exact production case | Why skipped / scope | Other coverage | Enablement |
+| --- | --- | --- | --- |
+| [chromium] provider-contract.spec.ts: ScrollTrigger follows Lenis and overlay locks release correctly | PW_SERVER_MODE=production: temporary /foundation-validation route is intentionally absent from production | Same engine development case passed; production listener/keyboard/reduced-motion checks passed | Keep this development-fixture case excluded; add equivalent production assertions when real animated/overlay components exist, or an explicitly isolated test build is approved |
+| [firefox] provider-contract.spec.ts: ScrollTrigger follows Lenis and overlay locks release correctly | PW_SERVER_MODE=production: temporary /foundation-validation route is intentionally absent from production | Same engine development case passed; production listener/keyboard/reduced-motion checks passed | Keep this development-fixture case excluded; add equivalent production assertions when real animated/overlay components exist, or an explicitly isolated test build is approved |
+| [webkit] provider-contract.spec.ts: ScrollTrigger follows Lenis and overlay locks release correctly | PW_SERVER_MODE=production: temporary /foundation-validation route is intentionally absent from production | Same engine development case passed; production listener/keyboard/reduced-motion checks passed | Keep this development-fixture case excluded; add equivalent production assertions when real animated/overlay components exist, or an explicitly isolated test build is approved |
+
+All 27 Chromium visual cases (nine widths x three capture states) are intentionally skipped while PORTFOLIO_VISUAL_PARITY is unset. Enable meaningful comparisons after the corresponding portfolio page, assets, fonts and capture policy exist; never change originals to manufacture a pass.
+
+Final review rerun: 21 development passes, 18 production passes + 3 skips, 27 visual skips; zero failed/flaky cases. No tests or skip conditions were changed during closure. Details and command results: [Phase 2 closure](migration/PHASE-2-CLOSURE.md).
+
+The foundation validator is a pre-Phase-2-commit integrity snapshot: it intentionally requires the Phase 1 HEAD and an empty index. After the approved checkpoint, inspect its recorded results instead of treating that baseline guard as a future regression test.

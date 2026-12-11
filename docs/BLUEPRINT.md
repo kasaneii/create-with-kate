@@ -1,6 +1,6 @@
 # Technical Blueprint
 
-Status: Phase 1 finally approved; foundation/layout architecture ready; Phase 2 awaits a separate start instruction.
+Status: Phase 1 approved; Phase 2 foundation implemented and validated; owner-approved after final verification; Phase 3 awaits explicit authorization. See ARCHITECTURE.md for the actual implementation boundaries.
 Planning date: 2026-12-09 (Asia/Manila).
 
 ## Objectives and migration strategy
@@ -60,12 +60,18 @@ Phase 2 installs/configures the dependency; Phase 6 completes integration; Phase
 
 ## Audit-backed implementation proposal
 See [implementation plan](migration/05-IMPLEMENTATION-PLAN.md) and [source specifications](migration/PHASE-1-REPORT.md). Use static work/case-study slug generation, a separate resume and playground composition, server-rendered content and narrow client islands. One provider owns Lenis and the GSAP ticker; individual components own scoped timelines/ScrollTriggers. Retain native touch, reduced motion, keyboard, anchors/history/restoration, overlay locks, nested/horizontal gestures and sticky geometry.
-Map 296 retained downloads to licensed production assets after approval. Resolve export identity/delivery for the original 15 plus 13 newly discovered iframe references; delivery is explicitly resequenced to dependent completion and deployment. Preserve original typography/gradient artwork; approved non-disruptive semantic fixes must retain appearance. No production structure has been created.
+Map 296 retained downloads to licensed production assets after approval. Resolve export identity/delivery for the original 15 plus 13 newly discovered iframe references; delivery is explicitly resequenced to dependent completion and deployment. Preserve original typography/gradient artwork; approved non-disruptive semantic fixes must retain appearance. The Phase 2 source/provider/typed-data structure is established; no production portfolio pages/assets have been implemented.
 
 ## Final review — 2026-12-10
 The complete media map has 28 Mux references (14 details, 14 previews) plus the downloaded showreel. These are not a verified master-file count. Use [video register](migration/video-inventory.json), [rights review](migration/11-RIGHTS-REVIEW.md) and [storage plan](migration/10-STORAGE-PLAN.md). General Sans requires closed-source license handling; other identified families have upstream OFL evidence with exact-file provenance still to verify.
-Upcountry width:200% overflow and broken endpoint links are approved repairs in principle. Endpoint destinations remain unverified. Non-disruptive accessibility is approved; materially visual changes remain separate. Exact motion calibration may occur in Phase 6, with five families requiring targeted investigation before acceptance. Final readiness does not authorize initialization.
+Upcountry width:200% overflow and broken endpoint links are approved repairs in principle. Endpoint destinations remain unverified. Non-disruptive accessibility is approved; materially visual changes remain separate. Exact motion calibration may occur in Phase 6, with five families requiring targeted investigation before acceptance. D036 explicitly authorizes Phase 2 foundation; further phases remain gated.
 
 ## Final approval and dependency sequencing
 The owner explicitly resequenced original-video delivery: Phase 2 initialization and non-video-dependent development may proceed after the separate start instruction. All original 15 videos remain mandatory. The 28 Mux references comprise 14 details and 14 previews plus one downloaded showreel; they do not establish 29 distinct masters. Export mapping, original delivery, total original size and production hosting remain unresolved. Do not substitute unrelated footage or permanent screenshot replacements, depend permanently on Mux without approval, mark video-dependent sections complete before integration/validation, or approve deployment with mandatory videos unresolved.
 A/B/C storage separation is approved. Reviewed documentation/manifests/reusable tooling are checkpoint candidates; narrowly scoped .gitignore rules exclude local screenshots, recordings, raw evidence, asset candidates and historical generators. Preserve every local reference. A second-location backup is planned but not created; its external destination needs approval. Rights remain unresolved until individually cleared before production use.
+
+## Phase 2 implemented foundation
+
+See [actual architecture](ARCHITECTURE.md), [animation conventions](ANIMATION-GUIDELINES.md) and [testing setup](TESTING-GUIDELINES.md). Next 16.5.1 / React 19.3.1 / strict TypeScript 6.0.3 / Tailwind 4.3.5 are pinned. Root content remains server-rendered with a narrow Lenis provider. Only / and the framework not-found response exist. Tested production output excludes the audit material and browser/testing dependencies. No unreviewed font or media was copied.
+
+Phase 2 final approval, dependency maintenance, exact intentional skips and the nine-file reference reconciliation are recorded in [closure](migration/PHASE-2-CLOSURE.md). Original media, rights, endpoint destinations, backup, final motion and external integration visibility remain unresolved.
