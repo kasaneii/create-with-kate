@@ -45,3 +45,5 @@ All 27 Chromium visual cases (nine widths x three capture states) are intentiona
 Final review rerun: 21 development passes, 18 production passes + 3 skips, 27 visual skips; zero failed/flaky cases. No tests or skip conditions were changed during closure. Details and command results: [Phase 2 closure](migration/PHASE-2-CLOSURE.md).
 
 The foundation validator is a pre-Phase-2-commit integrity snapshot: it intentionally requires the Phase 1 HEAD and an empty index. After the approved checkpoint, inspect its recorded results instead of treating that baseline guard as a future regression test.
+
+Phase 3 checks the gallery at nine reference widths and at each boundary plus the adjacent widths. Chromium captures header, menu and footer crops with --config=playwright.visual.config.ts. Output under .git/phase3/visual includes measurements and screenshots. The 27 unrelated full-page cases stay disabled. To use the live dev server, set PW_REUSE_PREVIEW=1 and PW_PORT=3000 in the test process. Use PW_SERVER_MODE=production after building to exercise the gallery 404 guard.

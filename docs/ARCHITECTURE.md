@@ -1,12 +1,12 @@
 # Application Architecture
 
-Phase 2 foundation, authorized 2026-12-10. No homepage/project recreation or Phase 3 work.
+Phase 2 foundation with Phase 3 shared components and local gallery.
 
 ## Runtime and boundaries
 
 Next.js App Router renders src/app/layout.tsx and page.tsx as Server Components. A narrow SmoothScrollProvider owns browser scrolling; passing server-rendered children through it does not turn the whole page into a client bundle. Future interactive menus, galleries and motion sections become scoped Client Components only when needed.
 
-The current page is a neutral foundation with system UI text, not a production font substitute or design proposal. No portfolio fonts/media are bundled. Default robots are noindex/nofollow until release metadata is approved.
+The root route is the foundation placeholder. Shared component previews use verified local OFL fonts and the approved booking portrait. Default robots are noindex/nofollow until release metadata is approved.
 
 ## Actual directories
 
@@ -33,7 +33,7 @@ Approved production copies will use public/images/<project>/<descriptive-name>.<
 
 Use next/image for suitable raster images with explicit dimensions or a reserved aspect-ratio container and measured sizes. Preserve source crop/object-position, responsive variants, quality and original gradient artwork. SVGs require individual review; do not execute untrusted markup or ship the HTML-bearing foreignObject snapshot.
 
-Use next/font/local only after exact files and redistribution rights are cleared. Verified weights: Inter Display 400/500/600/700; Instrument Serif 400; Plus Jakarta Sans 400/600/700/800; Inter 400/500; Cal Sans 400; General Sans 400. Preserve metrics and do not synthesize missing faces. General Sans requires its own closed-source license workflow; none of these local reference fonts has been silently bundled.
+Phase 3 uses local CSS font-face declarations for cleared, hash-matched WOFF2 files. Verified weights: Inter Display 400/500/600/700; Instrument Serif 400; Plus Jakarta Sans 400/600/700/800; Inter 400/500; Cal Sans 400; General Sans 400. Preserve metrics and do not synthesize missing faces. General Sans requires its own closed-source license workflow; General Sans stays out of the bundle until its official kit is cleared.
 
 The original 15 videos remain mandatory. Twenty-eight Mux references are technical evidence, not production dependencies or proof of 28 masters. One showreel remains local. Delivery, preview mapping, original bytes and hosting remain unresolved; initialization/non-video work is explicitly allowed. No compression, placeholder replacement or paid hosting is configured.
 
@@ -42,4 +42,6 @@ The original 15 videos remain mandatory. Twenty-eight Mux references are technic
 No app import points into docs/migration. Tailwind scans src explicitly, not audit markup. Next output tracing excludes docs/tests/reference artifacts; Playwright remains a development dependency. Audit references and repository-local browser binaries stay ignored. Only individually approved copies may enter public. The external backup is pending and not created.
 
 ## Final foundation review
-Phase 2 is approved after final verification. The server/client boundaries, single provider and asset isolation are confirmed for the minimal app. No production routes or assets were added during closure. See [closure](migration/PHASE-2-CLOSURE.md) for dependency purposes/compatibility and the verified-versus-deferred behavior table. Phase 3 is ready only after an explicit start instruction.
+Phase 2 is approved after final verification. The server/client boundaries, single provider and asset isolation are confirmed for the minimal app. No production routes or assets were added during closure. See [closure](migration/PHASE-2-CLOSURE.md) for dependency purposes/compatibility and the verified-versus-deferred behavior table. The owner subsequently authorized Phase 3.
+
+The gallery at /dev/components loads its fixture only in development. It composes the shared header and footer around isolated specimens and diagnostics. Native dialog is the browser interaction boundary, while the existing provider owns scroll locking. Public fonts and portrait carry explicit provenance manifests.

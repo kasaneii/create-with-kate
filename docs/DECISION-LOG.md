@@ -101,3 +101,13 @@ D025/D026 responsive and accessibility deviations are reaffirmed, not implemente
 | D040 | Stop after Phase 2 checkpoint; Phase 3 requires a separate explicit instruction | No design system, portfolio pages/final animation, unapproved assets, Vercel/deployment/DNS or Framer cancellation |
 
 D038 remains restricted to the same two development-only transitive packages. ESLint 9 is EOL; upgrade the compatible Next ESLint/plugin set together when all installed peer constraints accept a supported ESLint release, validate without force/peer overrides, and review the change separately. Videos/mapping/hosting, rights/fonts, both navigation endpoints, external backup, final motion and external deployment-integration visibility remain open.
+
+## Phase 3 decisions, 2026-12-11
+
+| ID | Decision | Boundaries |
+| --- | --- | --- |
+| D041 | Owner authorizes Phase 3 design system, globals, component gallery and verification | Local preview only. Phase 3 review precedes any checkpoint or Phase 4. |
+| D042 | Owner approves verified OFL families with original file provenance and license notices | General Sans deferred until an authorized official kit is available. |
+| D043 | Owner confirms rights for the portfolio wordmark/logo and booking portrait | Client imagery, other icons and videos remain pending. |
+
+| D044 | Owner approves Phase 3 and the verified 1200px footer transition, tile geometry, header and navigation measurements | Commit and normally push only the migration branch. General Sans waits for the resume email button and a licensed kit, third-party icons wait for clearance, and media components remain provisional. Keep the mandatory 15 original videos at the release gate and exact motion in Phase 6. Phase 4 needs separate authorization. |

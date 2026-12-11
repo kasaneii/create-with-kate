@@ -1,0 +1,30 @@
+/* Measured Phase 1 values. Role-specific typography is intentionally not normalized. */
+@theme {
+ --breakpoint-*: initial;
+ --breakpoint-tablet: 810px;
+ --breakpoint-content: 1200px;
+ --breakpoint-wide: 1728px;
+ --color-ink: #171717;
+ --color-paper: #f4f4f7;
+ --color-surface: #292929;
+ --color-muted: #8a8a91;
+ --color-clock: #7c7c7c;
+ --color-action: #e33c12;
+ --color-menu-hover: #efff82;
+ --font-sans: 'Inter', sans-serif;
+ --font-display: 'Inter Display', sans-serif;
+ --font-editorial: 'Instrument Serif', serif;
+ --font-jakarta: 'Plus Jakarta Sans', sans-serif;
+ --font-cal: 'Cal Sans', sans-serif;
+}
+:root {
+ --gutter: 8px; --header-gutter: 16px; --section-gutter: 32px;
+ --gap-small: 8px; --gap-layout: 16px; --gap-section: 40px;
+ --radius-tag: 6px; --radius-card: 12px; --radius-service: 20px; --radius-reel: 32px;
+ --tile-fill: rgba(23,23,23,.1); --label-ink: rgba(23,23,23,.8);
+ --heading-ink: rgba(12,12,12,.82); --overlay-fill: rgba(23,23,23,.7);
+ --header-layer: 9; --overlay-layer: 10;
+ --intro-space: 96px; --history-start: 200px; --history-end: 150px;
+ --service-start: 64px; --service-gutter: 20px;
+}
+@media (min-width:810px) { :root { --gutter: 16px; } }

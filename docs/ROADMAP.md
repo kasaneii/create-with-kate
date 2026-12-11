@@ -55,7 +55,7 @@ Dependencies: approved audit; separate explicit start instruction; select and pi
 - [x] Configure Playwright and meaningful initial validation.
 - [x] Verify development startup, type checks, linting, and production build; document real commands.
 Deliverables: functioning project foundation, reproducible setup, Phase 2 report.
-Checkpoint: final verification passed and Phase 2 is approved. D039 authorizes the reviewed commit/push only. Phase 3 is ready but not started or authorized.
+Checkpoint: final verification passed and Phase 2 is approved. D039 authorizes the reviewed commit/push only. The owner subsequently authorized Phase 3 under D041.
 
 ## Phase 3 — Design System and Global Components
 Dependencies: approved initialization and measured design specifications.
@@ -161,4 +161,6 @@ The increase from the initial estimate reflects 20 routes, independent video mig
 ## Final review refinement — 2026-12-10
 Remaining Phase 2–11 allowance is 17.5–27.5 working days (20–31 total including Phase 0/1 planning allowances). Shared templates cover 11 work details and three case details; resume/playground remain distinct. Media scope is 14 detail and 14 preview references plus one showreel. Missing original sizes/encoding work may alter effort; delivery/rights/approval waits extend elapsed time.
 Phase 3: approved accessible primitives and font provenance. Phase 5: Upcountry width correction and owner-confirmed endpoint links. Phase 6: exact calibration allowed, including targeted evidence for five uncertain families; one Lenis/GSAP ticker. Phase 7: overflow/boundary/touch/sticky/horizontal checks. Phase 8–9: complete rights-safe assets, semantic/focus/reduced-motion and parity QA. Phase 10: recheck current platform limits and keep audit artifacts out of deployment.
-Audit approval and video gate resequencing are final. Rights, video delivery and navigation endpoints can be isolated from initialization. The explicit Phase 2 start instruction has been received (D036). Phase 2 review passed; Phase 3 remains gated by a separate start instruction. [Final readiness report](migration/PHASE-1-READINESS-REPORT.md) is the controlling status; no phase starts automatically.
+Audit approval and video gate resequencing are final. Rights, video delivery and navigation endpoints can be isolated from initialization. The explicit Phase 2 start instruction has been received (D036). Phase 2 review passed; Phase 3 received its separate start instruction. Phase 4 remains gated. [Final readiness report](migration/PHASE-1-READINESS-REPORT.md) is the controlling status; no phase starts automatically.
+
+Phase 3 is approved with asset-dependent components provisional. See the [Phase 3 closure](migration/PHASE-3-CLOSURE.md). Phase 4 is ready for a separate start instruction.

@@ -32,7 +32,7 @@ export default defineConfig({
   webServer: {
     command: (production ? "npm run start" : "npm run dev") + " -- --port " + port,
     url: "http://127.0.0.1:" + port,
-    reuseExistingServer: false,
+    reuseExistingServer: !production && process.env.PW_REUSE_PREVIEW === "1",
     timeout: 120_000,
     env: { NEXT_TELEMETRY_DISABLED: "1" },
   },
