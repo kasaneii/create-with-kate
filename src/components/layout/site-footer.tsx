@@ -7,9 +7,9 @@ const links = [
   { label: "Back to top", href: "/" },
 ] as const;
 
-function FooterTile({ link }: { link: (typeof links)[number] }) {
+function FooterTile({ link, href = link.href }: { link: (typeof links)[number]; href?: string }) {
   return (
-    <a className="footer-tile" href={link.href}>
+    <a className="footer-tile" href={href}>
       <span>{link.label}</span>
       <span className="footer-icon" aria-hidden="true">
         {link.href === "/" && (
@@ -22,7 +22,7 @@ function FooterTile({ link }: { link: (typeof links)[number] }) {
   );
 }
 
-export function SiteFooter() {
+export function SiteFooter({ backToTopHref = "/" }: { backToTopHref?: string }) {
   return (
     <footer className="site-footer" aria-label="Site footer">
       <div className="footer-grid">
@@ -35,7 +35,7 @@ export function SiteFooter() {
             {links.slice(2, 4).map(link => <FooterTile key={link.href} link={link} />)}
           </div>
           <div className="footer-action-pair">
-            {links.slice(4).map(link => <FooterTile key={link.href} link={link} />)}
+            {links.slice(4).map(link => <FooterTile key={link.href} link={link} href={link.href === "/" ? backToTopHref : link.href} />)}
           </div>
         </div>
       </div>

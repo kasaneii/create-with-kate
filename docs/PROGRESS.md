@@ -1,6 +1,6 @@
 # Progress Tracker
 
-Updated: 2026-12-11 (Asia/Manila). Phase 0 completed/approved. Phase 1 audit completed and finally approved. Phase 2 foundation implementation/validation complete; owner approval confirmed; Phase 3 is approved and closed. Phase 4 awaits explicit authorization.
+Updated: 2026-12-11 (Asia/Manila). Phase 0 completed/approved. Phase 1 audit completed and finally approved. Phase 2 foundation implementation/validation complete; owner approval confirmed; Phase 3 is approved and closed. Phase 4A structure is approved. Phase 4B structure is approved. Phase 4C structure is approved. Phase 4 is structurally approved under D055. Phase 5 awaits explicit authorization.
 
 ## Checkpoints
 
@@ -49,3 +49,23 @@ Reference reconciliation: 1,250 original B/C files + eight reclassified generato
 ## Phase 3 closure
 
 The owner accepted the final footer and navigation measurements and authorized the reviewed checkpoint. The component gallery stays available locally. The [Phase 3 closure](migration/PHASE-3-CLOSURE.md) records the validation and remaining requirements.
+
+## Phase 4A review
+
+The homepage now renders Hero and Introduction with the shared header and footer. Owner-cleared artwork is sourced from six verified local images. See [Phase 4A implementation](migration/PHASE-4A-REPORT.md) for the nine-width comparison and remaining artwork and motion limits. Phase 4B requires owner review of this batch.
+
+## Phase 4B review
+
+Showreel, Work history and Recent works now follow the approved Hero and Introduction. Showreel and recent preview media remain provisional. The Phase 6 canvas and grain evidence is recorded in the animation audit. See [Phase 4B implementation](migration/PHASE-4B-REPORT.md). Phase 4C awaits explicit authorization.
+
+## Phase 4C review
+
+Services, Technology stack and Testimonials now follow the first five approved structures. Their outstanding imagery, icons and media are tracked in the [consolidated homepage inventory](migration/04-ASSET-INVENTORY.md#outstanding-homepage-assets-through-phase-4c). See the [Phase 4C report](migration/PHASE-4C-REPORT.md). The owner approved Phase 4C structural geometry and the intentional testimonial constraints at 375px and 320px.
+
+## Phase 4D review
+
+Contact CTA and the shared Footer complete the ten-section structural assembly. See the [Phase 4D report](migration/PHASE-4D-REPORT.md) for measured differences, preview evidence and outstanding requirements. The owner approved Phase 4D structure and accepted the reported 0.391 CSS px geometry (D053). Phase 4E was completed under D054 and accepted under D055.
+
+## Phase 4E review
+
+All ten homepage sections are structurally in place. The report records the final measurements, cross-browser and production validation, and pending parity and release gates. See [Phase 4 report](migration/PHASE-4-REPORT.md). The owner authorized the Phase 4 checkpoint. See [Phase 4 closure](migration/PHASE-4-CLOSURE.md). Phase 5 awaits explicit authorization.

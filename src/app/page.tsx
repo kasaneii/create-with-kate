@@ -1,8 +1,36 @@
+import { HomeContact } from "@/components/home/home-contact";
+import { HomeHero } from "@/components/home/home-hero";
+import { HomeShowreel } from "@/components/home/home-showreel";
+import { HomeWorkHistory } from "@/components/home/home-work-history";
+import { HomeServices } from "@/components/home/home-services";
+import { HomeTechnologyStack } from "@/components/home/home-technology-stack";
+import { HomeTestimonials } from "@/components/home/home-testimonials";
+import { HomeRecentWorks, HomeRecentWorksTicker } from "@/components/home/home-recent-works";
+import { HomeIntroduction } from "@/components/home/home-introduction";
+import { SiteFooter } from "@/components/layout/site-footer";
+import { SiteHeader } from "@/components/navigation/site-header";
+import "./home.css";
+import "./home-work.css";
+import "./home-content.css";
+import "./home-contact.css";
+
 export default function Home() {
   return (
-    <main id="main-content" className="mx-auto flex min-h-svh max-w-3xl flex-col justify-center gap-4 px-6 py-16">
-      <h1 className="text-4xl font-semibold tracking-tight">Create with Kate</h1>
-      <p className="text-lg">Portfolio coming soon.</p>
-    </main>
+    <>
+      <SiteHeader />
+      <main id="main-content" className="home-page" tabIndex={-1}>
+        <HomeHero />
+        <HomeIntroduction />
+        <HomeShowreel />
+        <HomeWorkHistory />
+        <HomeRecentWorks />
+        <HomeRecentWorksTicker />
+        <HomeServices />
+        <HomeTechnologyStack />
+        <HomeTestimonials />
+        <HomeContact />
+      </main>
+      <SiteFooter backToTopHref="#main-content" />
+    </>
   );
 }

@@ -1,0 +1,44 @@
+[
+  {
+    "asset": "asset-003",
+    "path": "public/images/home/hero-gradient.png",
+    "sha256": "aa677b9b34a0c7408d0a71df7f2d8dfe557a1d6da69453c0e197d98b00f13951",
+    "sourceUrl": "https://framerusercontent.com/images/ADNcb9gm1Xug2lf0LikamGug8vY.png",
+    "approval": "Owner confirmed Phase 4A hero reuse on 2026-12-11"
+  },
+  {
+    "asset": "asset-006",
+    "path": "public/images/home/hero-project-01.png",
+    "sha256": "ccbadc7b122b292f77fd07b67470ecc45b863d4b5f9fb45646fa6a824467a5bb",
+    "sourceUrl": "https://framerusercontent.com/images/BIxFdFYgmpZVBGWN4irHIjSg2I.png",
+    "approval": "Owner confirmed Phase 4A hero reuse on 2026-12-11"
+  },
+  {
+    "asset": "asset-054",
+    "path": "public/images/home/hero-project-02.png",
+    "sha256": "b4ca89c67940cefe3b092daa518610b7c4ae506dadc0682914330a154820f3cd",
+    "sourceUrl": "https://framerusercontent.com/images/WjEwQvCjJEap1LRoHaD0i6zzc.png",
+    "approval": "Owner confirmed Phase 4A hero reuse on 2026-12-11"
+  },
+  {
+    "asset": "asset-057",
+    "path": "public/images/home/hero-project-03.png",
+    "sha256": "56b40c8cd890a405482b88032093a1e5ddc9173749db72ccd11ebceca2825920",
+    "sourceUrl": "https://framerusercontent.com/images/FTdLCoaDvST29J5dTkUUNunPfI.png",
+    "approval": "Owner confirmed Phase 4A hero reuse on 2026-12-11"
+  },
+  {
+    "asset": "asset-055",
+    "path": "public/images/home/hero-project-04.png",
+    "sha256": "ec74155eaa1e5babcc9a5d3cf6a57eb8ccf3a549a612d91ec7b41b60345b74cd",
+    "sourceUrl": "https://framerusercontent.com/images/2e03iAdZbHtzDav4inagY9Qcw.png",
+    "approval": "Owner confirmed Phase 4A hero reuse on 2026-12-11"
+  },
+  {
+    "asset": "asset-056",
+    "path": "public/images/home/hero-project-05.png",
+    "sha256": "867998122627747ad53e7c9915386045eb7618da0653644725cced7a14e8ad2d",
+    "sourceUrl": "https://framerusercontent.com/images/YFdG4QJWx7CGUL29O44x54FyymA.png",
+    "approval": "Owner confirmed Phase 4A hero reuse on 2026-12-11"
+  }
+]

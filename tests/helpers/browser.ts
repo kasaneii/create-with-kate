@@ -6,8 +6,11 @@ export const test = base.extend<{ browserErrors: void }>({
     page.on("pageerror", error => errors.push("pageerror: " + error.message));
     page.on("console", message => { if (message.type() === "error") errors.push("console: " + message.text()); });
     page.on("requestfailed", request => {
-      if (request.url().startsWith(baseURL ?? "") && request.failure()?.errorText !== "net::ERR_ABORTED") {
-        errors.push("request: " + request.url() + " " + request.failure()?.errorText);
+      const reason = request.failure()?.errorText;
+      // Resizing can cancel a responsive image while its new candidate starts loading.
+      const browserCanceled = reason === "net::ERR_ABORTED" || (reason === "NS_BINDING_ABORTED" && request.resourceType() === "image");
+      if (request.url().startsWith(baseURL ?? "") && !browserCanceled) {
+        errors.push("request: " + request.url() + " " + reason);
       }
     });
     page.on("response", response => {

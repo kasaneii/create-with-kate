@@ -1,0 +1,184 @@
+.home-page {
+  overflow: clip;
+  background: var(--color-paper);
+}
+
+.home-hero {
+  --hero-art-top: 800px;
+  --hero-title-top: 50px;
+  position: relative;
+  container-type: inline-size;
+  height: 100svh;
+  min-height: 630px;
+  background: var(--color-ink);
+  color: var(--color-paper);
+}
+
+.home-hero-art {
+  position: absolute;
+  inset: var(--hero-art-top) 0 auto;
+  width: 100%;
+  height: auto;
+  pointer-events: none;
+}
+
+.home-title {
+  position: absolute;
+  inset: var(--hero-title-top) 16px auto;
+  margin: 0;
+  white-space: nowrap;
+  /* The source scales its 342.4375px wide, 48px wordmark to the 16px gutters. */
+  font: 600 calc((100cqi - 32px) * 48 / 342.4375) / 1.2 var(--font-display);
+  letter-spacing: -.03em;
+}
+
+.home-hero-content {
+  position: absolute;
+  inset: auto 20px min(373px, 41.4444svh);
+}
+
+.home-statement {
+  margin: 0;
+  font: 500 40px/40px var(--font-display);
+  letter-spacing: -1.2px;
+}
+
+.home-statement > span {
+  font-size: 48px;
+  line-height: 48px;
+  letter-spacing: -1.44px;
+}
+
+.home-statement > em,
+.home-statement > .home-statement-space {
+  font-size: 54px;
+  line-height: 54px;
+  letter-spacing: -1.62px;
+}
+
+.home-statement > em {
+  font-family: var(--font-editorial);
+  font-weight: 400;
+}
+
+.home-hero-projects { display: none; }
+
+.home-intro {
+  position: relative;
+  z-index: 1;
+  display: grid;
+  gap: 24px;
+  padding: 48px 16px;
+}
+
+.home-experience {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.home-years {
+  width: fit-content;
+  margin: 0;
+  color: black;
+  font: 700 140px/112px var(--font-display);
+  letter-spacing: -5.6px;
+}
+
+.home-experience .section-heading { align-self: stretch; color: var(--label-ink); }
+
+.home-profile {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  min-width: 0;
+}
+
+.home-profile-copy { position: relative; }
+
+.home-profile-label {
+  position: absolute;
+  inset: 0 auto auto 0;
+  font: 600 9px/10.8px var(--font-display);
+  letter-spacing: -.36px;
+}
+
+.home-biography {
+  margin: 0;
+  white-space: pre-wrap;
+  font: 700 24px/28.8px var(--font-jakarta);
+  letter-spacing: -.72px;
+}
+
+.home-disciplines {
+  display: flex;
+  justify-content: flex-end;
+  flex-wrap: wrap;
+  gap: 4px;
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.home-disciplines li { max-width: 100%; }
+
+.discipline-tag {
+  display: block;
+  padding: 12px 24px 16px;
+  border-radius: 100px;
+  background: rgb(0 0 0 / 8%);
+  font: 700 16px/20.8px var(--font-jakarta);
+  letter-spacing: -.48px;
+}
+
+@media (810px <= width) {
+  .home-hero { --hero-art-top: 700px; --hero-title-top: 40px; }
+  .home-hero-content { inset: 50% auto auto 50%; width: 740px; translate: -50% -50%; }
+  .home-intro { padding-block: 72px; gap: 36px; }
+  .home-experience { flex-direction: row; align-items: center; }
+  .home-experience .section-heading { align-self: auto; flex: 1; font-size: 64px; line-height: 76.8px; letter-spacing: -1.92px; }
+  .home-profile { gap: 36px; }
+  .home-profile-label { font-size: 11px; line-height: 13.2px; letter-spacing: -.44px; }
+  .home-biography { font-size: 32px; line-height: 38.4px; letter-spacing: -.96px; }
+  .discipline-tag { font-size: 20px; line-height: 26px; letter-spacing: -.6px; }
+}
+
+@media (1200px <= width) {
+  .home-experience .section-heading { font-size: 80px; line-height: 96px; letter-spacing: -2.4px; }
+  .home-profile-label { font-size: 14px; line-height: 16.8px; letter-spacing: -.56px; }
+  .discipline-tag { font-size: 24px; line-height: 31.2px; letter-spacing: -.72px; }
+}
+
+@media (1728px <= width) {
+  .home-hero { --hero-art-top: 500px; --hero-title-top: 20px; }
+  .home-hero-content { inset: auto auto 64px 50%; translate: -50% 0; }
+  .home-hero-projects {
+    position: relative;
+    display: flex;
+    gap: 10px;
+    margin-top: 100px;
+  }
+  .home-hero-projects img {
+    width: 140px;
+    height: 140px;
+    object-fit: cover;
+    border-radius: 8px;
+  }
+  .home-hero-project-dot {
+    position: absolute;
+    inset: auto auto -1px 50%;
+    translate: -50% 0;
+    width: 3px;
+    height: 3px;
+    border-radius: 50%;
+    background: var(--color-paper);
+  }
+  .home-intro {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: var(--gap-section);
+    padding: var(--intro-space) var(--section-gutter);
+  }
+  .home-experience { flex-direction: column; align-items: flex-start; }
+  .home-experience .section-heading { align-self: stretch; flex: none; }
+  .home-profile { gap: 48px; }
+}

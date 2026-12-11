@@ -1,13 +1,14 @@
 import { test, expect, addScrollableTestContent } from "../helpers/browser";
 import { referenceViewports } from "../helpers/references";
 
-test("root responds, hydrates and applies Tailwind without horizontal overflow", async ({ page }) => {
+test("root responds and hydrates the assembled homepage without horizontal overflow", async ({ page }) => {
   const response = await page.goto("/");
   expect(response?.status()).toBe(200);
   await expect(page.getByRole("heading", { name: "Create with Kate" })).toBeVisible();
   await expect(page.locator("html")).toHaveAttribute("data-scroll-mode", "smooth");
-  expect(await page.locator("main").evaluate(element => getComputedStyle(element).display)).toBe("flex");
-  expect(await page.locator("h1").evaluate(element => parseFloat(getComputedStyle(element).fontSize))).toBe(36);
+  await expect(page.getByRole("main").locator(":scope > section")).toHaveCount(9);
+  await expect(page.getByRole("contentinfo")).toHaveCount(1);
+  await expect(page.getByRole("heading", { level: 1 })).toHaveCount(1);
   for (const viewport of referenceViewports) {
     await page.setViewportSize(viewport);
     expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBe(true);

@@ -87,3 +87,27 @@ The owner approved Phase 2 in principle subject to the required final verificati
 ## Phase 3 authorization
 
 D041 authorizes verified design tokens, global primitives, shared components, and localhost preview. D042 clears verified OFL fonts with their notices and defers General Sans. D043 clears the portfolio wordmark/logo and booking portrait. Client assets, third-party icons and original videos still require clearance or delivery. D044 approves the Phase 3 visual refinements and authorizes the reviewed checkpoint and a normal push of migration/framer-to-nextjs only. See docs/migration/PHASE-3-CLOSURE.md. Phase 4 requires an explicit start instruction.
+
+## Phase 4A authorization
+
+D045 authorizes only the homepage shell, Hero and Introduction. D046 clears the original gradient and five wide Hero thumbnails for this work. Use the Phase 4A report as the implementation status. Preserve release and motion gates. Phase 4B awaits separate instruction.
+
+## Phase 4B authorization
+
+D047 approves Phase 4A structure and the 320px No-Code Builder wrap. Keep all six approved Hero assets. The Hero remains visually incomplete until Phase 6 verifies its canvas and grain. D048 authorizes Showreel, Work history and Recent works only. Preserve the uncommitted Phase 4A work, original media requirements and Phase 4C review gate.
+
+## Phase 4C authorization
+
+D049 approves Phase 4B structure. D050 authorizes homepage Services, Technology stack and Testimonials only. Preserve the first five sections, approved 320px pill wrap and six approved images. Track unresolved assets in docs/migration/04-ASSET-INVENTORY.md. Hero canvas/grain and motion remain Phase 6. Phase 4C structure and the intentional 375px and 320px testimonial constraints were approved under D051. Preserve the 320px Introduction pill wrap.
+
+## Phase 4D authorization
+
+D052 authorizes Contact CTA, the shared Footer integration, and structural assembly of the ten homepage sections. Carry the inherited desktop transition gap into the Phase 4E investigation. Preserve all original references, asset and motion gates, and the explicit review gate before Phase 4E.
+
+## Phase 4E authorization
+
+D053 records owner acceptance of Phase 4D structure and its reported measurements. D054 authorizes comprehensive homepage QA, evidence-backed static refinements and local validation. Keep final motion in Phase 6 and obtain explicit approval for the Phase 4 Git checkpoint and subsequent work.
+
+## Phase 4 final approval
+
+D055 approves the homepage structure and Phase 4E refinements and authorizes the reviewed Phase 4 checkpoint and normal push of migration/framer-to-nextjs only. Keep the accepted responsive and accessibility adjustments, all outstanding asset gates and Phase 6 motion requirements. Phase 5 requires a separate instruction.

@@ -111,3 +111,44 @@ D038 remains restricted to the same two development-only transitive packages. ES
 | D043 | Owner confirms rights for the portfolio wordmark/logo and booking portrait | Client imagery, other icons and videos remain pending. |
 
 | D044 | Owner approves Phase 3 and the verified 1200px footer transition, tile geometry, header and navigation measurements | Commit and normally push only the migration branch. General Sans waits for the resume email button and a licensed kit, third-party icons wait for clearance, and media components remain provisional. Keep the mandatory 15 original videos at the release gate and exact motion in Phase 6. Phase 4 needs separate authorization. |
+
+## Phase 4A decisions, 2026-12-11
+
+| ID | Decision | Boundaries |
+| --- | --- | --- |
+| D045 | Owner authorizes homepage shell, Hero and Introduction | Preview and evaluate locally. Phase 4B needs separate instruction. |
+| D046 | Owner confirms reuse rights for asset-003 and hero thumbnails asset-006, asset-054, asset-055, asset-056 and asset-057 | Keep the original bytes and record provenance. Other homepage imagery, the grain texture, icons and video still follow existing gates. |
+
+## Phase 4B decisions, 2026-12-11
+
+| ID | Decision | Boundaries |
+| --- | --- | --- |
+| D047 | Owner approves Phase 4A structure, reported geometry and 320px pill wrap | Preserve the six approved images. Hero visual closure remains open; canvas/grain appearance and motion are Phase 6. |
+| D048 | Owner authorizes Phase 4B: Showreel, Work history and Recent works | Carry forward the uncommitted Phase 4A tree. Release media rules remain. Wait for separate Phase 4C instruction. |
+
+## Phase 4C decisions, 2026-12-11
+
+| ID | Decision | Boundaries |
+| --- | --- | --- |
+| D049 | Owner approves Phase 4B structure and reported 0.22 CSS px geometry | Preserve all first five sections and the approved 320px pill wrap. Existing media deferrals and Hero Phase 6 requirements carry forward. |
+| D050 | Owner authorizes Services, Technology stack and Testimonials | Preserve the uncommitted tree. Maintain the existing asset inventory. Phase 4D requires separate instruction. |
+
+## Phase 4D decisions, 2026-12-11
+
+| ID | Decision | Consequence |
+| --- | --- | --- |
+| D051 | Owner approves Phase 4C structure, Services/Technology geometry within 0.55 CSS px, Testimonials within 0.58 CSS px at 390px and above, and the 375px/320px testimonial constraints | Preserve both testimonial constraints and the 320px No-Code Builder wrap. Investigate the inherited desktop transition gap in Phase 4E. All outstanding media and motion requirements remain. |
+| D052 | Owner authorizes Contact CTA, Footer integration and ten-section homepage assembly | Continue the current uncommitted migration work. Run targeted Chromium and nine-width geometry checks. Phase 4E, inner pages and final motion require their existing authorization gates. |
+
+## Phase 4E decisions, 2026-12-11
+
+| ID | Decision | Consequence |
+| --- | --- | --- |
+| D053 | Owner accepts Phase 4D structure and the reported geometry within 0.391 CSS px | Preserve approved assets, shared header and Footer geometry, 320px pill wrap and 375px/320px testimonial adjustments. |
+| D054 | Owner authorizes comprehensive Phase 4E QA and evidence-based static corrections | Review nine-width geometry and full-page evidence, validate in Chromium, Firefox and WebKit, and preserve the original references and motion architecture. Phase 5 and the Phase 4 Git checkpoint await explicit approval. |
+
+## Phase 4 final approval, 2026-12-11
+
+| ID | Decision | Consequence |
+| --- | --- | --- |
+| D055 | Owner approves the ten-section homepage and Phase 4E refinements and authorizes the Phase 4 checkpoint | Accept the reported geometry, desktop ticker restoration, Services alignment, Showreel clipping correction and accessibility improvements. Preserve approved narrow reflow, provisional assets, all 15 mandatory original videos and Phase 6 motion requirements. Commit with the specified message and push only migration/framer-to-nextjs as kasaneii. Phase 5 waits for explicit instruction. |

@@ -8,6 +8,7 @@ if (process.argv.some(arg => arg === "-u" || arg.startsWith("--update-snapshots"
 }
 export default defineConfig({
   ...base,
+  globalSetup: undefined,
   testDir: "./tests/visual",
   outputDir: "./tests/visual/results",
   updateSnapshots: "none",

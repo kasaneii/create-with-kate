@@ -69,13 +69,13 @@ Checkpoint: approve global visual foundations before page assembly.
 
 ## Phase 4 — Homepage Development
 Dependencies: approved shared UI and homepage specification.
-- [ ] Implement all audited homepage sections in the original order.
-- [ ] Preserve copy, links, media, and layout behavior.
-- [ ] Add interactive component foundations required by verified behavior.
-- [ ] Verify semantics, responsive structure, and asset loading.
-- [ ] Compare the page with references and record outstanding motion work.
+- [x] Implement all ten audited homepage sections in the original order.
+- [x] Preserve verified copy, links, and layout behavior within Phase 4 scope. Provisional media remains in the asset inventory.
+- [x] Add interactive component foundations required by verified behavior.
+- [x] Verify semantics, responsive structure, and approved asset loading.
+- [x] Compare the page with references and record outstanding motion work.
 Deliverables: complete homepage structure and behavior within phase scope, Phase 4 report.
-Checkpoint: approve homepage implementation and tracked outstanding effects.
+Checkpoint: owner structurally approved Phase 4 (D055). See [Phase 4 closure](migration/PHASE-4-CLOSURE.md). Phase 5 requires explicit authorization.
 
 ## Phase 5 — Inner Pages Development
 Dependencies: approved prior phases and actual audited route inventory.
@@ -161,6 +161,6 @@ The increase from the initial estimate reflects 20 routes, independent video mig
 ## Final review refinement — 2026-12-10
 Remaining Phase 2–11 allowance is 17.5–27.5 working days (20–31 total including Phase 0/1 planning allowances). Shared templates cover 11 work details and three case details; resume/playground remain distinct. Media scope is 14 detail and 14 preview references plus one showreel. Missing original sizes/encoding work may alter effort; delivery/rights/approval waits extend elapsed time.
 Phase 3: approved accessible primitives and font provenance. Phase 5: Upcountry width correction and owner-confirmed endpoint links. Phase 6: exact calibration allowed, including targeted evidence for five uncertain families; one Lenis/GSAP ticker. Phase 7: overflow/boundary/touch/sticky/horizontal checks. Phase 8–9: complete rights-safe assets, semantic/focus/reduced-motion and parity QA. Phase 10: recheck current platform limits and keep audit artifacts out of deployment.
-Audit approval and video gate resequencing are final. Rights, video delivery and navigation endpoints can be isolated from initialization. The explicit Phase 2 start instruction has been received (D036). Phase 2 review passed; Phase 3 received its separate start instruction. Phase 4 remains gated. [Final readiness report](migration/PHASE-1-READINESS-REPORT.md) is the controlling status; no phase starts automatically.
+Audit approval and video gate resequencing are final. Rights, video delivery and navigation endpoints can be isolated from initialization. The explicit Phase 2 start instruction has been received (D036). Phase 2 review passed; Phase 3 received its separate start instruction. Phase 4E was separately authorized under D054 and requires owner review before the Phase 4 checkpoint. [Final readiness report](migration/PHASE-1-READINESS-REPORT.md) is the controlling status; no phase starts automatically.
 
 Phase 3 is approved with asset-dependent components provisional. See the [Phase 3 closure](migration/PHASE-3-CLOSURE.md). Phase 4 is ready for a separate start instruction.
