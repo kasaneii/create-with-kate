@@ -7,8 +7,11 @@ export const test = base.extend<{ browserErrors: void }>({
     page.on("console", message => { if (message.type() === "error") errors.push("console: " + message.text()); });
     page.on("requestfailed", request => {
       const reason = request.failure()?.errorText;
-      // Resizing can cancel a responsive image while its new candidate starts loading.
-      const browserCanceled = reason === "net::ERR_ABORTED" || (reason === "NS_BINDING_ABORTED" && request.resourceType() === "image");
+      // Route changes and resizing can supersede a browser image or font request.
+      const resource = request.resourceType();
+      const browserCanceled = reason === "net::ERR_ABORTED"
+        || (reason === "NS_BINDING_ABORTED" && resource === "image")
+        || (reason === "Load request cancelled" && (resource === "image" || resource === "font"));
       if (request.url().startsWith(baseURL ?? "") && !browserCanceled) {
         errors.push("request: " + request.url() + " " + reason);
       }

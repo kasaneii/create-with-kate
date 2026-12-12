@@ -1,0 +1,91 @@
+.playground-page {
+  --playground-title-top: 355px;
+  --playground-title-width: 80%;
+  --playground-field-top: 75px;
+  position: relative;
+  height: 100vh;
+  overflow: clip;
+  background: var(--color-paper);
+  color: var(--color-ink);
+}
+
+.playground-title {
+  position: absolute;
+  inset-block-start: var(--playground-title-top);
+  inset-inline: 0;
+  width: var(--playground-title-width);
+  margin-inline: auto;
+  container-type: inline-size;
+}
+
+.playground-title h1 {
+  margin: 0;
+  font: 400 calc(100cqw / 3.5) / 1.2 var(--font-editorial);
+  letter-spacing: -0.05em;
+  white-space: nowrap;
+  text-align: center;
+}
+
+.playground-field {
+  --playground-tile-size: 200px;
+  --playground-pitch: calc(var(--playground-tile-size) + 64px);
+  position: absolute;
+  inset: var(--playground-field-top) 0 auto;
+  height: 100vh;
+  overflow: clip;
+  touch-action: none;
+  user-select: none;
+  cursor: grab;
+}
+
+.playground-field[data-panning="true"] {
+  cursor: grabbing;
+}
+
+.playground-field:focus-visible {
+  outline: 2px solid var(--color-ink);
+  outline-offset: -4px;
+}
+
+.playground-tiles {
+  pointer-events: none;
+}
+
+.playground-tile {
+  position: absolute;
+  inset-inline-start: calc(var(--tile-column) * var(--playground-pitch) + var(--field-x));
+  inset-block-start: calc(var(--tile-row) * var(--playground-pitch) + var(--field-y));
+  display: grid;
+  place-items: center;
+  width: var(--playground-tile-size);
+  aspect-ratio: 1;
+  overflow: clip;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgb(0 0 0 / 4%);
+}
+
+.playground-artwork {
+  width: var(--artwork-width);
+  height: var(--artwork-height);
+  border-radius: 10px;
+  background: #dddde3;
+}
+
+@media (min-width: 810px) {
+  .playground-page { --playground-title-top: 401px; }
+  .playground-field { --playground-tile-size: 300px; }
+}
+
+@media (min-width: 1728px) {
+  .playground-page {
+    --playground-title-top: 134px;
+    --playground-title-width: 90%;
+  }
+
+  .playground-field { --playground-tile-size: 400px; }
+}
+
+@media (810px <= width < 1200px) {
+  .playground-shell .header-location { display: none; }
+  .playground-shell .header-identity { font-size: 14px; line-height: 1.2; }
+}

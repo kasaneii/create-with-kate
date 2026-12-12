@@ -14,7 +14,7 @@ const tickerFrames = [
   { asset: "asset-043", width: 190, height: 136 },
 ] as const;
 
-export function HomeContact() {
+export function HomeContact({ showTicker = true }: { showTicker?: boolean }) {
   return (
     <section id="home-contact" className="home-contact" aria-labelledby="home-contact-title" data-motion-target="contact-sticky">
       <div className="home-contact-art" aria-hidden="true" data-source-asset="asset-033" data-media-state="provisional" />
@@ -27,13 +27,19 @@ export function HomeContact() {
         </ul>
         <BookingLink variant="contact" />
       </div>
-      <div className="home-contact-ticker" aria-hidden="true" data-motion-target="contact-ticker" data-media-state="provisional">
-        <div className="home-contact-ticker-track">
-          {tickerFrames.map(({ asset, width, height }) => (
-            <div key={asset} data-source-asset={asset} style={{ width, height }} />
-          ))}
-        </div>
-      </div>
+      {showTicker && <ContactArtworkTicker />}
     </section>
+  );
+}
+
+export function ContactArtworkTicker() {
+  return (
+    <div className="home-contact-ticker" aria-hidden="true" data-motion-target="contact-ticker" data-media-state="provisional">
+      <div className="home-contact-ticker-track">
+        {tickerFrames.map(({ asset, width, height }) => (
+          <div key={asset} data-source-asset={asset} style={{ width, height }} />
+        ))}
+      </div>
+    </div>
   );
 }

@@ -69,3 +69,135 @@ This list consolidates all ten implemented homepage sections and was verified in
 The 15 required originals are video-original-01 through video-original-15. The [video inventory](video-inventory.json) is the detailed mapping from each ID to its original playback reference, route, viewport, project label and player placement. Four of these IDs supply the homepage Recent works cards. The five observed preview IDs, ten observed detail IDs, and cross-route preview repeats are documented per placement. The 13 additional playback IDs and the separate Showreel sample remain in the same inventory. Masters, ownership clearance, and stable delivery are pending.
 
 General Sans remains a separate licensing gate for the later resume email button. See [Phase 3 closure](PHASE-3-CLOSURE.md).
+
+## Phase 5A listing placements
+
+These placements use reserved geometry until rights, source masters and independent delivery are confirmed. The [asset manifest](asset-manifest.json) maps image IDs to original CDN provenance, retained copies and availability. The [video register](video-inventory.json) maps preview IDs to original playback references and observed placements. Existing Hero asset permissions do not extend to the Work cards. No new media was bundled.
+
+| Work card | Poster | Mark | Preview |
+| --- | --- | --- | --- |
+| LumenVoice | asset-010 | asset-011 | video-original-01 |
+| Alex Carter | asset-006 | asset-007 | video-original-04 |
+| Pruvia Marketing | asset-056 | asset-092 | video-original-07 |
+| Riceville Autobody & Trailer LLC | asset-246 | asset-247 | video-original-23 |
+| Jaruda Aesthetics | asset-054 | asset-248 | video-original-24 |
+| Sevendollarsites | asset-004 | asset-005 | video-original-03 |
+| The Builder Brand | asset-008 | asset-009 | video-original-02 |
+| TWLVONE | asset-069 | asset-249 | video-original-25 |
+| Pink Parlour | asset-055 | asset-250 | video-original-26 |
+| Maxsupport | asset-057 | asset-251 | video-original-27 |
+| Techsourcify | asset-067 | asset-252 | video-original-28 |
+
+| Case Studies card | Mark | Primary artwork | Secondary artwork (tablet and wide) | Wide video frame |
+| --- | --- | --- | --- | --- |
+| UMA | asset-186 | asset-202 | asset-203 | video-original-17 |
+| Molly | asset-195 | asset-204 | asset-205 | video-original-20 |
+| Oh! Japan | asset-188 | asset-206 | asset-207 | video-original-18 |
+
+Image candidates are retained in the audit and rights clearance is pending for these placements. Playback references are available in the video register, with original exports, rights and production hosting pending. All 15 mandatory original videos remain a release requirement. Both listing pages reuse the approved booking portrait. The shared CTA gradient and ticker and the Footer icons carry forward their existing provisional status.
+
+## Phase 5B project detail placements
+
+The [asset manifest](asset-manifest.json) records the original image CDN paths and retained references. Image dimensions below are the audited original pixel dimensions. The [video register](video-inventory.json) records playback, poster and rendition references for the detail placements and for every required original.
+
+| Component | Original IDs and dimensions | Resolution required |
+| --- | --- | --- |
+| Alex Carter cover and facts | Cover asset-084, 3200 x 1800 (16:9). Framer tool artwork asset-085, 1024 x 1024 (1:1). | Clear the detail placements and confirm production masters. Blocks visual parity. |
+| Alex Carter gallery | asset-086, asset-089 and asset-090 at 3200 x 1800 (16:9). Paired asset-087 and asset-088 at 1920 x 1920 (1:1). Final mockup backdrop asset-091 at 1920 x 1080 (16:9). | Clear original artwork and confirm production masters. Reserved gallery frames preserve layout. |
+| Alex Carter detail playback | video-original-22 within asset-091. Observed at 2134 x 1152, 1920 x 1036, 854 x 462 and 480 x 260 (about 1.85:1). Audit poster 71398ea5e86616b4.webp. | Obtain the original export, clearance and approved delivery. Blocks audited playback. |
+| Alex Carter related cards | LumenVoice poster asset-010, mark asset-011, preview video-original-01. Pruvia Marketing poster asset-056, mark asset-092, preview video-original-07. | Clear these specific card placements. Hero thumbnail approval applies to the Hero placement. Preserve preview geometry pending rights and video masters. |
+| Upcountry opening and closing collections | Opening assets 197, 198 and 199 and closing asset 200, all 1920 x 1080 (16:9). The IDs in the manifest are asset-197 through asset-200. | Clear original artwork and confirm masters. Preserve the observed frame proportions and clipping. |
+| Upcountry detail playback | video-original-21 after asset-200. Observed at 1334 x 720, 854 x 460 and 480 x 260 (about 1.85:1). Audit poster 1f8757197d7dd962.webp. | Obtain the original export, clearance and approved delivery. Blocks audited playback. |
+| Upcountry related cards | Molly poster asset-194, mark asset-195, video-original-20. Oh! Japan poster asset-187, mark asset-188, video-original-18. Main listing uses its separate Phase 5A artwork. | Clear these related-card placements and confirm original masters and approved video delivery. |
+
+Both routes reuse the approved booking portrait, fonts and shared wordmark. Contact gradient and Footer icon clearance carry forward, and Upcountry also uses the provisional Contact CTA ticker. Its original editorial backdrop grain remains pending source and rendering verification in Phase 6. No new media entered production. The 15 mandatory originals remain a release gate. Resolve the additional observed detail placements before claiming playback parity, and obtain owner approval for hosting and delivery decisions.
+
+
+## Phase 5C.1 Work detail placements
+
+The [asset manifest](asset-manifest.json) maps the IDs to the original URLs and retained downloads. The [video register](video-inventory.json) maps the original playback references, poster paths and rendition details. Dimensions below are the original image dimensions or the observed video renditions. Wide artwork is 16:9 and the tool and side-by-side artwork are square. The common measured final player frame is about 1.85:1, including for the 16:9 Riceville and Sevendollarsites renditions.
+
+| Project | Cover | Tool icon | Gallery images in source order | Final player backdrop | Detail video and retained audit poster |
+| --- | --- | --- | --- | --- | --- |
+| Pruvia Marketing | asset-131 (3200 x 1800) | asset-085 (1024 x 1024) | asset-132 (3200 x 1800); asset-133 (1920 x 1920) and asset-134 (1920 x 1920); asset-135 (3200 x 1800) and asset-136 (3200 x 1800) | asset-137 (1920 x 1080) | video-original-10 (1920x1036, 2134x1152, 854x462, 480x260), poster d6a233c4151e01d5.webp |
+| Riceville Autobody & Trailer LLC | asset-139 (3200 x 1800) | asset-096 (512 x 512) | asset-140 (3200 x 1800); asset-141 (1920 x 1920) and asset-142 (1920 x 1920); asset-143 (3200 x 1800) and asset-144 (3200 x 1800) | asset-145 (1920 x 1080) | video-original-11 (1920x1080, 854x480, 480x270), poster 73ce9624b9ccaa0a.webp |
+| Jaruda Aesthetics | asset-095 (3200 x 1800) | asset-096 (512 x 512) | asset-097 (3200 x 1800); asset-098 (1920 x 1920) and asset-099 (1920 x 1920); asset-100 (3200 x 1800) and asset-101 (3200 x 1800) | asset-102 (1920 x 1080) | video-original-05 (1920x1036, 2134x1152, 854x462, 480x260), poster cecac69f165a56bf.webp |
+| Sevendollarsites | asset-147 (1600 x 900) | asset-148 (512 x 512) | asset-149 (1600 x 900); asset-150 (1920 x 1920) and asset-151 (1920 x 1920); asset-152 (1600 x 900) and asset-153 (1600 x 900) | asset-154 (1920 x 1080) | video-original-12 (1920x1080, 854x480, 480x270), poster b9121a07f348372d.webp |
+
+The four pages display LumenVoice (poster asset-010, 2160 x 1449; mark asset-011, 100 x 100; preview video-original-01, up to 1440 x 1080) then Alex Carter (poster asset-006, 6000 x 4500; mark asset-007, 100 x 100; preview video-original-04, up to 1920 x 1080). Both cards display the preview in the audited Work media frame. The original URLs are in the same manifest and video register. Hero reuse approval for asset-006 remains specific to the Hero. Each image and poster is retained as an audit reference pending placement rights and production master confirmation. Playback requires the original exports, clearance and an owner-approved delivery decision. The 15 originals remain mandatory for release. Only the previously approved shared typography, wordmark and booking portrait are used on these four pages.
+
+
+## Phase 5C.2 Work detail placements
+
+The [asset manifest](asset-manifest.json) maps these IDs to original image URLs and retained audit downloads. The [video register](video-inventory.json) maps playback references, audit posters and rendition details. Wide image masters are 16:9, the paired artwork and tool icons are square, and the audited player frame is about 1.85:1. Video resolutions below are observed renditions.
+
+| Project | Cover | Tool icon | Gallery images in source order | Final player backdrop | Detail video and audit poster |
+| --- | --- | --- | --- | --- | --- |
+| The Builder Brand | asset-165 (1600 x 900) | asset-148 (512 x 512) | asset-166 (1600 x 900); asset-167 (1920 x 1920); asset-168 (1920 x 1920); asset-169 (1600 x 900); asset-170 (1600 x 900) | asset-171 (1920 x 1080) | video-original-14 (1280x720, 854x480, 480x270), poster 23c05c87013f4b7a.webp |
+| TWLVONE | asset-173 (1600 x 900) | asset-148 (512 x 512) | asset-174 (1600 x 900); asset-175 (1920 x 1920); asset-176 (1920 x 1920); asset-177 (1600 x 900); asset-178 (1600 x 900) | asset-179 (1920 x 1080) | video-original-15 (1920x1080, 854x480, 480x270), poster 5f891ce013e7bf0e.webp |
+| Pink Parlour | asset-122 (3200 x 1800) | asset-123 (512 x 512) | asset-124 (3200 x 1800); asset-125 (1920 x 1920); asset-126 (1920 x 1920); asset-127 (3200 x 1800); asset-128 (3200 x 1800) | asset-129 (1920 x 1080) | video-original-09 (1920x1036, 2134x1152, 854x462, 480x260), poster 19bc8be219eac4c1.webp |
+| Maxsupport | asset-113 (3200 x 1800) | asset-114 (512 x 512) | asset-115 (3200 x 1800); asset-116 (1920 x 1920); asset-117 (1920 x 1920); asset-118 (3200 x 1800); asset-119 (3200 x 1800) | asset-120 (1920 x 1080) | video-original-08 (1920x1080, 854x480, 480x270), poster 40c83826c6cb468d.webp |
+
+The related cards use the same LumenVoice and Alex Carter poster, mark and preview placements and dimensions recorded in Phase 5C.1. All four pages reuse the approved shared typography, wordmark and booking portrait. Audit images and posters are retained locally. Production placement rights and masters are pending. Playback requires the owner-provided original exports, clearance and approved independent delivery. All 15 original videos remain mandatory for release.
+
+
+## Phase 5C.3 final detail placements
+
+The [asset manifest](asset-manifest.json) records original image URLs, original dimensions and retained audit downloads. The [video register](video-inventory.json) records playback provenance, audit posters and observed rendition dimensions. Final player frames are about 1.85:1. The Techsourcify tool artwork is a rectangular source within the existing square tool slot.
+
+| Project | Cover or opening collection | Tool | Ordered gallery or closing artwork | Player backdrop | Detail video and audit poster |
+| --- | --- | --- | --- | --- | --- |
+| LumenVoice | asset-104 (3200 x 1800) | asset-085 (1024 x 1024) | asset-105 (3200 x 1800), asset-106 (1920 x 1920), asset-107 (1920 x 1920), asset-108 (3200 x 1800), asset-109 (3200 x 1800) | asset-110 (1920 x 1080) | video-original-06 (1920x1036, 2134x1152, 854x462, 480x260), audit poster 314819d979d46a19.webp |
+| Techsourcify | asset-156 (1600 x 900) | asset-157 (1024 x 626) | asset-158 (1600 x 900), asset-159 (1920 x 1920), asset-160 (1920 x 1920), asset-161 (1600 x 900), asset-162 (1600 x 900) | asset-163 (1920 x 1080) | video-original-13 (1920x1080, 854x480, 480x270), audit poster 799240872e89d0c0.webp |
+| Molly | asset-181 (1920 x 1080), asset-182 (1920 x 1080), asset-183 (1920 x 1080) | None | asset-184 (1920 x 1080) | Video frame follows closing artwork | video-original-16 (1334x720, 854x460, 480x260), audit poster 7ccdba7f47ec3d3b.webp |
+| Oh! Japan | asset-190 (1920 x 1080), asset-191 (1920 x 1080), asset-192 (1920 x 1080) | None | asset-193 (1920 x 1080) | Video frame follows closing artwork | video-original-19 (1920x1036, 2000x1080, 854x462, 480x260), audit poster 12a51189c0946c5a.webp |
+
+LumenVoice shows the Alex Carter and Pruvia preview cards. Techsourcify shows LumenVoice and Alex Carter. Their poster, mark and video IDs are in the Phase 5A and 5C.1 tables. Molly and Oh! Japan both show UMA first, using asset-185 (5000 x 4375) as the poster, asset-186 (140 x 140) as its mark, and video-original-17. Molly then shows Oh! Japan (poster asset-187 at 6400 x 4800, mark asset-188 at 108 x 108, and video-original-18). Oh! Japan then shows Molly (poster asset-194 at 5000 x 3750, mark asset-195 at 200 x 200, and video-original-20). The case related cards reuse the earlier verified Work-style geometry.
+
+All 14 detail pages now have their original image and playback placements mapped across the Phase 5B, 5C.1, 5C.2 and 5C.3 tables. Original image and poster candidates are locally preserved for audit. Placement rights, production master files, original video exports and independent hosting or delivery approval remain outstanding. All 15 mandatory originals remain a release gate. Additional audited detail clips 16, 19, 21 and 22 are required to reproduce their specific playback placements. Existing fonts, wordmark and booking portrait are the approved shared assets.
+
+## Phase 5D Contact and Resume placements
+
+The [asset manifest](asset-manifest.json) records original CDN URLs, original dimensions, hashes and audit availability. Both pages use the existing approved shared fonts and branding. None of the provisional references below entered production.
+
+| Original placement | Asset IDs and dimensions | Resolution |
+| --- | --- | --- |
+| Contact preview and graphic | asset-209 (1440 x 1184), asset-025 (3952 x 1802) | Both are retained. Clear the original portfolio composite and gradient, including any client artwork. Preview and transition bounds are reserved. |
+| Contact artwork ticker | asset-035 (1920 x 1374), asset-036 (1440 x 1463), asset-037 (1440 x 2105), asset-038 (1728 x 1234), asset-039 (1920 x 2470), asset-040 (1920 x 2851), asset-041 (1920 x 1371), asset-042 (1920 x 2807), asset-043 (1440 x 1031) | Retained project artwork. Clear each placement. Frame dimensions are reserved through the shared ticker. Exact movement stays in Phase 6. |
+| Resume profile portrait | asset-034 (1500 x 1500) | Reused approved portrait with the audited desktop and mobile crops. |
+| Resume previous works cards | asset-232 (1600 x 1199), asset-233 (1600 x 1199), asset-234 (1600 x 1199), asset-235 (1600 x 1199) | Retained original work thumbnails. Clear production placement rights. Four 4:3 frames are reserved. |
+| Resume roles and education | asset-236 (474 x 474), asset-237 (305 x 185), asset-238 (200 x 200), asset-092 (474 x 474), asset-239 (474 x 474), asset-240 (1024 x 1015) | Retained organization and school marks. Clear usage rights. Each 32px mark slot is reserved. |
+| Resume technology stack | asset-241 (36 x 36), asset-148 (512 x 512), asset-096 (512 x 512), asset-123 (512 x 512), asset-242 (512 x 512), asset-243 (512 x 512), asset-157 (1024 x 626), asset-114 (512 x 512), asset-244 (512 x 512) | Retained tool logos. Clear the approved logo files for production. Each 46px container and verified outbound link are in place. |
+| Resume download | asset-294 | Exact audited PDF is retained, 115,249 bytes, PDF 1.5, with verified SHA-256. Owner approval for production distribution is pending. Download my cv remains inactive. |
+| Resume email copy button | asset-296 | Original audit font is reference-only. Acquire the authorized official General Sans Regular 400 normal WOFF2 web kit with the applicable ITF license and owner-controlled delivery. The local Inter Display fallback is scoped to the button. |
+
+Shared footer logos and other uncleared source pictograms remain provisional. All 15 original videos are mandatory for release and the existing project media requirements carry forward.
+
+## Phase 5E Playground image field
+
+All 20 original images are retained as local audit copies and pending production rights clearance. For each image, confirm the rights to its client artwork and third-party content, then supply or approve the matching original for local production delivery. These provisional frames block Playground visual parity. Each CDN reference below records provenance. The rebuilt page uses no CDN image URLs.
+
+The field places a centered aspect-ratio frame in each 400px, 300px or 200px square, with 64px gaps and origin at (0, 75px). Column and row are zero-based. Each listed placement is the first occurrence in row 0. The pattern repeats in both axes as the viewport pans.
+
+| Asset | Original source | Dimensions and exact aspect ratio | Placement (column, row) |
+| --- | --- | --- | --- |
+| asset-211 | [Original image](https://framerusercontent.com/images/q4Arc7fvV8clM1MOeAqRdMnoKk.png) | 585 × 350 (585:350) | (12, 0) |
+| asset-212 | [Original image](https://framerusercontent.com/images/0Yzs6LDpQdaeAOUWZB8cnWBsrvs.png) | 585 × 731 (585:731) | (11, 0) |
+| asset-213 | [Original image](https://framerusercontent.com/images/26lcM04EtFQM79PqaHZq7wd68xs.png) | 585 × 819 (585:819) | (10, 0) |
+| asset-214 | [Original image](https://framerusercontent.com/images/x4eRA9U1NizlPD96MEWsKWZwo5U.png) | 585 × 848 (585:848) | (9, 0) |
+| asset-215 | [Original image](https://framerusercontent.com/images/WIO0M4570pTYQaMhrQVaL0Liulk.png) | 585 × 679 (585:679) | (8, 0) |
+| asset-216 | [Original image](https://framerusercontent.com/images/WhPwTJio6Jbil8eisuZZjEDo.png) | 585 × 603 (585:603) | (13, 0) |
+| asset-217 | [Original image](https://framerusercontent.com/images/Qqgyu9MOA4w6FV58tkZxwBqVAc.png) | 585 × 745 (585:745) | (14, 0) |
+| asset-218 | [Original image](https://framerusercontent.com/images/EG5fFgnggxauxPPt7BfTOP8HUdg.png) | 585 × 819 (585:819) | (15, 0) |
+| asset-219 | [Original image](https://framerusercontent.com/images/JPJfm6dYCGzD67XHCXzdknT75aI.png) | 585 × 330 (585:330) | (16, 0) |
+| asset-220 | [Original image](https://framerusercontent.com/images/oRHRsUvBIxVHEnB3o7OwuPI2E.png) | 585 × 819 (585:819) | (17, 0) |
+| asset-221 | [Original image](https://framerusercontent.com/images/QrBWfp01OTnVh1LPA0YuueSHMk.png) | 585 × 439 (585:439) | (18, 0) |
+| asset-222 | [Original image](https://framerusercontent.com/images/3bSwrEKQl8JjZsc7dwUaRF1oGQ.png) | 585 × 398 (585:398) | (19, 0) |
+| asset-223 | [Original image](https://framerusercontent.com/images/YOas0ytDifFliKqEJDhfE3hE.png) | 585 × 731 (585:731) | (0, 0) |
+| asset-224 | [Original image](https://framerusercontent.com/images/mohezAh2MxEDEmcRklvVpAHgAk.png) | 585 × 439 (585:439) | (1, 0) |
+| asset-225 | [Original image](https://framerusercontent.com/images/W97JbmOlSehQZ18gepFMeUQt08.png) | 585 × 819 (585:819) | (5, 0) |
+| asset-226 | [Original image](https://framerusercontent.com/images/vIb7frlO6sGvOFP0liVNHC886u8.png) | 585 × 585 (585:585) | (4, 0) |
+| asset-227 | [Original image](https://framerusercontent.com/images/G5b5DGiIKDpLnyoEj3ISZAcWGY8.png) | 585 × 878 (585:878) | (3, 0) |
+| asset-228 | [Original image](https://framerusercontent.com/images/jh9BqtzSleTM8b86ucNZqVtXo.png) | 585 × 731 (585:731) | (2, 0) |
+| asset-229 | [Original image](https://framerusercontent.com/images/T4q3BF6UDqqBCiwS1Bfx00qLCCU.png) | 585 × 731 (585:731) | (6, 0) |
+| asset-230 | [Original image](https://framerusercontent.com/images/mLxI8hiteSH9hpEEs2vldFDlr0.png) | 585 × 390 (585:390) | (7, 0) |

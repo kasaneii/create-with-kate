@@ -11,7 +11,7 @@ A custom-coded migration of Pearzel Kate's portfolio, targeting pixel-perfect vi
 ## Current status
 Phase 0 preparation and authorized cleanup are completed and approved by the owner on 2026-12-09. The legacy application was removed from the working tree. Its committed baseline remains in Git history on main at 0bada3cccb1cb7594e09e17bc4bfd3dc2250909b. Uncommitted legacy changes were deliberately discarded without backup under revised authorization.
 
-This repository contains project documentation, audit tooling and local Phase 1 evidence. Phase 2 now establishes a minimal App Router application and local development/testing commands; it is not the recreated portfolio. The owner authorized the Phase 0 Git checkpoint on migration/framer-to-nextjs only, using the commit message "chore: prepare repository for Framer portfolio migration". The approved Phase 0 commit is e3dd687dd565de572a905ddcf2f33683b358eeca, previously pushed to origin/migration/framer-to-nextjs. Phase 1 audit deliverables are finally approved and closed as of 2026-12-10. The owner authorized the reviewed documentation/tooling/ignore-rule checkpoint and a normal push of migration/framer-to-nextjs only. Phase 2 foundation implementation and validation are complete; final review passed and owner approval is confirmed. The Phase 2 checkpoint is authorized; Phase 3 is approved and closed. Phase 4 awaits an explicit start instruction. See [Phase 2 closure](docs/migration/PHASE-2-CLOSURE.md).
+The owner approved Phase 5 as a structural checkpoint. All 20 audited public routes are implemented and validated in development and local production. Media, typography, external links and exact motion remain open. Phase 6 awaits explicit implementation authorization. [Phase 5 closure](docs/migration/PHASE-5-CLOSURE.md)
 
 ## Migration objectives
 Preserve existing content, layout, typography, assets, animations, interactions, and responsive behavior. Eliminate Framer runtime and hosting dependencies while building a maintainable, accessible implementation. The migration is not a redesign; deviations require approval.
@@ -48,7 +48,7 @@ A/B/C storage separation is approved. Reviewed documentation/manifests/reusable 
 
 ## Local development
 
-Use Node.js 24.x and npm (validated with Node 24.16.0 / npm 11.13.0). Install the pinned lockfile with npm.cmd ci on a fresh checkout. Use npm.cmd run dev and open http://127.0.0.1:3000. This is a minimal foundation, not the recreated portfolio.
+Use Node.js 24.x and npm (validated with Node 24.16.0 / npm 11.13.0). Install the pinned lockfile with npm.cmd ci on a fresh checkout. Use npm.cmd run dev and open http://127.0.0.1:3000. The [Phase 5F report](docs/migration/PHASE-5F-REPORT.md) lists local previews for all 20 routes.
 
 | Command | Purpose |
 | --- | --- |
@@ -58,12 +58,12 @@ Use Node.js 24.x and npm (validated with Node 24.16.0 / npm 11.13.0). Install th
 | npm.cmd run typecheck | Next route type generation and strict TypeScript |
 | npm.cmd run lint | ESLint with zero warnings |
 | npm.cmd test | Chromium/Firefox/WebKit development checks |
-| npm.cmd run test:visual | Read-only reference comparison infrastructure; intentionally skipped in Phase 2 |
+| npm.cmd run test:visual | Chromium visual geometry and reference comparisons |
 | node scripts/validate-foundation.mjs | Phase 2 reference/Git/dependency/output integrity |
 
 For production browser tests, build first, set PW_SERVER_MODE=production and run npm.cmd test. Browser installation and exact paths are documented in [testing guidelines](docs/TESTING-GUIDELINES.md). Test servers use ports 3100/3101; the user preview uses 3000.
 
-See [architecture](docs/ARCHITECTURE.md), [animation guidelines](docs/ANIMATION-GUIDELINES.md) and the [Phase 2 report](docs/migration/PHASE-2-REPORT.md) for versions, provisional configuration, actual results and deferred requirements. No production assets/fonts are bundled. The two approved transitive development prereleases and ESLint support limitation are recorded in the decision log.
+See [architecture](docs/ARCHITECTURE.md), [animation guidelines](docs/ANIMATION-GUIDELINES.md) and the [Phase 2 report](docs/migration/PHASE-2-REPORT.md) for versions, provisional configuration, actual results and deferred requirements. Approved local fonts, branding, portrait and Hero images are bundled. Uncleared assets remain provisional. The two approved transitive development prereleases and ESLint support limitation are recorded in the decision log.
 
 ## Phase 3 local preview
 

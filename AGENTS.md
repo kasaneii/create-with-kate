@@ -111,3 +111,7 @@ D053 records owner acceptance of Phase 4D structure and its reported measurement
 ## Phase 4 final approval
 
 D055 approves the homepage structure and Phase 4E refinements and authorizes the reviewed Phase 4 checkpoint and normal push of migration/framer-to-nextjs only. Keep the accepted responsive and accessibility adjustments, all outstanding asset gates and Phase 6 motion requirements. Phase 5 requires a separate instruction.
+
+## Phase 5 structural closure
+
+D067 approves Phase 5F and the single Phase 5 checkpoint on migration/framer-to-nextjs. All 20 audited public routes are structurally implemented. Preserve the approved responsive and navigation corrections and the outstanding asset, font, external link and motion requirements in docs/migration/PHASE-5-CLOSURE.md. Phase 6 requires explicit implementation authorization.

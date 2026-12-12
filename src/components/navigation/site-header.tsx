@@ -5,7 +5,7 @@ import { usePathname } from "next/navigation";
 import { useSmoothScroll } from "@/hooks/use-smooth-scroll";
 import { PhilippineClock } from "./philippine-clock";
 const links = [["Home", "/"], ["Work", "/work"], ["Playground", "/playground"], ["Case Studies", "/case-study"], ["My Resume", "/resume"], ["Contact", "/contact"]] as const;
-export function SiteHeader({ fixedTime }: { fixedTime?: string }) {
+export function SiteHeader({ fixedTime, contactHref = "/contact" }: { fixedTime?: string; contactHref?: string }) {
  const [open, setOpen] = useState(false);
  const dialog = useRef<HTMLDialogElement>(null);
  const trigger = useRef<HTMLButtonElement>(null);
@@ -24,7 +24,7 @@ export function SiteHeader({ fixedTime }: { fixedTime?: string }) {
  <header className="site-header" aria-label="Site header">
   <div className="header-location"><span>Based in PH</span><PhilippineClock fixedTime={fixedTime} /></div>
   <Link className="header-identity" href="/" prefetch={false}><span className="identity-desktop">Kate Pearzel - Designer &amp; Developer</span><span className="identity-mobile">Kate Pearzel</span></Link>
-  <div className="header-actions"><a className="header-contact" href="/contact">GET IN TOUCH</a><button ref={trigger} className="menu-trigger" type="button" aria-label="Open menu" aria-controls="site-menu" aria-expanded={open} onClick={() => setOpen(true)}><span/><span/><span/></button></div>
+  <div className="header-actions"><a className="header-contact" href={contactHref}>GET IN TOUCH</a><button ref={trigger} className="menu-trigger" type="button" aria-label="Open menu" aria-controls="site-menu" aria-expanded={open} onClick={() => setOpen(true)}><span/><span/><span/></button></div>
  </header>
  <dialog id="site-menu" ref={dialog} className="site-menu" aria-label="Main navigation" onCancel={(event) => { event.preventDefault(); setOpen(false); }}>
   <button className="menu-backdrop" aria-label="Close navigation backdrop" onClick={() => setOpen(false)} tabIndex={-1}><span className="menu-brand">Create with Kate<small>A design developer, redefining digital</small></span></button>

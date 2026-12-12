@@ -152,3 +152,60 @@ D038 remains restricted to the same two development-only transitive packages. ES
 | ID | Decision | Consequence |
 | --- | --- | --- |
 | D055 | Owner approves the ten-section homepage and Phase 4E refinements and authorizes the Phase 4 checkpoint | Accept the reported geometry, desktop ticker restoration, Services alignment, Showreel clipping correction and accessibility improvements. Preserve approved narrow reflow, provisional assets, all 15 mandatory original videos and Phase 6 motion requirements. Commit with the specified message and push only migration/framer-to-nextjs as kasaneii. Phase 5 waits for explicit instruction. |
+
+## Phase 5A decisions, 2026-12-12
+
+| ID | Decision | Consequence |
+| --- | --- | --- |
+| D056 | Owner authorizes Work and Case Studies listings and the Phase 5A-5F batch sequence | Implement listings only, preserve the Phase 4 checkpoint and motion architecture, use the settled audit for responsive behavior, preserve exact detail destinations and defer unapproved media. Phase 5B requires separate approval. |
+
+## Phase 5B decisions, 2026-12-12
+
+| ID | Decision | Consequence |
+| --- | --- | --- |
+| D057 | Owner approves Phase 5A structure and the nine-width geometry within 0.57 CSS px | Preserve the 14 cards, their original order and exact links, the responsive blank-state correction, all 11 Work cards in HTML, and the approved homepage. Project imagery and previews remain provisional. All 15 original videos remain mandatory. |
+| D058 | Owner authorizes the shared project detail template, Alex Carter and Upcountry Manpower Agency | Preserve the audited Work and case-study layouts, correct Upcountry's mobile overflow at its facts container, and retain the two unresolved Work endpoints. Keep media and exact motion provisional. Phase 5C requires separate approval. |
+| D059 | Owner conditionally approves Phase 5B structure and authorizes the typography refinement only | Accept Upcountry's 390px document width and preserve the facts, title and media geometry, audited navigation, Phase 6 motion scope and all provisional media requirements. Phase 5C and Git operations require separate authorization. |
+
+## Phase 5C.1 decisions, 2026-12-12
+
+| ID | Decision | Consequence |
+| --- | --- | --- |
+| D060 | Owner approves Phase 5B and Phase 5B.1 and authorizes the first four remaining project details | Preserve all 63 measured line breaks, the 0.55px Alex Carter and 0.47px Upcountry geometry results, equal-height rows, balanced outcomes, corrected lead tracking and the Upcountry width fix. Implement the first four audited Work interior pages. Keep the two unresolved boundary endpoints, media and Phase 6 motion requirements open. Phase 5C.2 requires separate approval. |
+
+## Phase 5C.2 decisions, 2026-12-12
+
+| ID | Decision | Consequence |
+| --- | --- | --- |
+| D061 | Owner approves Phase 5C.1 and authorizes The Builder Brand, TWLVONE, Pink Parlour and Maxsupport | Preserve the 0.56 CSS px nine-width result, 180 source-matched text layouts, 81 visual and 19 functional passes, previous page regressions and reference hashes. Preserve both unresolved boundary endpoints and the established 5C.3 batch. Phase 5C.3 requires separate approval. |
+
+## Phase 5C.3 decisions, 2026-12-12
+
+| ID | Decision | Consequence |
+| --- | --- | --- |
+| D062 | Owner approves Phase 5C.2 and authorizes LumenVoice, Techsourcify, Molly and Oh! Japan | Accept the 0.55 CSS px result outside the documented deviation, 117 visual and 23 functional passes, and reference integrity. Approve Maxsupport's full two-line heading at 320px and the resulting 48px normal-flow reflow. Keep both boundary destinations pending explicit confirmation. Phase 5D requires separate authorization. |
+
+## Phase 5D decisions, 2026-12-12
+
+| ID | Decision | Consequence |
+| --- | --- | --- |
+| D063 | Owner approves Phase 5C.3, the LumenVoice and Techsourcify narrow headings, and the two cyclic Work endpoints | Retain the extra 48 CSS px at 320px on LumenVoice and at 390px, 375px and 320px on Techsourcify. Keep Maxsupport's approved wrapping and the Upcountry overflow fix. Activate LumenVoice Previous to `/work/techsourcify#hero` and Techsourcify Next to `/work/lumenvoice#hero` as owner-approved corrections. |
+| D064 | Owner authorizes audited Contact and Resume pages, shared action UI and General Sans review | Preserve both booking URLs, Resume anchors and copy action, hold uncleared CV/font/media provisionally, and defer exact motion. Playground needs separate authorization. |
+
+## Phase 5E decisions, 2026-12-12
+
+| ID | Decision | Consequence |
+| --- | --- | --- |
+| D065 | Owner approves Phase 5D structure and authorizes Playground and the standalone Résumé footer correction | Accept Contact within 0.17 CSS px and Résumé within 0.40 CSS px excluding the removed footer, 171 visual checks, 32 functional checks and the reference hashes. Preserve the approved Work wraparound navigation, Résumé anchors and copy action. Keep Playground artwork, CV, General Sans, external link verification and video requirements open. Keep exact motion in Phase 6. Phase 5F requires separate owner authorization. |
+
+## Phase 5F decisions, 2026-12-12
+
+| ID | Decision | Consequence |
+| --- | --- | --- |
+| D066 | Owner approves Phase 5E and authorizes comprehensive Phase 5 QA and regression corrections | Accept the Playground field, header, input controls and standalone Resume correction. Preserve approved responsive deviations, the Phase 4 checkpoint and the original reference and Hero hashes. Keep all Phase 5 changes uncommitted until separate checkpoint approval. Phase 6 requires explicit authorization. |
+
+## Phase 5 closure, 2026-12-12
+
+| ID | Decision | Consequence |
+| --- | --- | --- |
+| D067 | Owner approves Phase 5F and closes Phase 5 as a structural checkpoint | Accept all 20 routes and the final validation, including the Firefox grid correction. Create one checkpoint with the authorized message and push only the migration branch as kasaneii. Carry all release requirements forward. Phase 6 requires separate implementation authorization. |

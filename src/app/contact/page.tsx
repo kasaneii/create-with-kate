@@ -1,0 +1,48 @@
+import type { Metadata } from "next";
+import { ContactArtworkTicker } from "@/components/home/home-contact";
+import { ActionLink } from "@/components/inner-pages/action-link";
+import { SiteFooter } from "@/components/layout/site-footer";
+import { SiteHeader } from "@/components/navigation/site-header";
+import "@/app/home-contact.css";
+import "./contact.css";
+
+export const metadata: Metadata = { title: "Contact \u2022 Work With Kate Pearzel" };
+
+const actions = [
+  { label: "Book a call with me", href: "https://cal.com/katepearzel/call" },
+  { label: "Hire me on Contra", href: "https://contra.com/kate_pearzel_9csp0szm?referralExperimentNid=DEFAULT_REFERRAL_PROGRAM&referrerUsername=kate_pearzel_9csp0szm" },
+  { label: "Connect with me on LinkedIn", href: "https://www.linkedin.com/in/kate-pearzel-cayabyab-aa7609177/" },
+  { label: "+63 950 505 1127", href: "tel:+639505051127" },
+  { label: "hello@katepearzel.com", href: "mailto:hello@katepearzel.com" },
+] as const;
+
+const statuses = ["Available", "Call Me", "Support Ready", "Remote"];
+const labels = ["COLLABORATE", "CREATE", "DESIGN", "CODE", "LAUNCH", "LET'S BEGIN"];
+
+export default function ContactPage() {
+  return (
+    <div className="contact-page">
+      <SiteHeader contactHref="mailto:pearzelkate1300@gmail.com" />
+      <main id="main-content" tabIndex={-1}>
+        <section id="hero" className="contact-page-hero" aria-labelledby="contact-page-title">
+          <div className="contact-page-top">
+            <div className="contact-page-status" data-motion-target="contact-status">
+              <ul role="list">{statuses.map(status => <li key={status}>{status}</li>)}</ul>
+            </div>
+            <div className="contact-page-preview" aria-hidden="true" data-source-asset="asset-209" data-media-state="provisional" />
+            <ul className="contact-page-actions" role="list">
+              {actions.map(action => <li key={action.href}><ActionLink {...action} className="contact-page-action" /></li>)}
+            </ul>
+          </div>
+          <div className="contact-page-heading">
+            <h1 id="contact-page-title" data-motion-target="contact-page-heading">Contact Now</h1>
+            <ul role="list">{labels.map(label => <li key={label}>{label}</li>)}</ul>
+          </div>
+        </section>
+        <div className="contact-page-graphic" aria-hidden="true" data-source-asset="asset-025" data-media-state="provisional" />
+        <ContactArtworkTicker />
+      </main>
+      <SiteFooter backToTopHref="#hero" />
+    </div>
+  );
+}
