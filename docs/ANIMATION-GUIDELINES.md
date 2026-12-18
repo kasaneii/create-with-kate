@@ -24,7 +24,7 @@ Keep the text node intact and measure wrapping after font load. Remove decorativ
 
 ## Phase 6F inner pages
 
-Scope [Contact, Resume and Playground motion](migration/PHASE-6F-REPORT.md) to each route. Contact scrolls the preview layer and reuses the visible track. The bottom blur belongs only to Contact and Playground in this batch. Keep it away from keyboard focus. Fade Resume groups once, with immediate focus and fragment access. Preserve the standalone ending. Keep Playground gestures local to the field. Update its transform directly and recycle at grid crossings. Use the existing GSAP clock, direct reduced-motion input and capture cleanup. Never freeze the clock while measuring GSAP settlement.
+Scope [Contact, Resume and Playground motion](migration/PHASE-6F-REPORT.md) to each route. Contact scrolls the preview layer and reuses the visible track. The bottom blur is used on the homepage (Phase 6H.1), Contact and Playground. Other routes have not been compared for it. Keep it away from keyboard focus. Fade Resume groups once, with immediate focus and fragment access. Preserve the standalone ending. Keep Playground gestures local to the field. Update its transform directly and recycle at grid crossings. Use the existing GSAP clock, direct reduced-motion input and capture cleanup. Never freeze the clock while measuring GSAP settlement.
 
 ## Phase 6D remaining homepage motion
 

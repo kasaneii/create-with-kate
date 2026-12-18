@@ -98,42 +98,172 @@
   box-shadow: inset 0 -10px 12px 10px rgb(29 100 255 / 20%), 0 -3px var(--color-paper), 0 4px #1d64ff;
 }
 
+/* Book a call (Phase 6H). Mirrors the source "CTA Button" component: Default,
+   Start State (immediately on enter) and End State (500ms later, or on leaving
+   Start). The state machine lives in booking-contact-link.tsx. Geometry is the
+   measured source layout for the 587x239 desktop and 319x154 phone variants.
+   Every source transition is spring { duration: .4, bounce: .2 }: stiffness
+   505.6, damping 35.98, sampled below as a CSS linear() curve. */
+.booking-link-contact {
+  --booking-spring: linear(0, 0.0224, 0.0794, 0.1581, 0.2486, 0.3435, 0.4375, 0.5269, 0.6093, 0.6833, 0.7484, 0.8044, 0.8518, 0.8911, 0.9231, 0.9487, 0.9688, 0.9841, 0.9954, 1.0036, 1.0091, 1.0125, 1.0144, 1.0151, 1.015, 1.0142, 1.0131, 1.0118, 1.0104, 1.0089, 1.0076, 1.0063, 1.0051, 1.0041, 1.0032, 1.0024, 1.0018, 1.0013, 1.0009, 1.0006, 1);
+  --booking-transition: .4s var(--booking-spring);
+}
+
+.booking-contact-mask {
+  display: grid;
+  place-items: center;
+  height: 58px;
+  width: 207px;
+  overflow: clip;
+}
+
 .booking-contact-label {
+  background: linear-gradient(181deg, #1d64ff, #003cbd);
+  background-clip: text;
+  color: transparent;
+  white-space: nowrap;
+}
+
+.booking-contact-people {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  color: #171717;
+}
+
+.booking-contact-people > * {
+  position: absolute;
+  top: 0;
+  left: 0;
+}
+
+.booking-contact-avatar,
+.booking-contact-guest {
+  display: block;
+  overflow: hidden;
+  width: 64px;
+  height: 64px;
+  border-radius: 83px;
+  opacity: 0;
+  filter: blur(5px);
+}
+
+.booking-contact-avatar { translate: 36.21px 45px; rotate: -180deg; }
+.booking-contact-avatar img { display: block; width: 100%; height: 100%; object-fit: cover; }
+
+.booking-contact-guest { translate: 218.21px 45px; rotate: 180deg; background: white; color: black; }
+.booking-contact-guest > span {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  translate: -50% -50%;
+  white-space: nowrap;
+  font: 400 16px/1.2 var(--font-sans);
+  letter-spacing: normal;
+}
+
+/* Positioned by its centre, as the source translate(-50%, -50%) template. */
+.booking-contact-plus {
+  --x: 159.21px;
+  --y: 93.2px;
+  translate: calc(var(--x) - 50%) calc(var(--y) - 50%);
+  opacity: 0;
+  white-space: nowrap;
+  font: 400 16px/1.2 var(--font-sans);
+}
+
+/* End State mounts the line inside the source row's layout animation: it
+   enters --enter px right of its place and slides in on the shared spring,
+   clipped to the padded content box. It leaves at once, as the source
+   unmounts it. */
+.booking-contact-talk {
+  --x: 52.55px;
+  --y: 53px;
+  --enter: 34px;
+  translate: calc(var(--x) + var(--enter)) var(--y);
+  visibility: hidden;
+  white-space: nowrap;
+  font: 700 40px/48px var(--font-display);
+  letter-spacing: -.03em;
   background: linear-gradient(181deg, #1d64ff, #003cbd);
   background-clip: text;
   color: transparent;
 }
 
-.booking-contact-people {
-  position: absolute;
-  display: grid;
-  grid-template-columns: 64px 118px 64px;
-  align-items: center;
-  justify-items: center;
-  visibility: hidden;
-  font: 600 16px/19.2px var(--font-display);
-  letter-spacing: -.03em;
+/* Start and End share the pressed frame, shadow and departed label. The
+   pre-hydration fallback reaches End directly on keyboard focus. */
+.booking-link-contact:is([data-booking-state="start"], [data-booking-state="end"], :not([data-booking-ready]):focus-visible)::before { inset: 0; }
+.booking-link-contact:is([data-booking-state="start"], [data-booking-state="end"], :not([data-booking-ready]):focus-visible)::after {
+  box-shadow: inset 0 -24px 24px 10px rgb(29 100 255 / 20%), 0 -3px var(--color-paper), 0 4px rgb(29 100 255 / 0%);
+}
+.booking-link-contact:is([data-booking-state="start"], [data-booking-state="end"], :not([data-booking-ready]):focus-visible) .booking-contact-label {
+  transform: translateY(-135.5px) scale(1.7917);
 }
 
-.booking-contact-people img,
-.booking-contact-guest {
-  width: 64px;
-  height: 64px;
-  border-radius: 83px;
+/* Phone Start State. */
+.booking-link-contact[data-booking-state="start"] :is(.booking-contact-avatar, .booking-contact-guest) { opacity: 1; filter: blur(0); rotate: 0deg; }
+.booking-link-contact[data-booking-state="start"] .booking-contact-avatar { translate: 66.21px 45px; }
+.booking-link-contact[data-booking-state="start"] .booking-contact-guest { translate: 188.21px 45px; }
+.booking-link-contact[data-booking-state="start"] .booking-contact-guest > span { font: 600 20px/1.2 var(--font-display); letter-spacing: -.03em; }
+.booking-link-contact[data-booking-state="start"] .booking-contact-plus { --x: 157.75px; --y: 77px; opacity: 1; font: 600 32px/1.2 var(--font-display); }
+
+/* Phone End State unmounts the avatar pair and shows only the centred line. */
+.booking-link-contact:is([data-booking-state="end"], :not([data-booking-ready]):focus-visible) .booking-contact-talk { visibility: visible; --enter: 0px; }
+.booking-link-contact:is([data-booking-state="end"], :not([data-booking-ready]):focus-visible) .booking-contact-people { clip-path: inset(24px round 32px); }
+.booking-link-contact:is([data-booking-state="end"], :not([data-booking-ready]):focus-visible) :is(.booking-contact-avatar, .booking-contact-guest, .booking-contact-plus) { visibility: hidden; }
+
+@media (width >= 810px) {
+  .booking-contact-mask { height: 103px; width: auto; }
+  .booking-contact-avatar,
+  .booking-contact-guest { width: 96px; height: 96px; }
+  .booking-contact-avatar { translate: 169.75px 71.5px; }
+  .booking-contact-guest { width: 50px; height: 50px; translate: 365.75px 94.5px; }
+  .booking-contact-plus { --x: 292.75px; --y: 135.7px; }
+  .booking-contact-talk { --x: 256.28px; --y: 94.5px; --enter: 127.5px; }
+  .booking-link-contact:is([data-booking-state="end"], :not([data-booking-ready]):focus-visible) .booking-contact-people { clip-path: inset(28px round 40px); }
+
+  .booking-link-contact:is([data-booking-state="start"], [data-booking-state="end"], :not([data-booking-ready]):focus-visible) .booking-contact-label { transform: translateY(-113px); }
+
+  /* Start State: the pair turns in around the centred 146px group. */
+  .booking-link-contact[data-booking-state="start"] .booking-contact-avatar { height: 95px; translate: 169.75px 72px; }
+  .booking-link-contact[data-booking-state="start"] .booking-contact-guest { width: 96px; height: 95px; translate: 319.75px 72px; }
+  .booking-link-contact[data-booking-state="start"] .booking-contact-guest > span { font-size: 32px; }
+  .booking-link-contact[data-booking-state="start"] .booking-contact-plus { --x: 291.29px; --y: 119.5px; }
+
+  /* End State: the pair slides into the 403px row beside the line. */
+  .booking-link-contact:is([data-booking-state="end"], :not([data-booking-ready]):focus-visible) :is(.booking-contact-avatar, .booking-contact-guest) { visibility: visible; opacity: 1; filter: blur(0); rotate: 0deg; }
+  .booking-link-contact:is([data-booking-state="end"], :not([data-booking-ready]):focus-visible) .booking-contact-avatar { translate: 68.28px 70.5px; }
+  .booking-link-contact:is([data-booking-state="end"], :not([data-booking-ready]):focus-visible) .booking-contact-guest { width: 96px; height: 96px; translate: 146.28px 70.5px; }
+  .booking-link-contact:is([data-booking-state="end"], :not([data-booking-ready]):focus-visible) .booking-contact-guest > span { font: 600 32px/1.2 var(--font-display); letter-spacing: -.03em; }
+  .booking-link-contact:is([data-booking-state="end"], :not([data-booking-ready]):focus-visible) .booking-contact-plus { visibility: visible; --x: 154.54px; --y: 118.5px; }
+  /* End State does not override the "+" text, so it returns to the 16px preset while fading. */
 }
 
-.booking-contact-people img { object-fit: cover; }
-.booking-contact-guest { display: grid; place-items: center; background: white; }
-.booking-link-contact:focus-visible .booking-contact-label { opacity: 0; }
-.booking-link-contact:focus-visible .booking-contact-people { visibility: visible; }
+@media (prefers-reduced-motion: no-preference) {
+  .booking-link-contact::before { transition: inset var(--booking-transition); }
+  .booking-link-contact::after { transition: box-shadow var(--booking-transition); }
+  .booking-contact-label { transition: transform var(--booking-transition); }
+  .booking-contact-avatar,
+  .booking-contact-guest,
+  .booking-contact-plus {
+    transition: translate var(--booking-transition), rotate var(--booking-transition), width var(--booking-transition),
+      height var(--booking-transition), opacity var(--booking-transition), filter var(--booking-transition);
+  }
+  .booking-contact-guest > span,
+  .booking-contact-plus { transition: translate var(--booking-transition), opacity var(--booking-transition), font-size var(--booking-transition), letter-spacing var(--booking-transition); }
+  /* Only the entry into End State slides; the base state has no transition, so the line resets while hidden. */
+  .booking-link-contact[data-booking-state="end"] .booking-contact-talk { transition: translate var(--booking-transition); }
 
-@media (hover: hover) and (pointer: fine) {
-  .booking-link-contact:hover .booking-contact-label { opacity: 0; }
-  .booking-link-contact:hover .booking-contact-people { visibility: visible; }
+  /* Phone End removes the pair at once; it returns already reset. */
+  @media (width < 810px) {
+    .booking-link-contact[data-booking-state="end"] :is(.booking-contact-avatar, .booking-contact-guest, .booking-contact-plus),
+    .booking-link-contact[data-booking-state="end"] .booking-contact-guest > span { transition: none; }
+  }
 }
 
 @media (forced-colors: active) {
-  .booking-contact-label { background: none; color: LinkText; }
+  .booking-contact-label,
+  .booking-contact-talk { background: none; color: LinkText; }
 }
 
 .home-contact-ticker {
@@ -172,9 +302,6 @@
   .home-contact-labels { font-size: 12px; line-height: 14.4px; }
   .home-contact-labels li:last-child { display: list-item; }
   .booking-link-contact { font-size: 86px; line-height: 103.2px; }
-  .booking-contact-people { grid-template-columns: 96px 100px 50px; transform: translateX(-.5px); }
-  .booking-contact-people img { width: 96px; height: 96px; }
-  .booking-contact-guest { width: 50px; height: 50px; }
   .home-contact-content { padding-block-end: 300px; }
 }
 
@@ -189,25 +316,17 @@
 .home-page .home-contact-art {
   inset: auto 0 -100px;
   height: 120%;
-  container-type: size;
   overflow: clip;
 }
-/* Static colour field. Crop from the centre like the source cover layer. */
-.home-page .home-contact-art::before {
-  content: "";
+/* Owner-cleared asset-033 (D078). The source layer is a static, centred
+   object-fit: cover image at full opacity with normal blending. */
+.home-page .home-contact-art img {
   position: absolute;
-  inset-block: 0;
-  left: 50%;
-  translate: -50% 0;
-  width: max(100%, 85.584cqh);
-  background:
-    linear-gradient(transparent 63%, #1717170a 68%, #1717172e 75%, #1717176b 80%, #171717ad 85%, #171717dd 90%, #171717f0 95%, #171717),
-    radial-gradient(ellipse 51% 25% at 94% 63%, #8eb0fa 21%, transparent),
-    radial-gradient(ellipse 32% 31% at 31% 66%, #1d64fe 22%, transparent),
-    radial-gradient(ellipse 88% 53% at 82% 66%, #2065ff 44%, transparent),
-    radial-gradient(ellipse 125% 35% at 73% 58%, #a8d2ce 40%, transparent),
-    radial-gradient(ellipse 152% 53% at 104% 58%, #b6bd61 55%, transparent),
-    #171717;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: 50% 50%;
 }
 @media (width >= 810px) {
   .home-page .home-contact-art { height: 155%; }
@@ -225,53 +344,3 @@
 }
 .home-contact-strip > .home-track-copy { padding-top: 10px; }
 
-@media (prefers-reduced-motion: no-preference) {
-  :is(.home-page, .listing-page, [data-detail-motion]) .booking-link-contact::before { transition: inset .4s; }
-  :is(.home-page, .listing-page, [data-detail-motion]) .booking-link-contact::after { transition: box-shadow .4s; }
-  :is(.home-page, .listing-page, [data-detail-motion]) .booking-contact-label {
-    transition: transform .4s cubic-bezier(.2,.9,.3,1), clip-path .4s cubic-bezier(.2,.9,.3,1), opacity .3s;
-    clip-path: inset(calc(var(--booking-active, 0) * 100%) 0 0);
-  }
-  :is(.home-page, .listing-page, [data-detail-motion]) .booking-contact-people {
-    grid-template-columns: 1fr;
-    transition: visibility 0s .4s, opacity .4s;
-    opacity: var(--booking-active, 0);
-  }
-  :is(.home-page, .listing-page, [data-detail-motion]) .booking-contact-people > * { display: none; }
-  :is(.home-page, .listing-page, [data-detail-motion]) .booking-contact-people::after {
-    content: "LET'S TALK!";
-    white-space: nowrap;
-    font: 700 40px/48px var(--font-display);
-    letter-spacing: -.03em;
-    background: linear-gradient(181deg, #1d64ff, #003cbd);
-    background-clip: text;
-    color: transparent;
-  }
-  @media (forced-colors: active) {
-    :is(.home-page, .listing-page, [data-detail-motion]) .booking-contact-people::after { color: LinkText; background: none; }
-  }
-  :is(.home-page, .listing-page, [data-detail-motion]) .booking-link-contact:focus-visible { --booking-active: 1; }
-  @media (hover: hover) and (pointer: fine) {
-    :is(.home-page, .listing-page, [data-detail-motion]) .booking-link-contact:hover { --booking-active: 1; }
-  }
-  :is(.home-page, .listing-page, [data-detail-motion]) .booking-link-contact::before { inset: calc(var(--contact-booking-inset) * (1 - var(--booking-active, 0))); }
-  :is(.home-page, .listing-page, [data-detail-motion]) .booking-contact-label { transform: translateY(calc(var(--booking-active, 0) * -110%)); }
-  :is(.home-page, .listing-page, [data-detail-motion]) .booking-contact-people { transition-delay: calc((1 - var(--booking-active, 0)) * .4s), calc(var(--booking-active, 0) * .2s); }
-  :is(.home-page, .listing-page, [data-detail-motion]) .booking-link-contact::after {
-    box-shadow: inset 0 calc(-10px - 14px * var(--booking-active, 0)) calc(12px + 12px * var(--booking-active, 0)) 10px rgb(29 100 255 / 20%), 0 -3px var(--color-paper), 0 4px #1d64ff;
-  }
-  @media (width >= 810px) {
-    :is(.home-page, .listing-page, [data-detail-motion]) .booking-contact-people { grid-template-columns: 76px 96px auto; }
-    :is(.home-page, .listing-page, [data-detail-motion]) .booking-contact-people img, :is(.home-page, .listing-page, [data-detail-motion]) .booking-contact-guest {
-      display: grid;
-      width: 96px;
-      height: 96px;
-      color: black;
-      font-size: 32px;
-      letter-spacing: -.03em;
-      transform: rotate(calc((1 - var(--booking-active, 0)) * -180deg));
-      transition: transform .6s cubic-bezier(.2,.9,.3,1);
-    }
-    :is(.home-page, .listing-page, [data-detail-motion]) .booking-contact-people::after { margin-left: 16px; }
-  }
-}

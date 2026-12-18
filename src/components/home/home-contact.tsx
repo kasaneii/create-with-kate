@@ -1,3 +1,4 @@
+import Image from "next/image";
 import { BookingLink, SectionHeading } from "@/components/ui/elements";
 
 const contactLabels = ["COLLABORATE", "CREATE", "DESIGN", "CODE", "LAUNCH", "LET'S BEGIN"];
@@ -14,10 +15,16 @@ const tickerFrames = [
   { asset: "asset-043", width: 190, height: 136 },
 ] as const;
 
-export function HomeContact({ showTicker = true }: { showTicker?: boolean }) {
+export function HomeContact({ showTicker = true, gradient = false }: { showTicker?: boolean; gradient?: boolean }) {
   return (
     <section id="home-contact" className="home-contact" aria-labelledby="home-contact-title" data-motion-target="contact-sticky">
-      <div className="home-contact-art" aria-hidden="true" data-source-asset="asset-033" data-media-state="provisional" />
+      {gradient ? (
+        <div className="home-contact-art" aria-hidden="true" data-source-asset="asset-033">
+          <Image src="/images/home/contact-gradient.avif" alt="" width={2440} height={2851} sizes="100vw" />
+        </div>
+      ) : (
+        <div className="home-contact-art" aria-hidden="true" data-source-asset="asset-033" data-media-state="provisional" />
+      )}
       <div className="home-contact-content">
         <SectionHeading id="home-contact-title" className="home-contact-title" data-motion-target="contact-heading">
           Get in Touch

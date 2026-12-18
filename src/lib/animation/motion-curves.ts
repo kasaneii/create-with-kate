@@ -25,3 +25,15 @@ export const fragmentTravel = sampled([
   0, .006, .015, .052, .133, .303, .502, .637, .727, .792, .842,
   .88, .911, .935, .954, .969, .98, .989, .994, .998, 1,
 ]);
+
+// Closed-form overdamped spring (stiffness 180, damping 80, mass 1, at rest)
+// from the source's Technology letter component. Three seconds leaves under
+// .2% of the longest 620px roll, below Motion's rest distance.
+export const lettersSpringDuration = 3;
+export const letterSpring = (() => {
+  const root = Math.sqrt(80 * 80 - 4 * 180);
+  const slow = (-80 + root) / 2, fast = (-80 - root) / 2;
+  const at = (time: number) => 1 - (fast * Math.exp(slow * time) - slow * Math.exp(fast * time)) / (fast - slow);
+  const end = at(lettersSpringDuration);
+  return (progress: number) => progress >= 1 ? 1 : at(progress * lettersSpringDuration) / end;
+})();

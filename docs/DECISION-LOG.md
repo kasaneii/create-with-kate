@@ -269,3 +269,15 @@ D038 remains restricted to the same two development-only transitive packages. ES
 | ID | Decision | Scope |
 | --- | --- | --- |
 | D077 | Owner accepts [6G](migration/PHASE-6G-REPORT.md), including the corrected geometry and interactions, validation and documented exclusions. No further refinement batch required. | [Close Phase 6](migration/PHASE-6-CLOSURE.md) with one reviewed commit and a normal push to migration/framer-to-nextjs only. Retain provisional motion, all 15 required videos, rights and asset gates. Physical input moves to 7 and 9, broader profiling to 8. Phase 7 and deployment require separate authorization. |
+
+## Phase 6H gradient artwork clearance, 2026-12-18
+
+| ID | Decision | Scope |
+| --- | --- | --- |
+| D078 | Owner confirms asset-025 (Tech Stack to Testimonials wave, 3952 x 1802) and asset-033 (Contact CTA field, 2440 x 2851) are the owner's artwork and cleared for reuse. | Phase 6H bundles unmodified source files on the homepage with SHA-256 provenance: the archived PNG for 025, and for 033 the full-size AVIF the Framer image service delivers to the live page, because the archived palette PNG of 033 has a quantized-alpha patch the live page never shows. Other placements of the same artwork need their own implementation review. All other asset, video and release gates are unchanged. Phase 6H was later approved under D079. |
+
+## Phase 6H approval and 6H.1 decisions, 2026-12-18
+
+| ID | Decision | Scope |
+| --- | --- | --- |
+| D079 | Owner approves the three original Phase 6H refinements, the Modern Techstack heading and CTA gradient fixes, on the final verification in the [6H report](migration/PHASE-6H-REPORT.md). Owner decisions: <ul><li>keep the source's sticky Book a call End state;</li><li>accept the measured animation timing and minor geometry differences;</li><li>do not reproduce Framer runtime latency;</li><li>defer the source cursor dot to Phase 7 interaction validation;</li><li>reuse the corrected gradient artwork on listing and project-page CTAs only where direct comparison confirms the original pages use the same artwork, and defer those changes to the asset integration batch.</li></ul> | Phase 6H.1 adds the source homepage's fixed bottom-edge blur, reusing the Contact/Playground component after its properties were verified to match. Listing and project pages are unchanged. Authorizes the two reviewed commits ("fix: refine homepage gradients and animation parity" and "docs: reconcile project status after Phase 6 checkpoint") and a normal push of migration/framer-to-nextjs as kasaneii only. No Phase 7, video recovery, upload, hosting, deployment or DNS change. |

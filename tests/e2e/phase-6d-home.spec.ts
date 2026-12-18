@@ -116,10 +116,12 @@ test("contact fragment, static gradient, booking focus and footer release", asyn
   await expect.poll(async () => (await matrix(title)).scale).toBe(1);
   await expect(title).toBeInViewport();
   const art = page.locator(".home-contact-art");
-  const gradient = () => art.evaluate(el => getComputedStyle(el, "::before").backgroundImage);
+  // Phase 6H: the owner-cleared original (asset-033) replaces the fitted CSS field.
+  const gradient = () => art.locator("img").evaluate(img => img.getAttribute("src") + " " + getComputedStyle(img).objectFit);
   const initial = await gradient();
-  expect(initial).toContain("radial-gradient");
-  expect(initial).not.toContain("url(");
+  expect(initial).toContain("contact-gradient");
+  expect(initial).toContain("cover");
+  expect(initial).not.toContain("framerusercontent");
   const booking = page.locator(".booking-link-contact");
   await booking.hover();
   await expect(booking.locator(".booking-contact-people")).toHaveCSS("opacity", "1");

@@ -1,5 +1,6 @@
 import type { ComponentPropsWithoutRef, ReactNode } from "react";
 import Image from "next/image";
+import { BookingContactLink } from "./booking-contact-link";
 export function ArrowIcon() { return <svg width="24" height="24" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 19 19 5M5 5h14v14" stroke="currentColor" strokeWidth="1.5" /></svg>; }
 interface LinkProps extends ComponentPropsWithoutRef<"a"> { variant?: "text" | "contact" }
 export function TextLink({ variant = "text", className = "", ...props }: LinkProps) { return <a className={"text-link text-link-" + variant + " " + className} {...props} />; }
@@ -21,23 +22,13 @@ export function BookingLink({ variant = "inline" }: { variant?: "inline" | "cont
   const isContact = variant === "contact";
   const portrait = "/images/kate-booking-portrait.jpg";
 
+  const href = "https://cal.com/katepearzel/call";
+
+  if (isContact) return <BookingContactLink href={href} portrait={portrait} />;
   return (
-    <a className={isContact ? "booking-link-contact" : "booking-link"} href="https://cal.com/katepearzel/call">
-      {isContact ? (
-        <>
-          <span className="booking-contact-label">Book a call</span>
-          <span className="booking-contact-people" aria-hidden="true" data-motion-target="booking-people">
-            <Image src={portrait} alt="" width={96} height={96} />
-            <span>+</span>
-            <span className="booking-contact-guest">YOU</span>
-          </span>
-        </>
-      ) : (
-        <>
-          <Image src={portrait} alt="Kate Pearzel" width={64} height={64} />
-          <span>Book a call</span>
-        </>
-      )}
+    <a className="booking-link" href={href}>
+      <Image src={portrait} alt="Kate Pearzel" width={64} height={64} />
+      <span>Book a call</span>
     </a>
   );
 }

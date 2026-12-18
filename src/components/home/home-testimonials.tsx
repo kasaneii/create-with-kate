@@ -1,3 +1,4 @@
+import Image from "next/image";
 import { SectionHeading } from "@/components/ui/elements";
 import { clientTestimonials } from "./home-content-data";
 
@@ -6,6 +7,10 @@ const pairs = [clientTestimonials.slice(0, 2), clientTestimonials.slice(2, 3), c
 export function HomeTestimonials() {
   return (
     <section className="home-testimonials" aria-labelledby="home-testimonials-title">
+      {/* Source layer: asset-025 drawn upside down, rising above the section into Tech Stack. */}
+      <div className="home-testimonial-transition" aria-hidden="true">
+        <Image src="/images/home/testimonials-transition.png" alt="" width={3952} height={1802} sizes="100vw" />
+      </div>
       <div className="home-testimonial-stage" data-motion-target="testimonial-sticky">
         <div className="home-testimonial-heading">
           <div className="home-review-window">

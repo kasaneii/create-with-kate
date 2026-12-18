@@ -1,5 +1,6 @@
 import { loopVisibleTrack, revealContactTitle } from "@/lib/animation/visible-track";
-import { gsap } from "@/lib/animation/gsap";
+import { gsap, ScrollTrigger } from "@/lib/animation/gsap";
+import { letterSpring, lettersSpringDuration } from "@/lib/animation/motion-curves";
 
 // Measure stationary windows. Using the animated child's top feeds its current
 // displacement back into the next refresh, particularly on reverse scroll.
@@ -66,16 +67,46 @@ function wideComposition(main: HTMLElement) {
     y: 150, ease: "none", scrollTrigger: { start: 0, end: "max", scrub: true },
   });
 
-  // The source switches its character strips very early on downward scroll.
-  // Each visible letter stays real text. CSS shadows supply the passing copies.
-  const letters = main.querySelectorAll<HTMLElement>("[data-roll]");
-  gsap.fromTo(letters, {
-    yPercent: (_, el) => -100 * Number(el.dataset.roll),
-  }, {
-    yPercent: 0, duration: 2.7, ease: progress => progress === 1 ? 1 : 1 - Math.exp(-7 * progress),
-    scrollTrigger: { start: 1, end: "max", toggleActions: "play none none reverse" },
+  const stopLetters = rollTechnologyLetters(main);
+  return () => {
+    stopLetters();
+    delete ticker.dataset.scroll;
+  };
+}
+
+// The source letter component follows scroll direction, not scroll position:
+// after a direction change and more than 4px of travel, scrolling down rolls
+// to the settled variant and scrolling up rolls back, every time. Each visible
+// letter stays real text. CSS shadows supply the passing copies.
+function rollTechnologyLetters(main: HTMLElement) {
+  const letters = gsap.utils.toArray<HTMLElement>(main.querySelectorAll("[data-roll]"));
+  const rolled = { yPercent: (_: number, el: HTMLElement) => -100 * Number(el.dataset.roll), y: 0 };
+  const settled = { yPercent: 0, y: (_: number, el: HTMLElement) => Number(el.dataset.settle ?? 0) };
+  gsap.set(letters, rolled);
+  // Like the source hook at mount: the current position anchors a downward run.
+  let previous = scrollY, direction: "up" | "down" = "down", anchor = previous, down = false;
+  const trigger = ScrollTrigger.create({
+    start: 0, end: "max",
+    onUpdate: self => {
+      const position = self.scroll();
+      if (position < 0 || position > ScrollTrigger.maxScroll(window)) return;
+      const next = position < previous ? "up" : "down";
+      previous = position;
+      if (next !== direction) {
+        direction = next;
+        anchor = position;
+        return;
+      }
+      if (Math.abs(position - anchor) < 4 || (next === "down") === down) return;
+      down = next === "down";
+      gsap.to(letters, { ...(down ? settled : rolled), duration: lettersSpringDuration, ease: letterSpring, overwrite: true });
+    },
   });
-  return () => { delete ticker.dataset.scroll; };
+  return () => {
+    trigger.kill();
+    gsap.killTweensOf(letters);
+    gsap.set(letters, { clearProps: "transform" });
+  };
 }
 
 function testimonials(main: HTMLElement) {

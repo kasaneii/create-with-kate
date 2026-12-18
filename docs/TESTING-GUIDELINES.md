@@ -4,7 +4,7 @@
 
 Use npm.cmd on Windows: npm.cmd run dev, npm.cmd run build, npm.cmd run start, npm.cmd run lint, npm.cmd run typecheck and npm.cmd test. The lint command runs ESLint directly; no deprecated next lint. Run npm.cmd run test:visual for the explicitly skipped Phase 2 parity suite.
 
-Playwright starts its own development server at 127.0.0.1:3100. For production tests, build first and set PW_SERVER_MODE=production; the suite starts next start at 127.0.0.1:3101. PW_PORT overrides the test port. Servers are bound to localhost and reused servers are rejected to avoid testing the wrong application.
+Playwright starts its own development server at 127.0.0.1:3100. For production tests, build first and set PW_SERVER_MODE=production; the suite starts next start at 127.0.0.1:3101. PW_PORT overrides the test port. Servers are bound to localhost and reused servers are rejected to avoid testing the wrong application. To test a production build made in an isolated copy, so the root .next is not rebuilt, also set PW_APP_DIR to that copy's folder. Playwright then starts and stops next start there, and development-only tests are skipped as in any production run.
 
 Browser binaries are stored at playwright/.browsers, ignored from Git. Set PLAYWRIGHT_BROWSERS_PATH to that absolute path when installing with npx.cmd playwright install chromium firefox webkit. Configuration sets the same path when running tests. No binaries or test outputs belong in production.
 

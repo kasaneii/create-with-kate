@@ -10,6 +10,7 @@ import { HomeRecentWorks, HomeRecentWorksTicker } from "@/components/home/home-r
 import { HomeIntroduction } from "@/components/home/home-introduction";
 import { SiteFooter } from "@/components/layout/site-footer";
 import { SiteHeader } from "@/components/navigation/site-header";
+import { ViewportBlur } from "@/components/inner-pages/viewport-blur";
 import "./home.css";
 import "./home-work.css";
 import "./home-content.css";
@@ -31,9 +32,10 @@ export default function Home() {
         <HomeTechnologyStack />
         <HomeTestimonials />
         <span id="cta" className="home-cta-anchor" tabIndex={-1} />
-        <HomeContact />
+        <HomeContact gradient />
       </main>
       <SiteFooter backToTopHref="#main-content" />
+      <ViewportBlur />
     </>
   );
 }

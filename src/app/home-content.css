@@ -368,8 +368,11 @@
 @keyframes service-grain { to { transform: translate(120px, -120px); } }
 
 .home-technology-title [data-roll] { display: inline; }
+@media (width >= 1728px) {
+  .home-technology-title [data-roll] { position: relative; }
+}
 @media (width >= 1728px) and (prefers-reduced-motion: no-preference) {
-  .home-technology-title > span { overflow: clip; }
+  .home-technology-title > span { overflow-y: clip; }
   .home-technology-title [data-roll] {
     display: inline-block;
     vertical-align: top;
@@ -396,6 +399,37 @@
   @media (prefers-reduced-motion: no-preference) {
     .home-tool-link::before, .home-tool-link { transition: inset .6s cubic-bezier(.2,.9,.3,1), border-radius .6s, background-color .6s cubic-bezier(.2,.9,.3,1), color .4s; }
   }
+}
+
+/* Tech Stack to Testimonials transition (asset-025). The source wrapper keeps
+   the image aspect ratio across the full width, rotates it 180deg and rises
+   100px, 150px from 810px and 400px from 1728px above the section. It is static
+   in every scroll position. The section's own stacking context paints it after
+   Tech Stack, above the section background and below the heading and cards in
+   both motion modes. */
+.home-testimonials { position: relative; z-index: 0; }
+.home-testimonial-transition {
+  position: absolute;
+  z-index: -1;
+  top: -100px;
+  left: 0;
+  width: 100%;
+  aspect-ratio: 3952 / 1802;
+  overflow: clip;
+  rotate: 180deg;
+  pointer-events: none;
+}
+.home-testimonial-transition img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+@media (width >= 810px) {
+  .home-testimonial-transition { top: -150px; }
+}
+@media (width >= 1728px) {
+  .home-testimonial-transition { top: -400px; }
 }
 
 /* Exclude the stage before hydration picks a scroll anchor for #cta. */
