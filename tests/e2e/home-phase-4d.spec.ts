@@ -20,6 +20,9 @@ test("the assembled homepage keeps the ten sections and one shared header and fo
   await expect(footer.getByRole("link", { name: "See my work" })).toHaveAttribute("href", "/work");
   await expect(footer.getByRole("link", { name: "Pieces of the Process" })).toHaveAttribute("href", "/playground");
   const top = footer.getByRole("link", { name: "Back to top" });
+  // Scroll first so WebKit does not click the old hit area mid-release.
+  await page.evaluate(() => scrollTo(0, document.documentElement.scrollHeight));
+  await expect.poll(() => footer.evaluate(el => Math.abs(el.getBoundingClientRect().bottom - innerHeight))).toBeLessThanOrEqual(1);
   await top.click();
   await expect(page).toHaveURL(/#main-content$/);
   await expect.poll(() => page.evaluate(() => window.scrollY)).toBeLessThan(2);

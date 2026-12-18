@@ -1,3 +1,4 @@
+import { HomeMotion } from "@/components/home/home-motion";
 import { HomeContact } from "@/components/home/home-contact";
 import { HomeHero } from "@/components/home/home-hero";
 import { HomeShowreel } from "@/components/home/home-showreel";
@@ -19,6 +20,7 @@ export default function Home() {
     <>
       <SiteHeader />
       <main id="main-content" className="home-page" tabIndex={-1}>
+        <HomeMotion />
         <HomeHero />
         <HomeIntroduction />
         <HomeShowreel />
@@ -28,6 +30,7 @@ export default function Home() {
         <HomeServices />
         <HomeTechnologyStack />
         <HomeTestimonials />
+        <span id="cta" className="home-cta-anchor" tabIndex={-1} />
         <HomeContact />
       </main>
       <SiteFooter backToTopHref="#main-content" />

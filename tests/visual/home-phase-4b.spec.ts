@@ -4,6 +4,9 @@ import sharp from "sharp";
 import { expect, test } from "@playwright/test";
 import { referenceManifest, referenceViewports, verifyReference } from "../helpers/references";
 
+// Geometry references use the resting frame, separate from scrubbed samples.
+test.use({ reducedMotion: "reduce" });
+
 interface Rect { x: number; y: number; width: number; height: number }
 interface ReferenceNode { name: string | null; tag: string; text: string; href: string | null; rect: Rect }
 
@@ -26,12 +29,12 @@ for (const viewport of referenceViewports) {
   test("Phase 4B section geometry at " + viewport.width + "px", async ({ page }) => {
     const { width } = viewport;
     await page.setViewportSize(viewport);
-    const output = path.resolve(".git/phase4b/visual", String(width));
+    const output = path.resolve(".git/phase6c/geometry", String(width));
     await mkdir(output, { recursive: true });
     await page.goto("/");
     await page.evaluate(() => document.fonts.ready);
     expect(await page.evaluate(() => document.documentElement.scrollWidth)).toBe(width);
-    await expect(page.locator("main > section:nth-child(-n+5)")).toHaveCount(5);
+    await expect(page.locator("main > section:nth-of-type(-n+5)")).toHaveCount(5);
 
     const data = JSON.parse(await readFile("docs/migration/evidence/viewports/home/" + width + ".json", "utf8")) as { nodes: ReferenceNode[] };
     const capture = referenceManifest.captures.find(item => item.route === "/" && item.width === width && item.state === "revealed-full-page");

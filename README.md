@@ -11,7 +11,7 @@ A custom-coded migration of Pearzel Kate's portfolio, targeting pixel-perfect vi
 ## Current status
 Phase 0 preparation and authorized cleanup are completed and approved by the owner on 2026-12-09. The legacy application was removed from the working tree. Its committed baseline remains in Git history on main at 0bada3cccb1cb7594e09e17bc4bfd3dc2250909b. Uncommitted legacy changes were deliberately discarded without backup under revised authorization.
 
-The owner approved Phase 5 as a structural checkpoint. All 20 audited public routes are implemented and validated in development and local production. Media, typography, external links and exact motion remain open. Phase 6 awaits explicit implementation authorization. [Phase 5 closure](docs/migration/PHASE-5-CLOSURE.md)
+[Phase 5](docs/migration/PHASE-5-CLOSURE.md) established all 20 public routes. The owner approved [Phase 6 motion and QA](docs/migration/PHASE-6-CLOSURE.md) under D077. The single Lenis/GSAP provider and media-independent interactions are implemented. Physical-device tests, motion approximations, wide-screen profiling, required media, licensed typography and external destinations remain open. Phase 7 awaits approval.
 
 ## Migration objectives
 Preserve existing content, layout, typography, assets, animations, interactions, and responsive behavior. Eliminate Framer runtime and hosting dependencies while building a maintainable, accessible implementation. The migration is not a redesign; deviations require approval.
@@ -65,6 +65,6 @@ For production browser tests, build first, set PW_SERVER_MODE=production and run
 
 See [architecture](docs/ARCHITECTURE.md), [animation guidelines](docs/ANIMATION-GUIDELINES.md) and the [Phase 2 report](docs/migration/PHASE-2-REPORT.md) for versions, provisional configuration, actual results and deferred requirements. Approved local fonts, branding, portrait and Hero images are bundled. Uncleared assets remain provisional. The two approved transitive development prereleases and ESLint support limitation are recorded in the decision log.
 
-## Phase 3 local preview
+## Phase 6 local previews
 
-Run `npm.cmd run dev` from the repository root. Open the [foundation](http://127.0.0.1:3000/) or the [component gallery](http://127.0.0.1:3000/dev/components). The gallery is development only. See [design tokens](docs/DESIGN-SYSTEM.md), [component inventory](docs/COMPONENT-INVENTORY.md), and [Phase 3 closure](docs/migration/PHASE-3-CLOSURE.md).
+Open the [development homepage](http://127.0.0.1:3000/) or the [component gallery](http://127.0.0.1:3000/dev/components). The gallery is development only. During this checkpoint, [Phase 6 production](http://127.0.0.1:3102/) runs from an isolated local build. The [Phase 5 baseline](http://127.0.0.1:3101/) uses the retained root build. A new root production build would replace that comparison state. See [design tokens](docs/DESIGN-SYSTEM.md), [component inventory](docs/COMPONENT-INVENTORY.md), and [Phase 3 closure](docs/migration/PHASE-3-CLOSURE.md).

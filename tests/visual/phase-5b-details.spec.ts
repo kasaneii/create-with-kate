@@ -4,6 +4,9 @@ import sharp from "sharp";
 import { expect, test } from "@playwright/test";
 import { referenceManifest, referenceViewports, verifyReference } from "../helpers/references";
 
+// Compare stationary layout separately from the reversible project transforms.
+test.use({ reducedMotion: "reduce" });
+
 type Rect = { x: number; y: number; width: number; height: number };
 type Node = { name: string | null; tag: string; text: string; rect: Rect; style: { transform: string; lineHeight: string } };
 
@@ -37,7 +40,7 @@ for (const route of routes) {
         nodes: Node[];
         scroll: { width: number; height: number };
       };
-      const output = path.join(".git", batch ?? "phase5b-refinement", "visual", key, String(width));
+      const output = path.join(".git", "phase6e2", "visual", key, String(width));
       await mkdir(output, { recursive: true });
       await page.setViewportSize({ width, height: capture.height });
       await page.goto(route);

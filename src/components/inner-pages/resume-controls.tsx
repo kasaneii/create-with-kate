@@ -1,6 +1,6 @@
 "use client";
 
-import { useRef, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 
 const sections = [
   ["intro", "Intro"], ["about", "About"], ["work", "Work"], ["experience", "Experience"],
@@ -33,6 +33,13 @@ export function ResumeNavigation() {
 export function ResumeCopyEmail({ email }: { email: string }) {
   const [status, setStatus] = useState("");
 
+  const [attempt, setAttempt] = useState(0);
+  useEffect(() => {
+    if (!status) return;
+    const timer = window.setTimeout(() => setStatus(""), status === "Email copied" ? 1000 : 3000);
+    return () => window.clearTimeout(timer);
+  }, [status, attempt]);
+
   async function copyEmail() {
     try {
       await navigator.clipboard.writeText(email);
@@ -40,15 +47,16 @@ export function ResumeCopyEmail({ email }: { email: string }) {
     } catch {
       setStatus("Copy unavailable");
     }
+    setAttempt(value => value + 1);
   }
 
   return (
     <span className="resume-email-control">
       <button className="resume-copy-email" type="button" onClick={copyEmail} aria-label={"Copy " + email}>
         <span className="resume-copy-icon" aria-hidden="true" />
-        <span>{email}</span>
+        <span>{status === "Email copied" ? "Copied!" : email}</span>
       </button>
-      <span className="resume-copy-status" role="status">{status}</span>
+      <span className={status === "Email copied" ? "sr-only" : "resume-copy-status"} role="status">{status}</span>
     </span>
   );
 }

@@ -1,6 +1,6 @@
 # Progress Tracker
 
-Updated: 2026-12-12 (Asia/Manila). Phase 0 completed/approved. Phase 1 audit completed and finally approved. Phase 2 foundation implementation/validation complete; owner approval confirmed; Phase 3 is approved and closed. Phase 4A structure is approved. Phase 4B structure is approved. Phase 4C structure is approved. Phase 4 is structurally approved under D055. Phase 5A is approved. Phase 5B and Phase 5B.1 are approved. Phases 5C.1 through 5C.3 and 5D are structurally approved. Phase 5 is structurally complete and approved under D067. Phase 6 awaits explicit implementation authorization.
+Updated: 2026-12-15 (Asia/Manila). Phase 0 completed/approved. Phase 1 audit completed and finally approved. Phase 2 foundation implementation/validation complete; owner approval confirmed; Phase 3 is approved and closed. Phase 4A structure is approved. Phase 4B structure is approved. Phase 4C structure is approved. Phase 4 is structurally approved under D055. Phase 5A is approved. Phase 5B and Phase 5B.1 are approved. Phases 5C.1 through 5C.3 and 5D are structurally approved. Phase 5 is structurally complete and approved under D067. [Phase 6A global motion](migration/PHASE-6A-REPORT.md) is approved. [Phase 6B Hero and Introduction](migration/PHASE-6B-REPORT.md) is approved. [Phase 6B.1 refinement](migration/PHASE-6B-REFINEMENT.md) is approved. [Phase 6C motion](migration/PHASE-6C-REPORT.md) is approved. [Phase 6D remaining homepage motion](migration/PHASE-6D-REPORT.md) is approved. [Phase 6E.1 listing motion](migration/PHASE-6E1-REPORT.md) is approved. [Phase 6E.2 project motion](migration/PHASE-6E2-REPORT.md) is approved under D075. [Phase 6F](migration/PHASE-6F-REPORT.md) is approved under D076. [Phase 6G calibration and QA](migration/PHASE-6G-REPORT.md) is approved. [Phase 6 is closed](migration/PHASE-6-CLOSURE.md) under D077. Phase 7 awaits separate approval.
 
 ## Checkpoints
 
@@ -105,3 +105,39 @@ Comprehensive QA is complete and approved under D067. All 20 audited routes pass
 ## Phase 5 structural closure
 
 The owner accepted Phase 5F and authorized one migration-branch checkpoint. All 20 audited routes are structurally complete. The [closure record](migration/PHASE-5-CLOSURE.md) preserves release requirements and the Phase 6 authorization gate.
+
+## Phase 6A global motion
+
+D068 starts from clean checkpoint 22542a9. Mapped all 16 motion families, calibrated wheel and same-page fragment travel, and implemented the measured shared header, label and accessible dialog transitions. See the [Phase 6A report](migration/PHASE-6A-REPORT.md) for targeted validation, approved layout constraints and unresolved effects. Approved under D069.
+
+## Phase 6B Hero and Introduction
+
+Implemented the local field and grain, bounded loader, Hero entrances, fine-pointer follower, one-time discipline reveals and wide Introduction scale. TypeScript, lint, 27 functional checks and 18 visual checks passed. All 1,250 references and six Hero hashes matched. The [report](migration/PHASE-6B-REPORT.md) records timing fits, texture differences, sticky release and performance limits. Approved under D071.
+
+## Phase 6B.1 refinement
+
+D070 authorizes the focused 6B follow-up. Restored the full sticky containing block, separated the fragment targets, fitted grain contrast and cached the generated tile. TypeScript, lint, 33 functional and 18 visual checks passed. See [release and frame measurements](migration/PHASE-6B-REFINEMENT.md). Approved under D071.
+
+## Phase 6C Showreel, Work History and Recent Works
+
+Implemented the wide reversible frame and title scales, masked headings, wide note interaction and project hover layers. Playback and artwork remain provisional. TypeScript, lint, 27 targeted functional checks and nine visual comparisons passed, including affected reruns. See the [6C report](migration/PHASE-6C-REPORT.md) for evidence and limits. Approved under D072.
+
+## Phase 6D remaining homepage animations
+
+D072 approves 6C and authorizes 6D. Implemented Services, technology letters and links, sticky Testimonials, both artwork tracks, the CSS CTA field and booking states, and the shared Footer release. TypeScript, lint, 51 distinct functional checks after affected reruns and 18 layout checks passed. Reference and Hero hashes matched. See the [6D report](migration/PHASE-6D-REPORT.md) for provisional media, calibration and review evidence. The owner approved these results under D073.
+
+## Phase 6E.1 listing motion
+
+Work and Case Studies retain 14 server-rendered cards. The listing entrances, wide pointer and focus states, moving roles and shared CTA are ready for review. Chromium history restoration now excludes the moving heading from scroll anchoring. See the [report](migration/PHASE-6E1-REPORT.md) for timings, validation and provisional layers. D074 approves this batch.
+
+## Phase 6E.2 project details
+
+After a representative checkpoint on Alex Carter and Upcountry, both shared variants now cover all 14 routes. The [report](migration/PHASE-6E2-REPORT.md) separates container motion, provisional media and measured discrepancies. All 126 detail geometry comparisons passed. Keep the 15 required original videos and the earlier rights, interaction and calibration gates. D075 closes the 6E milestone.
+
+## Phase 6F Contact, Resume and Playground
+
+Contact preview and labels, Resume reveals and controls, and isolated Playground entry, pan and release are implemented locally. TypeScript, lint, 56 functional checks and 27 comparisons passed after affected reruns. Four CDP cases skipped outside Chromium. See the [report and proposed 6G priorities](migration/PHASE-6F-REPORT.md). Keep all outstanding assets, links and device checks open. Approved under D076. The 1.63px release difference remains provisional.
+
+## Phase 6G approval and closure
+
+Corrected tablet menu metrics, CTA falloff, fallback heading and booking layout, temporary case title overflow and Resume link movement. See [coverage, exceptions and remaining gates](migration/PHASE-6G-REPORT.md). D077 approves 6G and one Phase 6 checkpoint. Final review reconciled all 41 functional exclusions. Carry physical-device validation, performance and media gates forward.

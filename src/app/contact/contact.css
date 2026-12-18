@@ -51,9 +51,45 @@
   letter-spacing: -.3px;
 }
 
-.contact-page-action svg { flex: 0 0 24px; transition: transform .18s ease-out; }
-.contact-page-action:is(:hover, :focus-visible) { border-bottom-color: var(--color-ink); }
-.contact-page-action:is(:hover, :focus-visible) svg { transform: translate(1px, -1px); }
+.contact-page-action { position: relative; }
+.contact-page-action svg { flex: 0 0 24px; }
+.contact-page-action > span { flex: 1; overflow: clip; height: 24px; }
+.contact-page-action > span > span { display: block; }
+.contact-page-action span[aria-hidden="true"] { margin-top: 10px; }
+.contact-page-action::after {
+  content: "";
+  position: absolute;
+  inset: auto 0 -1px;
+  height: 1px;
+  background: var(--color-ink);
+  transform-origin: left;
+  transform: scaleX(0);
+}
+
+.contact-page-action:focus-visible::after { transform: scaleX(1); }
+@media (hover: hover) and (pointer: fine) {
+  .contact-page-action:hover::after { transform: scaleX(1); }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .contact-page-action::after, .contact-page-action > span > span {
+    transition: transform 1s cubic-bezier(.18,.74,.22,1);
+  }
+  /* Stack two line boxes with a 10px gap. Align the second to the 24px mask bottom. */
+  .contact-page-action:focus-visible > span > span { transform: translateY(calc(14px - 200%)); }
+  @media (hover: hover) and (pointer: fine) {
+    .contact-page-action:hover > span > span { transform: translateY(calc(14px - 200%)); }
+  }
+}
+
+.contact-page-preview { overflow: clip; }
+.contact-preview-layer { position: absolute; inset: 0 0 auto; height: 120%; }
+@media (810px <= width < 1728px) {
+  .contact-preview-layer { top: -10%; }
+}
+
+.contact-page .home-contact-strip { display: flex; width: max-content; padding-inline-start: 10px; }
+.contact-page .home-contact-strip > * { display: flex; flex: none; gap: 10px; padding-right: 10px; }
 
 .contact-page-status {
   position: absolute;
@@ -135,5 +171,3 @@
   .contact-page-status ul { flex: none; gap: 300px; }
   .contact-page .home-contact-ticker { height: 460px; }
 }
-
-@media (prefers-reduced-motion: reduce) { .contact-page-action svg { transition: none; } }

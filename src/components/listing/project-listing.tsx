@@ -1,3 +1,4 @@
+import { ListingSurface } from "./listing-surface";
 import { HomeContact } from "@/components/home/home-contact";
 import { SiteFooter } from "@/components/layout/site-footer";
 import { SiteHeader } from "@/components/navigation/site-header";
@@ -21,14 +22,18 @@ function WorkCardBody({ project }: { project: ProjectPreview }) {
         <div className="listing-work-meta">
           <div className="listing-card-identity">
             <span className="listing-card-mark" data-media-state="provisional" data-source-asset={project.mark} aria-hidden="true" />
-            <h2 id={project.slug}>{project.title}</h2>
+            <h2 id={project.slug}><span>{project.title}</span></h2>
           </div>
           <p className="listing-work-industry">{project.industry}</p>
           <time dateTime={String(project.year)}>{project.year}</time>
         </div>
-        <ul className="listing-work-roles" data-motion-target="project-roles" aria-label="Project roles">
-          {project.roles.map(role => <li key={role}>{role}</li>)}
-        </ul>
+        <div className="listing-roles-window">
+          <div className="listing-roles-track">
+            <ul className="listing-work-roles" data-motion-target="project-roles" aria-label="Project roles">
+              {project.roles.map(role => <li key={role}>{role}</li>)}
+            </ul>
+          </div>
+        </div>
       </div>
     </>
   );
@@ -49,7 +54,7 @@ function CaseStudyCardBody({ project }: { project: CaseStudyProject }) {
         </dl>
       </div>
       <div className="listing-case-media" data-motion-target="case-study-media" data-media-state="provisional" aria-hidden="true">
-        <div className="listing-case-secondary" data-source-asset={project.preview} />
+        <div className="listing-case-secondary"><div data-source-asset={project.preview} /></div>
         <MediaFrame className="listing-case-primary">
           <div className="listing-case-artwork" data-source-asset={project.primary} />
         </MediaFrame>
@@ -87,9 +92,11 @@ export function ProjectListing({ kind }: { kind: ListingKind }) {
   return (
     <>
       <SiteHeader />
-      <main id="main-content" className={`listing-page listing-page-${kind}`} tabIndex={-1}>
+      <ListingSurface kind={kind}>
         <header className="listing-hero">
-          <h1 id="hero" data-motion-target="listing-title">{title}</h1>
+          <div className="listing-title-window">
+            <h1 id="hero" data-motion-target="listing-title">{title}</h1>
+          </div>
         </header>
         <section className="listing-projects" aria-labelledby="hero">
           <div className="listing-project-grid">
@@ -97,7 +104,7 @@ export function ProjectListing({ kind }: { kind: ListingKind }) {
           </div>
         </section>
         <HomeContact />
-      </main>
+      </ListingSurface>
       <SiteFooter backToTopHref="#main-content" />
     </>
   );

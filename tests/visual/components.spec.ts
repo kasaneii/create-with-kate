@@ -12,6 +12,7 @@ for (const width of [1920, 1440, 1280, 1024, 768, 430, 390, 375, 320]) {
     await page.setViewportSize({ width, height });
     await page.goto("/dev/components");
     await page.evaluate(() => document.fonts.ready);
+    await page.locator(".site-header").evaluate(node => Promise.all(node.getAnimations().map(animation => animation.finished)));
     const migration = "docs/migration";
     if (width === 1440 || width === 390) {
       await page.screenshot({ path: path.join(output, "gallery.png"), fullPage: true });
@@ -24,6 +25,8 @@ for (const width of [1920, 1440, 1280, 1024, 768, 430, 390, 375, 320]) {
       await page.getByRole("button", { name: "Open menu" }).click();
       await page.evaluate(() => document.fonts.ready);
       const panel = page.locator(".menu-panel");
+      await expect(panel).toHaveCSS("transform", "none");
+      await expect(panel.locator("ul")).toHaveCSS("transform", "none");
       await panel.screenshot({ path: path.join(output, "menu-preview.png"), animations: "disabled" });
       await sharp(sourceMenu).extract({ left: width - panelWidth, top: 0, width: panelWidth, height }).toFile(path.join(output, "menu-reference.png"));
       const firstLink = await panel.getByRole("link", { name: "Home", exact: true }).boundingBox();

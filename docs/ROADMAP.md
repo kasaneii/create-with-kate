@@ -13,7 +13,7 @@ For every phase: review changes, run applicable checks, update the decision/prog
 | 3 — Design system and global components | 2–3 | Not started |
 | 4 — Homepage | 3–4 | Not started |
 | 5 — Inner pages | 3–4 | Not started; 19 inner pages across seven templates |
-| 6 — Animations and interactions | 3–5 | Not started |
+| 6 — Animations and interactions | 3–5 | Approved and closed under D077 |
 | 7 — Responsive verification | 1.5–2.5 | Not started |
 | 8 — SEO, accessibility, performance | 1.5–2.5 | Not started |
 | 9 — QA and visual comparison | 2–4.5 | Not started |
@@ -90,14 +90,14 @@ Checkpoint: approve page coverage; do not invent pages when the audit finds none
 Batch sequence under D056: 5A Work and Case Studies listings; 5B shared detail template and representative details; 5C remaining details; 5D Contact and Resume; 5E Playground; 5F cross-browser QA and closure. The [Phase 5A report](migration/PHASE-5A-REPORT.md) maps all 19 valid inner routes. The owner approved 5A. The [Phase 5B report](migration/PHASE-5B-REPORT.md) records the two representative detail pages and recommended 5C sequence. The [5B.1 refinement](migration/PHASE-5B-REFINEMENT.md) records the corrected typography and documents reuse of the two templates. The owner approved both 5B phases. The [Phase 5C.1 report](migration/PHASE-5C1-REPORT.md) maps the 12 remaining detail routes into three four-route batches. Phase 5C.1 is approved. The [Phase 5C.2 report](migration/PHASE-5C2-REPORT.md) documents the second four Work detail pages. Phase 5C.2 is approved. The [Phase 5C.3 report](migration/PHASE-5C3-REPORT.md) records all 14 project details. Phase 5D activated both owner-approved Work wraparound destinations and implemented Contact and Resume. See the [Phase 5D report](migration/PHASE-5D-REPORT.md). Phase 5D is approved. Phase 5E implements Playground and restores the standalone Résumé footer behavior under D065. The [Phase 5E report](migration/PHASE-5E-REPORT.md) records validation across nine widths and readiness across all 20 audited routes. The owner approved 5E under D066. The [Phase 5F report](migration/PHASE-5F-REPORT.md) records QA and outstanding requirements. Phase 5 is structurally closed under D067. The [closure](migration/PHASE-5-CLOSURE.md) records the authorized checkpoint and the Phase 6 authorization gate.
 
 ## Phase 6 — GSAP Animations and Interactions
-Dependencies: approved page foundations and measured interaction specifications.
-- [ ] Implement verified effects with scoped ownership and lifecycle cleanup.
-- [ ] Complete confirmed Lenis/ScrollTrigger integration with one provider/ticker and cleanup; add SplitText only if separately justified and approved.
-- [ ] Validate thresholds, timing, easing, sequence, hover/touch, scroll, and resize behavior.
-- [ ] Provide reduced-motion behavior without hiding required content.
-- [ ] Test route navigation, remounts, focus, and cleanup for leaks or duplicate effects.
-Deliverables: completed interaction inventory with verification evidence, Phase 6 report.
-Checkpoint: approve functional and motion parity before responsive consolidation.
+
+D069 approves the [6A foundation and motion map](migration/PHASE-6A-REPORT.md). D071 approves [6B](migration/PHASE-6B-REPORT.md) and its [refinement](migration/PHASE-6B-REFINEMENT.md). [6C Showreel, Work History and Recent Works](migration/PHASE-6C-REPORT.md) is approved under D072. [6D remaining homepage motion](migration/PHASE-6D-REPORT.md) is approved under D073. [6E.1 listing motion](migration/PHASE-6E1-REPORT.md) is approved under D074. [6E.2 shared detail motion](migration/PHASE-6E2-REPORT.md) is approved under D075. [6F Contact, Resume and Playground](migration/PHASE-6F-REPORT.md) is approved under D076. [Phase 6G calibration and QA](migration/PHASE-6G-REPORT.md) is approved. [Phase 6 is closed](migration/PHASE-6-CLOSURE.md) under D077. Phase 7 awaits separate approval.
+
+- [x] Scope page and shared effects to their owners with cleanup and reduced-motion handling.
+- [x] Integrate Lenis and ScrollTrigger through one provider and ticker.
+- [x] Verify media-independent threshold, timing, route, focus, resize and interaction behavior across the approved matrix.
+
+The [closure record](migration/PHASE-6-CLOSURE.md) carries forward A16 playback, fitted effects, physical input and performance gates.
 
 ## Phase 7 — Responsive Development
 Dependencies: implemented routes/interactions and audited breakpoint matrix.

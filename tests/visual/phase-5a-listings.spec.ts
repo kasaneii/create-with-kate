@@ -4,6 +4,9 @@ import sharp from "sharp";
 import { expect, test } from "@playwright/test";
 import { referenceManifest, referenceViewports, verifyReference } from "../helpers/references";
 
+// Measure the untransformed frames independently of entrance progress.
+test.use({ reducedMotion: "reduce" });
+
 type Rect = { x: number; y: number; width: number; height: number };
 type AuditNode = { tag: string; name: string | null; href: string | null; text: string; rect: Rect };
 
@@ -12,7 +15,7 @@ for (const route of ["work", "case-study"]) {
     const { width } = viewport;
     test(route + " listing geometry at " + width + "px", async ({ page }) => {
       const routePath = "/" + route;
-      const output = path.join(".git", "phase5a", "visual", route, String(width));
+      const output = path.join(".git", "phase6e1", "visual", route, String(width));
       const auditFile = "docs/migration/evidence/viewports/" + route + "/" + width + ".json";
       const audit = JSON.parse(await readFile(auditFile, "utf8")) as { nodes: AuditNode[]; scroll: { height: number } };
       const capture = referenceManifest.captures.find(item => item.route === routePath && item.width === width && item.state === "revealed-full-page");

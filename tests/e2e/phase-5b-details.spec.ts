@@ -9,6 +9,7 @@ test("listing cards open the two implemented audited detail routes", async ({ pa
     await expect(page).toHaveURL(/#hero$/);
     await expect(page.getByRole("heading", { level: 1 })).toHaveText(title);
     await expect(page.locator("#hero")).toBeVisible();
+    await expect(page.locator(".project-detail[data-roles-running]")).toHaveCount(1);
   }
 });
 

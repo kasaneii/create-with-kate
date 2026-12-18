@@ -115,3 +115,7 @@ D055 approves the homepage structure and Phase 4E refinements and authorizes the
 ## Phase 5 structural closure
 
 D067 approves Phase 5F and the single Phase 5 checkpoint on migration/framer-to-nextjs. All 20 audited public routes are structurally implemented. Preserve the approved responsive and navigation corrections and the outstanding asset, font, external link and motion requirements in docs/migration/PHASE-5-CLOSURE.md. Phase 6 requires explicit implementation authorization.
+
+## Phase 6 closure
+
+D077 approves the Phase 6 motion checkpoint. Preserve the single Lenis provider at .0775, GSAP ticker synchronization, reduced-motion behavior and interaction fixes in docs/migration/PHASE-6-CLOSURE.md. Preserve the media, rights, hardware and performance gates. Phase 7 awaits explicit instruction.

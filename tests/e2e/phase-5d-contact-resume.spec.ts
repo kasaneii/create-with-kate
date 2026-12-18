@@ -26,6 +26,8 @@ test("Contact preserves the five audited actions and the internal return link", 
   await top.focus();
   await top.press("Enter");
   await expect(page).toHaveURL(/\/contact#hero$/);
+  await expect(page.locator("#hero")).toBeFocused();
+  await expect.poll(() => page.evaluate(() => scrollY)).toBe(0);
 });
 
 test("Resume anchors work by pointer and keyboard and copy preserves the published email", async ({ page }) => {

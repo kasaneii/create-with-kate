@@ -8,7 +8,11 @@ export function HomeTestimonials() {
     <section className="home-testimonials" aria-labelledby="home-testimonials-title">
       <div className="home-testimonial-stage" data-motion-target="testimonial-sticky">
         <div className="home-testimonial-heading">
-          <SectionHeading id="home-testimonials-title" className="home-testimonial-title">Testimonial&copy; - Reviews</SectionHeading>
+          <div className="home-review-window">
+            <div className="home-review-track">
+              <SectionHeading id="home-testimonials-title" className="home-testimonial-title">Testimonial&copy; - Reviews</SectionHeading>
+            </div>
+          </div>
           <ul className="home-testimonial-labels" role="list">
             <li>DON&rsquo;T JUST TAKE MY WORD FOR IT</li><li>KIND WORDS</li><li>STORIES FROM CLIENTS</li>
           </ul>

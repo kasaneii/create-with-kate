@@ -209,3 +209,63 @@ D038 remains restricted to the same two development-only transitive packages. ES
 | ID | Decision | Consequence |
 | --- | --- | --- |
 | D067 | Owner approves Phase 5F and closes Phase 5 as a structural checkpoint | Accept all 20 routes and the final validation, including the Firefox grid correction. Create one checkpoint with the authorized message and push only the migration branch as kasaneii. Carry all release requirements forward. Phase 6 requires separate implementation authorization. |
+
+## Phase 6A authorization, 2026-12-12
+
+| ID | Decision | Scope |
+| --- | --- | --- |
+| D068 | Owner approves Phase 5 checkpoint 22542a9 and authorizes the Phase 6 motion inventory and global implementation only | Preserve all 20 routes and their approved layouts. Only measured global motion, scrolling and targeted QA are in scope. Keep original asset and licensing requirements. No Phase 6B, Git checkpoint or deployment without a separate instruction. |
+
+## Phase 6A approval and 6B authorization, 2026-12-12
+
+| ID | Decision | Scope |
+| --- | --- | --- |
+| D069 | Owner approves [6A](migration/PHASE-6A-REPORT.md) and authorizes Hero and Introduction motion only | Accept one Lenis instance at .0775 on the shared GSAP ticker, header and menu motion, route-specific scrolling, focus, fragment navigation, reduced motion and cleanup. Retain the full-width mobile menu. Accepted 60 functional and 18 visual passes, nine widths, .344px maximum measured Phase 5 difference, 1,250 references and six Hero hashes. Timings remain provisional. Review the 3.59px menu Y difference at 1024px in 6G. No artificial shared transitions, 6C, Git checkpoint or deployment. |
+
+## Phase 6B provisional approval, 2026-12-13
+
+| ID | Decision | Scope |
+| --- | --- | --- |
+| D070 | Owner provisionally accepts the [6B implementation and validation](migration/PHASE-6B-REPORT.md) and authorizes targeted 6B.1 refinement | Preserve the existing motion architecture and entrances. Investigate sticky release, canvas cost and texture. Composition, grain and fitted timings remain provisional. Defer the 1024px menu discrepancy to 6G. No 6C or Git checkpoint. |
+
+## Phase 6B and 6B.1 approval, 2026-12-13
+
+| ID | Decision | Scope |
+| --- | --- | --- |
+| D071 | Owner approves [6B](migration/PHASE-6B-REPORT.md) and [6B.1 measurements and validation](migration/PHASE-6B-REFINEMENT.md) without another refinement batch. Authorizes Showreel, Work History and Recent Works only. | Preserve native sticky release, both anchors, optimized pixel writes and cached grain. Keep dark-area contrast, wave phase, timings and 3.59px menu difference at 1024px for 6G. Profile physical devices and ~32ms intervals at 2560px in Phase 8. Maintain all media gates. No ticker animation, 6D, Git checkpoint or deployment. |
+
+## Phase 6C approval, 2026-12-13
+
+| ID | Decision | Scope |
+| --- | --- | --- |
+| D072 | Owner approves [6C implementation and validation](migration/PHASE-6C-REPORT.md), including the .22px settled maximum and .83px Introduction release difference. No refinement batch required. | Authorizes [6D](migration/PHASE-6D-REPORT.md) only. Preserve the provider, Hero, Introduction and project interactions. Carry Showreel reversal and intermediate heading timing to 6G. Keep all 15 original videos mandatory and all unresolved rights gates. No 6E, checkpoint or deployment. |
+
+## Phase 6D approval and Phase 6E.1 scope
+
+| ID | Decision | Scope |
+| --- | --- | --- |
+| D073 | Owner approves [6D](migration/PHASE-6D-REPORT.md), including 51 functional and 18 layout passes, .58px maximum, integrity, Firefox fragment and WebKit anchoring fixes. The local CTA gradient remains provisional. No further 6D batch. | Authorizes [6E.1](migration/PHASE-6E1-REPORT.md) for Work and Case Studies listings only. Preserve the single GSAP and Lenis integration with .0775 lerp. All media requirements remain. No 6E.2, Git checkpoint or deployment. |
+
+## Phase 6E.1 approval and Phase 6E.2 scope
+
+| ID | Decision | Scope |
+| --- | --- | --- |
+| D074 | Owner approves [6E.1](migration/PHASE-6E1-REPORT.md), including 54 functional checks, 18 layout comparisons, maxima of .563/.453px, navigation and integrity. No further listing batch. | Authorizes [6E.2](migration/PHASE-6E2-REPORT.md) with Alex Carter and Upcountry first. Preserve both D067 wraparound links. Keep listing hover and Case Studies entrance calibration for 6G and all 15 original videos mandatory. No 6F, checkpoint or deployment. |
+
+## Phase 6E closure and 6F scope
+
+| ID | Decision | Scope |
+| --- | --- | --- |
+| D075 | Owner approves [6E.2](migration/PHASE-6E2-REPORT.md) and closes 6E without a refinement batch. Accepts all 14 routes, 93 functional passes, 126 detail and 18 listing comparisons, .556px adjusted maximum, integrity, wraparounds, responsive and history corrections. | Authorizes [6F](migration/PHASE-6F-REPORT.md) for Contact, Resume and Playground only. Preserve provisional artwork, playback and calibration, all 15 required videos and previous restrictions. No 6G, checkpoint or deployment. |
+
+## Phase 6F approval and 6G scope
+
+| ID | Decision | Scope |
+| --- | --- | --- |
+| D076 | Owner approves [6F](migration/PHASE-6F-REPORT.md), including 56 functional passes, four Chromium protocol exclusions, 27 comparisons, 99 responsive checks and .164/.391/.125px settled maxima. Provisionally accepts 147.86 vs 149.49px after 120px drag. No further 6F batch. | Authorizes [6G calibration and QA](migration/PHASE-6G-REPORT.md) only. Hardware input and final inertia remain open. Separate approval for closure, Git checkpoint and Phase 7. |
+
+## Phase 6 final approval
+
+| ID | Decision | Scope |
+| --- | --- | --- |
+| D077 | Owner accepts [6G](migration/PHASE-6G-REPORT.md), including the corrected geometry and interactions, validation and documented exclusions. No further refinement batch required. | [Close Phase 6](migration/PHASE-6-CLOSURE.md) with one reviewed commit and a normal push to migration/framer-to-nextjs only. Retain provisional motion, all 15 required videos, rights and asset gates. Physical input moves to 7 and 9, broader profiling to 8. Phase 7 and deployment require separate authorization. |

@@ -49,12 +49,15 @@
 
 .playground-tiles {
   pointer-events: none;
+  position: absolute;
+  inset: 0;
+  transform: translate3d(var(--field-x), var(--field-y), 0);
 }
 
 .playground-tile {
   position: absolute;
-  inset-inline-start: calc(var(--tile-column) * var(--playground-pitch) + var(--field-x));
-  inset-block-start: calc(var(--tile-row) * var(--playground-pitch) + var(--field-y));
+  inset-inline-start: calc(var(--tile-column) * var(--playground-pitch));
+  inset-block-start: calc(var(--tile-row) * var(--playground-pitch));
   display: grid;
   place-items: center;
   width: var(--playground-tile-size);
@@ -88,4 +91,15 @@
 @media (810px <= width < 1200px) {
   .playground-shell .header-location { display: none; }
   .playground-shell .header-identity { font-size: 14px; line-height: 1.2; }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .playground-tile.is-revealing .playground-artwork {
+    animation: playground-rise 1.8s linear(0, .315 5.56%, .53 11.11%, .78 22.22%, .897 33.33%, .952 44.44%, .978 55.56%, .995 77.78%, 1);
+  }
+}
+
+@keyframes playground-rise {
+  from { transform: translateY(170px); }
+  to { transform: translateY(0); }
 }

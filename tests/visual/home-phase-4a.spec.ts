@@ -4,6 +4,9 @@ import sharp from "sharp";
 import { expect, test } from "@playwright/test";
 import { referenceManifest, referenceViewports, verifyReference } from "../helpers/references";
 
+// Static reference geometry must exclude the initial GSAP transforms.
+test.use({ reducedMotion: "reduce" });
+
 interface ReferenceNode {
   name: string | null;
   tag: string;
@@ -15,7 +18,7 @@ for (const viewport of referenceViewports) {
   test("Phase 4A section comparison at " + viewport.width + "px", async ({ page }) => {
     const { width, height } = viewport;
     await page.setViewportSize(viewport);
-    const output = path.resolve(".git/phase4a/visual", String(width));
+    const output = path.resolve(".git/phase6b1/geometry", String(width));
     await mkdir(output, { recursive: true });
     const response = await page.goto("/");
     expect(response?.status()).toBe(200);

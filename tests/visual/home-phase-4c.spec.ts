@@ -4,6 +4,8 @@ import sharp from "sharp";
 import { expect, test } from "@playwright/test";
 import { referenceManifest, referenceViewports, verifyReference } from "../helpers/references";
 
+test.use({ reducedMotion: "reduce" });
+
 interface Rect { x: number; y: number; width: number; height: number }
 interface ReferenceNode { name: string | null; tag: string; href: string | null; rect: Rect }
 
@@ -26,7 +28,7 @@ for (const viewport of referenceViewports) {
   test("Phase 4C section comparison at " + viewport.width + "px", async ({ page }) => {
     const { width } = viewport;
     await page.setViewportSize(viewport);
-    const output = path.resolve(".git/phase4c/visual", String(width));
+    const output = path.resolve(".git/phase6d/geometry-content", String(width));
     await mkdir(output, { recursive: true });
     await page.goto("/");
     await page.evaluate(() => document.fonts.ready);

@@ -11,6 +11,10 @@ const projectThumbnails = [
 export function HomeHero() {
   return (
     <section className="home-hero" aria-labelledby="home-title">
+      <div className="home-color-field" aria-hidden="true">
+        <canvas />
+        <div className="home-grain" />
+      </div>
       <Image
         alt=""
         className="home-hero-art"

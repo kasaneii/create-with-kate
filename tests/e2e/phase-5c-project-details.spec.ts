@@ -106,9 +106,15 @@ for (const project of projects) {
     const route = "/work/" + project.slug + "#hero";
     await page.goto("/work");
     const card = page.locator('a[href="' + route + '"]');
+    await page.evaluate(() => document.fonts.ready);
     await card.focus();
     await card.press("Enter");
     await expect(page).toHaveURL(url => url.pathname + url.hash === route);
+    await page.waitForLoadState("load");
+    await page.evaluate(() => document.fonts.ready);
+    await expect(page.locator(".project-detail[data-roles-running]")).toHaveCount(1);
+    await expect(page.locator(".detail-related .listing-roles-track")).toHaveCount(2);
+    await expect(page.locator("main video,main iframe")).toHaveCount(0);
     await expect(page.getByRole("heading", { name: project.heading, level: 1 })).toBeVisible();
     await expect(page.getByRole("banner", { name: "Site header" })).toBeVisible();
     await expect(page.locator(".site-footer")).toBeVisible();
@@ -125,7 +131,10 @@ for (const project of projects) {
       await link.press("Enter");
       await expect(page).toHaveURL(url => url.pathname + url.hash === destination);
       await expect(page.locator("#hero h1")).toBeVisible();
+      await page.waitForLoadState("load");
+      await page.evaluate(() => document.fonts.ready);
       await page.goBack();
+      await page.evaluate(() => document.fonts.ready);
       await expect(page).toHaveURL(url => url.pathname + url.hash === route);
     }
 
@@ -144,9 +153,15 @@ for (const study of studies) {
     const route = "/case-study/" + study.slug + "#hero";
     await page.goto("/case-study");
     const card = page.locator('a[href="' + route + '"]');
+    await page.evaluate(() => document.fonts.ready);
     await card.focus();
     await card.press("Enter");
     await expect(page).toHaveURL(url => url.pathname + url.hash === route);
+    await page.waitForLoadState("load");
+    await page.evaluate(() => document.fonts.ready);
+    await expect(page.locator(".project-detail[data-roles-running]")).toHaveCount(1);
+    await expect(page.locator(".detail-related .listing-roles-track")).toHaveCount(2);
+    await expect(page.locator("main video,main iframe")).toHaveCount(0);
     await expect(page.getByRole("heading", { name: study.heading, level: 1 })).toBeVisible();
     await expect(page.getByRole("banner", { name: "Site header" })).toBeVisible();
     await expect(page.locator(".site-footer")).toBeVisible();
@@ -163,8 +178,12 @@ for (const study of studies) {
       await link.press("Enter");
       await expect(page).toHaveURL(url => url.pathname + url.hash === destination);
       await expect(page.locator("#hero h1")).toBeVisible();
+      await page.waitForLoadState("load");
+      await page.evaluate(() => document.fonts.ready);
       await page.goBack();
       await expect(page).toHaveURL(url => url.pathname + url.hash === route);
+      await expect(page.locator(".project-detail[data-roles-running]")).toHaveCount(1);
+      await page.evaluate(() => document.fonts.ready);
     }
   });
 }
@@ -178,6 +197,7 @@ test("all project details expose copy and media geometry without scripts", async
       const work = prefix === "/work/";
       const response = await page.goto(baseURL + prefix + slug);
       expect(response?.status()).toBe(200);
+      await expect(page.locator("[data-roles-running], [data-glyph], .listing-roles-copy")).toHaveCount(0);
       await expect(page.getByRole("heading", { name: work ? "Project Overview" : "Overview" })).toBeVisible();
       await expect(page.locator(".detail-gallery .detail-media")).toHaveCount(work ? 6 : 5);
       await expect(page.locator("main video, main iframe")).toHaveCount(0);

@@ -6,7 +6,7 @@ const labels = ["JOURNEY BEHIND", "EXPERIENCE", "CRAFTING IMPACT", "STORY OF GRO
 export function HomeWorkHistory() {
   return (
     <section className="home-work-history" aria-labelledby="home-work-history-title">
-      <HomeSectionHeading id="home-work-history-title" title="Work History" labels={labels} />
+      <HomeSectionHeading reveal id="home-work-history-title" title="Work History" labels={labels} />
       <ol className="home-history-list" role="list">
         {workHistory.map(({ title, company, dates, summary, quote }, index) => (
           <li key={company} className="home-history-row" tabIndex={0}>

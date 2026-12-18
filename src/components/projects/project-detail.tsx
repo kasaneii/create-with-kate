@@ -1,3 +1,4 @@
+import { DetailMotion } from "./detail-motion";
 import { HomeContact } from "@/components/home/home-contact";
 import { SiteFooter } from "@/components/layout/site-footer";
 import { ProjectPreviewCard } from "@/components/listing/project-listing";
@@ -73,7 +74,7 @@ function ProjectEditorial({ section }: { section: EditorialSection }) {
       <div className="detail-editorial-copy">
         <p className="detail-editorial-lead">{section.lead}</p>
         <p>{section.body}</p>
-        {section.website && <a className="detail-project-button" href={section.website}>See live project <ArrowIcon /></a>}
+        {section.website && <a className="detail-project-button" href={section.website}><span className="detail-button-mask"><span>See live project</span></span> <ArrowIcon /></a>}
       </div>
     </section>
   );
@@ -86,13 +87,15 @@ function CaseBody({ detail }: { detail: CaseDetail }) {
         <h1 id="project-title">{detail.heading}</h1>
         <ProjectFacts detail={detail} />
       </section>
-      <div className="detail-case-body">
-        <ProjectEditorial section={detail.overview} />
-        <div className="detail-case-panel">
-          <MediaGallery media={detail.opening} />
-          <ProjectEditorial section={detail.challenges} />
-          <MediaGallery media={detail.closing} />
-          <ProjectEditorial section={detail.conclusion} />
+      <div className="detail-case-stage">
+        <div className="detail-case-body">
+          <ProjectEditorial section={detail.overview} />
+          <div className="detail-case-panel">
+            <MediaGallery media={detail.opening} />
+            <ProjectEditorial section={detail.challenges} />
+            <MediaGallery media={detail.closing} />
+            <ProjectEditorial section={detail.conclusion} />
+          </div>
         </div>
       </div>
     </>
@@ -131,7 +134,8 @@ export function ProjectDetail({ detail }: { detail: Detail }) {
   return (
     <>
       <SiteHeader />
-      <main id="main-content" className={`project-detail project-detail-${detail.kind === "work" ? "work" : "case"}`} data-project={detail.slug} tabIndex={-1}>
+      <main id="main-content" className={`project-detail project-detail-${detail.kind === "work" ? "work" : "case"}`} data-project={detail.slug} data-detail-motion="" tabIndex={-1}>
+        <DetailMotion key={detail.slug} work={detail.kind === "work"} />
         {detail.kind === "work" ? <WorkBody detail={detail} /> : <CaseBody detail={detail} />}
         <RelatedProjects detail={detail} />
         <HomeContact showTicker={detail.kind !== "work"} />

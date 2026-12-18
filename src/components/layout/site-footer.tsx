@@ -1,3 +1,5 @@
+import { FooterSurface } from "./footer-surface";
+
 const links = [
   { label: "See my work", href: "/work" },
   { label: "Pieces of the Process", href: "/playground" },
@@ -24,7 +26,7 @@ function FooterTile({ link, href = link.href }: { link: (typeof links)[number]; 
 
 export function SiteFooter({ backToTopHref = "/" }: { backToTopHref?: string }) {
   return (
-    <footer className="site-footer" aria-label="Site footer">
+    <FooterSurface>
       <div className="footer-grid">
         <p className="footer-brand" aria-hidden="true">Create with Kate</p>
         <div className="footer-featured">
@@ -39,6 +41,6 @@ export function SiteFooter({ backToTopHref = "/" }: { backToTopHref?: string }) 
           </div>
         </div>
       </div>
-    </footer>
+    </FooterSurface>
   );
 }

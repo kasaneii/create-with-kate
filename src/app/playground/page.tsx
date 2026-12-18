@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { ViewportBlur } from "@/components/inner-pages/viewport-blur";
 import { SiteHeader } from "@/components/navigation/site-header";
 import { PlaygroundField } from "./playground-field";
 import "./playground.css";
@@ -15,6 +16,7 @@ export default function PlaygroundPage() {
         </div>
         <PlaygroundField />
       </main>
+      <ViewportBlur />
     </div>
   );
 }

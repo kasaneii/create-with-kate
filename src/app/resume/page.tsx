@@ -6,6 +6,7 @@ import { ResumeCopyEmail, ResumeNavigation } from "@/components/inner-pages/resu
 import { about, contactActions, contract, education, experience, introContact, recommendations, skills, stack, work } from "@/components/inner-pages/resume-data";
 import { SiteHeader } from "@/components/navigation/site-header";
 import { ArrowIcon } from "@/components/ui/elements";
+import { ResumeSurface } from "./resume-surface";
 import "./resume.css";
 
 export const metadata: Metadata = { title: "Resume \u2022 Designer & Developer \u2022 Kate Pearzel" };
@@ -62,7 +63,7 @@ function ResumeTimeline({ items, academic = false }: { items: readonly TimelineE
 
 export default function ResumePage() {
   return (
-    <div className="resume-page">
+    <ResumeSurface>
       <SiteHeader />
       <ResumeNavigation />
       <main id="main-content" className="resume-content" tabIndex={-1}>
@@ -153,6 +154,6 @@ export default function ResumePage() {
           </ul>
         </ResumeSection>
       </main>
-    </div>
+    </ResumeSurface>
   );
 }

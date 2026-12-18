@@ -32,7 +32,6 @@
 .ph-clock { display:inline-block; white-space:nowrap; font:500 12px/16.8px var(--font-sans); letter-spacing:-.48px; color:var(--color-clock); }
 .header-actions { display:flex; gap:20px; align-items:center; }
 .header-contact { font-weight:700; letter-spacing:-.64px; }
-.header-contact:hover { color:var(--color-action); }
 .identity-mobile { display:none; }
 .menu-trigger, .menu-close { position:relative; width:34px; height:20px; padding:0; border:0; background:transparent; flex-shrink:0; }
 .menu-trigger::after, .menu-close::after { content:""; position:absolute; inset:-12px -5px; }
@@ -41,7 +40,7 @@
 .menu-trigger span:nth-child(3) { left:10px; top:18px; }
 .site-menu { position:fixed; inset:0; width:100%; max-width:none; height:100%; max-height:none; margin:0; border:0; padding:0; background:transparent; color:var(--color-paper); z-index:var(--overlay-layer); }
 .site-menu[open] { display:flex; }
-.site-menu::backdrop { background:var(--overlay-fill); backdrop-filter:blur(5px); }
+.site-menu::backdrop { background:transparent; }
 .menu-backdrop { display:flex; justify-content:center; align-items:center; flex:1; border:0; background:transparent; }
 .menu-brand { font:700 28px/33.6px var(--font-display); letter-spacing:-.84px; }
 .menu-brand small { display:block; margin-top:4px; color:var(--color-muted); font:600 14px/16.8px var(--font-display); letter-spacing:-.56px; }
@@ -54,7 +53,6 @@
 .menu-list ul { margin:0; padding:0; list-style:none; display:flex; flex-direction:column; gap:6px; }
 .menu-list li { height:38px; }
 .menu-list a { display:inline-block; font:600 32px/38.4px var(--font-display); letter-spacing:-.96px; }
-.menu-list a:hover { color:var(--color-menu-hover); }
 .menu-details { margin-top:max(0px,calc(50vh - 430.8px)); padding:80px 0 40px 32px; }
 .menu-details .menu-label { margin-bottom:10px; }
 .menu-email { font:500 28px/33.6px var(--font-display); letter-spacing:-.84px; }
@@ -109,5 +107,88 @@
 @media (width < 810px) { .menu-details::before { left:-24px; right:-24px; } }
 
 @media (width >= 810px) {
- .menu-panel::before { content:""; position:fixed; inset:0 500px 0 auto; width:1px; background:rgba(155,155,155,.3); pointer-events:none; }
+ .menu-panel::before { content:""; position:absolute; inset:0 auto 0 0; width:1px; background:rgba(155,155,155,.3); pointer-events:none; }
+}
+
+/* The tablet menu uses smaller captions and vertically centers the second
+   group in the remaining space. Keep its contents scrollable at short heights. */
+@media (810px <= width < 1200px) {
+ .menu-panel { display:flex; flex-direction:column; }
+ .menu-list { flex:none; }
+ .menu-label { font-size:11px; line-height:1.2; letter-spacing:-.04em; }
+ .menu-details {
+  display:flex;
+  flex:1 0 auto;
+  flex-direction:column;
+  align-items:flex-start;
+  justify-content:center;
+  margin-top:0;
+  padding-block:48px;
+ }
+ .menu-location { font-size:14px; line-height:1.2; }
+ .menu-socials a { display:flex; align-items:center; min-height:22px; }
+}
+
+.site-header[data-scroll-with-page] { position:absolute; }
+
+/* The header uses the sampled entry curve from first paint, independent of hydration. */
+@keyframes header-entry {
+ from { opacity:.001; transform:translateY(-50px); }
+ to { opacity:1; transform:translateY(0); }
+}
+@media (scripting:enabled) and (prefers-reduced-motion:no-preference) {
+ .site-header:not([data-standalone], [data-entered]) {
+  animation:header-entry 1.5s linear(0,.13,.375,.61,.787,.903,.969,1.001,1.013,1.015,1.012,1.008,1.005,1.003,1.001,1) .5s backwards;
+ }
+}
+.native-menu { position:fixed; top:16px; right:16px; z-index:var(--overlay-layer); background:var(--color-ink); color:var(--color-paper); padding:8px; }
+.native-menu a { display:block; padding:8px; }
+@media (scripting:none) { .menu-trigger { visibility:hidden; } }
+
+.menu-surface {
+ display:flex;
+ width:100%;
+ height:100%;
+ overflow:clip;
+ background:var(--overlay-fill);
+ backdrop-filter:blur(5px);
+}
+.menu-backdrop { overflow:clip; }
+.rolling-label { overflow:clip; }
+.rolling-label > span { display:block; position:relative; }
+.menu-list .rolling-label { vertical-align:top; --roll-gap:10px; --roll-color:var(--color-menu-hover); }
+.header-contact { --roll-gap:10px; --roll-color:currentColor; }
+@media (hover:hover) and (pointer:fine) {
+ .menu-list a:is(:hover,:focus-visible) { color:var(--color-menu-hover); }
+ @media (prefers-reduced-motion:no-preference) {
+  .rolling-label > span { transition:transform .3s cubic-bezier(.42,0,.58,1); }
+  .rolling-label > span::after {
+   content:attr(data-label);
+   position:absolute;
+   inset-inline:0;
+   top:calc(100% + var(--roll-gap));
+   color:var(--roll-color);
+  }
+  .rolling-label:is(:hover,:focus-visible) > span { transform:translateY(calc(-100% - var(--roll-gap))); }
+  .menu-list a:is(:hover,:focus-visible) { color:inherit; }
+ }
+}
+
+/* Only the disc rotates. Tile size, label and link hit area stay fixed. */
+@media (prefers-reduced-motion: no-preference) {
+  .footer-tile { transition: backdrop-filter .75s cubic-bezier(.2,.9,.3,1); }
+  .footer-icon { transition: transform .75s cubic-bezier(.2,.9,.3,1); }
+  .footer-tile:focus-visible { --footer-turn: 180deg; --footer-blur: 15px; }
+  @media (hover: hover) and (pointer: fine) {
+    .footer-tile:hover { --footer-turn: 180deg; --footer-blur: 15px; }
+  }
+  .footer-tile { -webkit-backdrop-filter: blur(var(--footer-blur, 10px)); backdrop-filter: blur(var(--footer-blur, 10px)); }
+  .footer-icon { transform: rotate(var(--footer-turn, 0deg)); }
+}
+
+/* Keep document height stable during hydration and GSAP context reversion.
+   The 170px overlap lives in the transform on routes with a measured release. */
+@media (scripting: enabled) and (prefers-reduced-motion: no-preference) {
+  main:is(.home-page, .listing-page-work, .project-detail-work) + .site-footer,
+  .contact-page > main + .site-footer { margin-block-start: 0; }
 }

@@ -51,3 +51,7 @@ Phase 3 checks the gallery at nine reference widths and at each boundary plus th
 ## Phase 5 route matrix
 
 Run the standard Playwright configuration for the three browser engines. The Phase 5F route checks load each of the 20 audited routes at all nine original viewport sizes in development and output checks for HTTP status, redirect behavior, document width, landmarks, footers, internal links, anchor targets and third-party requests. Repeat against the production build with PW_SERVER_MODE=production. To select just those checks, pass phase-5f-route-matrix to the Playwright runner. Detailed original geometry comparisons use the separate Chromium visual configuration. The untouched Phase 2 whole-page pixel suite remains opt-in because artwork, fonts and motion are still provisional.
+
+## Motion regression coverage
+
+Use the [6G report](migration/PHASE-6G-REPORT.md) to separate route smoke, settled geometry and timed state evidence. Check the menu at 810 and 1200px boundaries, press and release during Resume opening, and verify 320px width during glyph entry and after scrolling to the booking control. Exercise a failed display font with JavaScript disabled. Development instrumentation is excluded from production. Never replace the audited captures with generated output.

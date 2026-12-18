@@ -1,9 +1,11 @@
 import type { Metadata } from "next";
+import { ViewportBlur } from "@/components/inner-pages/viewport-blur";
 import { ContactArtworkTicker } from "@/components/home/home-contact";
 import { ActionLink } from "@/components/inner-pages/action-link";
 import { SiteFooter } from "@/components/layout/site-footer";
 import { SiteHeader } from "@/components/navigation/site-header";
 import "@/app/home-contact.css";
+import { ContactContent } from "./contact-content";
 import "./contact.css";
 
 export const metadata: Metadata = { title: "Contact \u2022 Work With Kate Pearzel" };
@@ -23,15 +25,17 @@ export default function ContactPage() {
   return (
     <div className="contact-page">
       <SiteHeader contactHref="mailto:pearzelkate1300@gmail.com" />
-      <main id="main-content" tabIndex={-1}>
-        <section id="hero" className="contact-page-hero" aria-labelledby="contact-page-title">
+      <ContactContent>
+        <section id="hero" tabIndex={-1} className="contact-page-hero" aria-labelledby="contact-page-title">
           <div className="contact-page-top">
             <div className="contact-page-status" data-motion-target="contact-status">
               <ul role="list">{statuses.map(status => <li key={status}>{status}</li>)}</ul>
             </div>
-            <div className="contact-page-preview" aria-hidden="true" data-source-asset="asset-209" data-media-state="provisional" />
+            <div className="contact-page-preview" aria-hidden="true" data-source-asset="asset-209" data-media-state="provisional">
+              <div className="contact-preview-layer" />
+            </div>
             <ul className="contact-page-actions" role="list">
-              {actions.map(action => <li key={action.href}><ActionLink {...action} className="contact-page-action" /></li>)}
+              {actions.map(action => <li key={action.href}><ActionLink rollLabel {...action} className="contact-page-action" /></li>)}
             </ul>
           </div>
           <div className="contact-page-heading">
@@ -41,8 +45,9 @@ export default function ContactPage() {
         </section>
         <div className="contact-page-graphic" aria-hidden="true" data-source-asset="asset-025" data-media-state="provisional" />
         <ContactArtworkTicker />
-      </main>
+      </ContactContent>
       <SiteFooter backToTopHref="#hero" />
+      <ViewportBlur />
     </div>
   );
 }

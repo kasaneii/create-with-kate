@@ -45,6 +45,8 @@
 .resume-navigation[open] summary span { transform: rotate(45deg); }
 
 .resume-navigation nav {
+  position: relative;
+  isolation: isolate;
   display: flex;
   flex-wrap: wrap;
   justify-content: center;
@@ -217,4 +219,60 @@
 
 @media (width >= 1200px) {
   .resume-page { --resume-heading-size: 20px; --resume-meta-size: 14px; --resume-display-size: 16px; --resume-card-copy-size: 14px; }
+}
+
+.resume-profile-actions a { position: relative; }
+.resume-profile-actions a::after {
+  content: "";
+  position: absolute;
+  inset: auto 0 -1px;
+  height: 1px;
+  background: currentColor;
+  transform: scaleX(0);
+  transform-origin: left;
+}
+.resume-work-media { overflow: clip; }
+.resume-work-media::before { content: ""; display: block; height: 100%; background: var(--tile-fill); }
+/* Scale the backdrop alone so focus cannot move links between down and up. */
+.resume-navigation[open] nav { background: transparent; color: var(--color-paper); }
+.resume-navigation[open] nav::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  border-radius: inherit;
+  background: var(--color-ink);
+  pointer-events: none;
+}
+.resume-navigation[open] summary { background: var(--color-paper); color: var(--color-ink); }
+.resume-page .resume-navigation a:is(:hover, :focus-visible) { color: var(--color-paper); text-decoration: underline; }
+.resume-copy-status:not(.sr-only) { white-space: nowrap; }
+.resume-copy-email:is(:hover, :focus-visible) > span { color: var(--color-ink); }
+.resume-page :is(.resume-profile-actions a, .resume-profile-socials a, .resume-view-work, .resume-stack a):is(:hover, :focus-visible),
+.resume-stack a:is(:hover, :focus-visible) svg { color: #1d64ff; }
+.resume-profile-actions a:is(:hover, :focus-visible)::after { transform: scaleX(1); }
+.resume-work-card:is(:hover, :focus-visible) .resume-work-content { background: #1d64ff; color: var(--color-paper); }
+.resume-work-card:is(:hover, :focus-visible) p { color: var(--color-paper); }
+.resume-work-card:is(:hover, :focus-visible) svg { color: #0a0a0a; }
+
+@media (prefers-reduced-motion: no-preference) {
+  .resume-navigation summary span, .resume-work-content svg, .resume-work-media::before {
+    transition: transform .45s cubic-bezier(.2,.75,.25,1);
+  }
+  .resume-navigation[open] nav { animation: resume-nav-fade .4s ease-out; }
+  .resume-navigation[open] nav::before { animation: resume-nav-in .4s ease-out; }
+  .resume-navigation[open] nav:focus-within, .resume-navigation[open] nav:focus-within::before { animation: none; }
+  .resume-profile-actions a::after { transition: transform .7s cubic-bezier(.18,.74,.22,1); }
+  .resume-content :is(a, svg, .resume-work-content, .resume-work-content p, .resume-copy-email span) {
+    transition: color .24s, background-color .24s;
+  }
+  .resume-content .resume-work-content svg { transition: color .24s, transform .45s ease-out; }
+  .resume-work-card:is(:hover, :focus-visible) svg { transform: rotate(-45deg); }
+  .resume-work-card:is(:hover, :focus-visible) .resume-work-media::before { transform: scale(1.047); }
+}
+
+@keyframes resume-nav-fade { from { opacity: 0; } }
+@keyframes resume-nav-in {
+  from { scale: .855 1; }
+  to { scale: 1; }
 }

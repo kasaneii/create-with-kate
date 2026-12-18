@@ -22,22 +22,27 @@ const disciplines = [
 
 export function HomeIntroduction() {
   return (
-    <Section className="home-intro" id="introduction" aria-labelledby="home-intro-title">
-      <div className="home-experience">
-        <p className="home-years">3</p>
-        <SectionHeading id="home-intro-title">Years of Experience</SectionHeading>
-      </div>
-      <div className="home-profile">
-        <div className="home-profile-copy">
-          <span className="home-profile-label">MYSELF</span>
-          <p className="home-biography">{" ".repeat(30)}{biography}</p>
+    <>
+      {/* Both fragments must target the flow position even while the section is sticky. */}
+      <span className="home-intro-anchor" id="intro" tabIndex={-1} role="group" aria-labelledby="home-intro-title" />
+      <span className="home-intro-anchor" id="introduction" tabIndex={-1} role="group" aria-labelledby="home-intro-title" />
+      <Section className="home-intro" aria-labelledby="home-intro-title">
+        <div className="home-experience">
+          <p className="home-years">3</p>
+          <SectionHeading id="home-intro-title">Years of Experience</SectionHeading>
         </div>
-        <ul className="home-disciplines" aria-label="Disciplines">
-          {disciplines.map(discipline => (
-            <li key={discipline}><Tag variant="discipline">{discipline}</Tag></li>
-          ))}
-        </ul>
-      </div>
-    </Section>
+        <div className="home-profile">
+          <div className="home-profile-copy">
+            <span className="home-profile-label">MYSELF</span>
+            <p className="home-biography">{" ".repeat(30)}{biography}</p>
+          </div>
+          <ul className="home-disciplines" aria-label="Disciplines">
+            {disciplines.map(discipline => (
+              <li key={discipline}><Tag variant="discipline">{discipline}</Tag></li>
+            ))}
+          </ul>
+        </div>
+      </Section>
+    </>
   );
 }

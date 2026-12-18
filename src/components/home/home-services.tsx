@@ -8,10 +8,10 @@ const introduction = "Every project starts with your vision and ends with someth
 
 export function HomeServices() {
   return (
-    <section className="home-services" aria-labelledby="home-services-title">
-      <HomeSectionHeading id="home-services-title" title="Services" labels={labels} />
+    <section id="services" tabIndex={-1} className="home-services" aria-labelledby="home-services-title">
+      <HomeSectionHeading reveal id="home-services-title" title="Services" labels={labels} />
       <div className="home-services-panel">
-        <p className="home-services-intro">{introduction}</p>
+        <div className="home-service-mask"><p className="home-services-intro">{introduction}</p></div>
         <div className="home-services-list">
           {serviceOfferings.map(({ title, description, tags, asset }, index) => (
             <Fragment key={title}>
@@ -20,7 +20,7 @@ export function HomeServices() {
                 <p className="home-service-number" aria-hidden="true">0{index + 1}<span>.</span></p>
                 <h3>{title}</h3>
                 <div className="home-service-copy">
-                  <p>{description}</p>
+                  <div className="home-service-mask"><p>{description}</p></div>
                   <ul className="home-service-tags" role="list">
                     {tags.map(tag => <li key={tag}><Tag>{tag}</Tag></li>)}
                   </ul>

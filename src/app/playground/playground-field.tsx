@@ -1,6 +1,8 @@
 "use client";
 
-import { useEffect, useRef, useState, type CSSProperties, type KeyboardEvent, type PointerEvent } from "react";
+import { useCallback, useEffect, useLayoutEffect, useRef, useState, type CSSProperties } from "react";
+import { useGSAP } from "@/lib/animation/gsap";
+import { attachField, type Point } from "./field-motion";
 
 // Field order and intrinsic heights audited on /playground. Every original is 585px wide.
 const artwork = [
@@ -11,10 +13,6 @@ const artwork = [
 ] as const;
 
 const gap = 64;
-const wheelLimit = 120;
-const wheelSensitivity = 0.4;
-
-type Point = { x: number; y: number };
 type Frame = { width: number; height: number; pitch: number };
 const initialFrame: Frame = { width: 1920, height: 1000, pitch: 264 };
 
@@ -43,11 +41,11 @@ function artworkFor(column: number, row: number) {
   return artwork[Math.abs((column * 92821 + row * 12347) % artwork.length)]!;
 }
 
-function FieldTiles({ offset, frame }: { offset: Point; frame: Frame }) {
-  const firstColumn = Math.floor(-offset.x / frame.pitch);
-  const firstRow = Math.floor(-offset.y / frame.pitch);
-  const columns = Math.ceil(frame.width / frame.pitch) + 2;
-  const rows = Math.ceil(frame.height / frame.pitch) + 2;
+function FieldTiles({ origin, frame }: { origin: Point; frame: Frame }) {
+  const firstColumn = origin.x - 1;
+  const firstRow = origin.y - 1;
+  const columns = Math.ceil(frame.width / frame.pitch) + 3;
+  const rows = Math.ceil(frame.height / frame.pitch) + 3;
   const tiles = [];
 
   for (let row = firstRow; row < firstRow + rows; row++) {
@@ -71,7 +69,7 @@ function FieldTiles({ offset, frame }: { offset: Point; frame: Frame }) {
     <div
       className="playground-tiles"
       aria-hidden="true"
-      style={{ "--field-x": offset.x + "px", "--field-y": offset.y + "px" } as CSSProperties}
+      style={{ "--field-x": "0px", "--field-y": "0px" } as CSSProperties}
     >
       {tiles}
     </div>
@@ -80,75 +78,30 @@ function FieldTiles({ offset, frame }: { offset: Point; frame: Frame }) {
 
 export function PlaygroundField() {
   const field = useRef<HTMLDivElement>(null);
-  const pointer = useRef<(Point & { id: number }) | null>(null);
-  const [panning, setPanning] = useState(false);
-  const [offset, setOffset] = useState<Point>({ x: 0, y: 0 });
   const frame = useFieldFrame(field);
+  const pitch = useRef(initialFrame.pitch);
+  const offset = useRef<Point>({ x: 0, y: 0 });
+  const [origin, setOrigin] = useState<Point>({ x: 0, y: 0 });
+  const windowStart = useRef(origin);
 
-  useEffect(() => {
-    const node = field.current;
-    if (!node) return;
-    const wheelDistance = (delta: number) => Math.max(-wheelLimit, Math.min(wheelLimit, delta)) * wheelSensitivity;
-
-    function handleWheel(event: WheelEvent) {
-      if (event.ctrlKey || event.metaKey) return;
-      const mode = event.deltaMode;
-      const xUnit = mode === WheelEvent.DOM_DELTA_PAGE ? (node?.clientWidth ?? 1) : mode === WheelEvent.DOM_DELTA_LINE ? 16 : 1;
-      const yUnit = mode === WheelEvent.DOM_DELTA_PAGE ? (node?.clientHeight ?? 1) : mode === WheelEvent.DOM_DELTA_LINE ? 16 : 1;
-      event.preventDefault();
-      setOffset(current => ({
-        x: current.x - wheelDistance(event.deltaX * xUnit),
-        y: current.y - wheelDistance(event.deltaY * yUnit),
-      }));
+  // Reconcile only when a grid boundary is crossed. A one-tile buffer covers
+  // both directions while React mounts the next row or column.
+  const updateWindow = useCallback((position: Point) => {
+    offset.current = position;
+    const x = Math.floor(-position.x / pitch.current);
+    const y = Math.floor(-position.y / pitch.current);
+    if (x !== windowStart.current.x || y !== windowStart.current.y) {
+      windowStart.current = { x, y };
+      setOrigin(windowStart.current);
     }
-
-    node.addEventListener("wheel", handleWheel, { passive: false });
-    return () => {
-      node.removeEventListener("wheel", handleWheel);
-      const id = pointer.current?.id;
-      pointer.current = null;
-      if (id !== undefined && node.hasPointerCapture(id)) node.releasePointerCapture(id);
-    };
   }, []);
 
-  function beginPan(event: PointerEvent<HTMLDivElement>) {
-    if (!event.isPrimary || event.button !== 0 || pointer.current) return;
-    event.currentTarget.setPointerCapture(event.pointerId);
-    pointer.current = { id: event.pointerId, x: event.clientX, y: event.clientY };
-    setPanning(true);
-  }
+  useLayoutEffect(() => {
+    pitch.current = frame.pitch;
+    updateWindow(offset.current);
+  }, [frame.pitch, updateWindow]);
 
-  function movePan(event: PointerEvent<HTMLDivElement>) {
-    const previous = pointer.current;
-    if (!previous || previous.id !== event.pointerId) return;
-    const dx = event.clientX - previous.x;
-    const dy = event.clientY - previous.y;
-    pointer.current = { id: event.pointerId, x: event.clientX, y: event.clientY };
-    setOffset(current => ({ x: current.x + dx, y: current.y + dy }));
-  }
-
-  function endPan(event: PointerEvent<HTMLDivElement>) {
-    if (pointer.current?.id !== event.pointerId) return;
-    pointer.current = null;
-    setPanning(false);
-    if (event.currentTarget.hasPointerCapture(event.pointerId)) {
-      event.currentTarget.releasePointerCapture(event.pointerId);
-    }
-  }
-
-  function panByKey(event: KeyboardEvent<HTMLDivElement>) {
-    if (event.altKey || event.ctrlKey || event.metaKey || event.shiftKey) return;
-    const keys: Record<string, Point> = {
-      ArrowLeft: { x: 1, y: 0 },
-      ArrowRight: { x: -1, y: 0 },
-      ArrowUp: { x: 0, y: 1 },
-      ArrowDown: { x: 0, y: -1 },
-    };
-    const direction = keys[event.key];
-    if (!direction) return;
-    event.preventDefault();
-    setOffset(current => ({ x: current.x + direction.x * frame.pitch, y: current.y + direction.y * frame.pitch }));
-  }
+  useGSAP(() => attachField(field.current!, updateWindow), { scope: field });
 
   return (
     <>
@@ -161,15 +114,9 @@ export function PlaygroundField() {
         aria-describedby="playground-controls"
         tabIndex={0}
         data-native-scroll
-        data-panning={panning}
-        onPointerDown={beginPan}
-        onPointerMove={movePan}
-        onPointerUp={endPan}
-        onPointerCancel={endPan}
-        onLostPointerCapture={endPan}
-        onKeyDown={panByKey}
+        data-panning="false"
       >
-        <FieldTiles offset={offset} frame={frame} />
+        <FieldTiles origin={origin} frame={frame} />
       </div>
     </>
   );

@@ -24,7 +24,7 @@ for (const viewport of referenceViewports) {
   test("assembled homepage comparison at " + viewport.width + "px", async ({ page }) => {
     const { width } = viewport;
     await page.setViewportSize(viewport);
-    const output = path.resolve(".git/phase4e/visual", String(width));
+    const output = path.resolve(".git/phase6b1/assembly", String(width));
     await mkdir(output, { recursive: true });
     await page.goto("/");
     await page.evaluate(() => document.fonts.ready);
@@ -39,6 +39,9 @@ for (const viewport of referenceViewports) {
     };
     const footerStart = audit.nodes.findIndex(node => node.name === "CTA");
     const footer = audit.nodes.slice(footerStart).find(node => node.text?.startsWith("Create with Kate"));
+    await expect(page.getByRole("banner")).toHaveCSS("transform", "none");
+    await expect(page.locator(".home-loader")).toBeHidden();
+    await expect(page.locator(".home-statement")).toHaveCSS("transform", "none");
     const header = await page.getByRole("banner").boundingBox();
     const referenceHeader = audit.nodes[0]?.rect;
     expect(header?.height).toBe(referenceHeader?.height);

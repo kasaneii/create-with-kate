@@ -28,6 +28,8 @@ function RecentWorkCard({ project }: { project: (typeof recentWorks)[number] }) 
       <a className="home-recent-preview" href={project.href} aria-label={"View project: " + project.title}>
         <MediaFrame className="home-recent-frame">
           <div className="home-pending-media" data-media-state="provisional" data-source-asset={project.video}>
+            <div className="home-recent-poster" data-source-asset={"asset-" + project.asset} aria-hidden="true" />
+            <div className="home-recent-video" aria-hidden="true" />
             <div className="home-recent-video-box">
               {process.env.NODE_ENV === "development" && <span>Original project media pending</span>}
             </div>
@@ -46,8 +48,8 @@ function RecentWorkCard({ project }: { project: (typeof recentWorks)[number] }) 
         <div className="home-recent-facts">
           <div className="home-recent-facts-main">
             <div className="home-recent-facts-col">
-              <dl><dt>Live Site</dt><dd><TextLink href={project.liveUrl}>{project.site}</TextLink></dd></dl>
-              <TextLink className="home-recent-view" href={project.href} aria-label={"View project: " + project.title}>VIEW PROJECT</TextLink>
+              <dl><dt>Live Site</dt><dd><TextLink href={project.liveUrl}><span>{project.site}</span></TextLink></dd></dl>
+              <TextLink className="home-recent-view" href={project.href} aria-label={"View project: " + project.title}><span>VIEW PROJECT</span></TextLink>
             </div>
             <div className="home-recent-facts-col">
               <dl><dt>Industry</dt><dd>{project.industry}</dd></dl>
@@ -66,8 +68,8 @@ function RecentWorkCard({ project }: { project: (typeof recentWorks)[number] }) 
 
 export function HomeRecentWorks() {
   return (
-    <section className="home-recent" aria-labelledby="home-recent-title">
-      <HomeSectionHeading id="home-recent-title" title="Recent Works" labels={recentWorks.map(project => project.title)} />
+    <section id="works" tabIndex={-1} className="home-recent" aria-labelledby="home-recent-title">
+      <HomeSectionHeading reveal id="home-recent-title" title="Recent Works" labels={recentWorks.map(project => project.title)} />
       <div className="home-recent-list">
         {recentWorks.map(project => <RecentWorkCard key={project.href} project={project} />)}
         <TextLink className="home-recent-all" href="/work">See all works</TextLink>

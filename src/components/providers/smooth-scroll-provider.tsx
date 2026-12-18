@@ -2,6 +2,7 @@
 
 import { useEffect, useMemo, useRef, type ReactNode } from "react";
 import { usePathname } from "next/navigation";
+import { fragmentTravel } from "@/lib/animation/motion-curves";
 import Lenis from "lenis";
 import { gsap, ScrollTrigger, useGSAP } from "@/lib/animation/gsap";
 
@@ -57,14 +58,14 @@ export function SmoothScrollProvider({
       try {
         const lenis = new Lenis({
           autoRaf: false,
-          lerp: 0.1,
+          lerp: 0.0775,
           wheelMultiplier: 1,
           smoothWheel: true,
           syncTouch: false,
           orientation: "vertical",
           gestureOrientation: "vertical",
           autoResize: true,
-          anchors: true,
+          anchors: false,
           stopInertiaOnNavigate: true,
           respectReducedMotion: true,
           allowNestedScroll: false,
@@ -95,17 +96,39 @@ export function SmoothScrollProvider({
         instance.current?.start();
       };
     };
+    // Lenis' built-in anchor listener also allows the browser's immediate jump.
+    // Keep native behavior for modified clicks, other routes and reduced motion.
+    const followFragment = (event: MouseEvent) => {
+      const engine = instance.current;
+      if (!engine || locks.size || event.defaultPrevented || event.button !== 0 ||
+          event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
+      const link = event.target instanceof Element ? event.target.closest<HTMLAnchorElement>("a[href]") : null;
+      if (!link || link.hasAttribute("download") || (link.target && link.target !== "_self") ||
+          link.origin !== location.origin || link.pathname !== location.pathname ||
+          link.search !== location.search || !link.hash) return;
+
+      // Only enhance known, literal page IDs. Leave encoded and special fragments native.
+      const target = document.getElementById(link.hash.slice(1));
+      if (!target) return;
+      event.preventDefault();
+      if (location.hash !== link.hash) history.pushState(null, "", link.hash);
+      engine.reset();
+      target.focus({ preventScroll: true });
+      engine.scrollTo(target, { duration: .67, easing: fragmentTravel });
+    };
     const synchronize = () => {
       instance.current?.resize();
       instance.current?.reset();
       ScrollTrigger.refresh();
     };
+    window.addEventListener("click", followFragment);
     reduced.addEventListener("change", configure);
     window.addEventListener("pageshow", synchronize);
     window.addEventListener("popstate", synchronize);
     configure();
     return () => {
       disposed = true;
+      window.removeEventListener("click", followFragment);
       reduced.removeEventListener("change", configure);
       window.removeEventListener("pageshow", synchronize);
       window.removeEventListener("popstate", synchronize);

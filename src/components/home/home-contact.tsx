@@ -35,10 +35,12 @@ export function HomeContact({ showTicker = true }: { showTicker?: boolean }) {
 export function ContactArtworkTicker() {
   return (
     <div className="home-contact-ticker" aria-hidden="true" data-motion-target="contact-ticker" data-media-state="provisional">
-      <div className="home-contact-ticker-track">
-        {tickerFrames.map(({ asset, width, height }) => (
-          <div key={asset} data-source-asset={asset} style={{ width, height }} />
-        ))}
+      <div className="home-contact-strip">
+        <div className="home-contact-ticker-track">
+          {tickerFrames.map(({ asset, width, height }) => (
+            <div key={asset} data-source-asset={asset} style={{ width, height }} />
+          ))}
+        </div>
       </div>
     </div>
   );

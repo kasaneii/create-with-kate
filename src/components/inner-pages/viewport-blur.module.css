@@ -1,0 +1,14 @@
+.edge {
+  position: fixed;
+  inset: auto 0 0;
+  height: 150px;
+  pointer-events: none;
+  z-index: 9;
+}
+
+.edge span { position: absolute; inset: 0; }
+:focus-visible ~ .edge, :has(:focus-visible) ~ .edge { display: none; }
+
+@media (prefers-reduced-motion: reduce), (forced-colors: active), (prefers-reduced-transparency: reduce) {
+  .edge { display: none; }
+}

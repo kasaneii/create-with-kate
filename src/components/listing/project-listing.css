@@ -8,6 +8,8 @@
 .listing-page-case-study { --listing-heading-scale: 10.619cqw; }
 
 .listing-hero {
+  /* A transformed title can displace Chromium history restoration by up to 170px. */
+  overflow-anchor: none;
   container-type: inline-size;
   padding: 138px 12px 20px;
 }
@@ -99,7 +101,7 @@
 .listing-work-meta time { display: none; }
 .listing-work-meta :is(p, time) { margin: 0; color: var(--listing-copy-muted); }
 
-.listing-work-roles {
+.listing-work-roles, .listing-roles-copy {
   display: flex;
   gap: 10px;
   overflow: clip;
@@ -195,12 +197,6 @@
 @media (width < 810px) {
   .listing-page-work .home-contact-content { padding-block-end: 250px; }
 
-  .listing-page-case-study .booking-link-contact {
-    left: 50%;
-    transform: translateX(-50%);
-    margin-inline: 0;
-  }
-
   .listing-page-case-study .home-contact-labels {
     font-size: clamp(7px, 2.75vw, 9px);
   }
@@ -288,4 +284,110 @@
   }
 
   .listing-case-side { right: 31px; bottom: 148px; width: 300px; }
+}
+
+/* Keep fragment geometry on a stationary line while the ink rises inside it. */
+.listing-title-window { overflow: clip; }
+@media (scripting: enabled) and (prefers-reduced-motion: no-preference) {
+  .listing-hero h1:not(:target) {
+    animation: listing-rise 1.25s linear(0, .49 8%, .74 16%, .87 24%, .933 32%, .983 48%, .996 64%, 1) .12s backwards;
+  }
+  @media (prefers-contrast: no-preference) and (forced-colors: none) {
+    .listing-title-window { mask-image: linear-gradient(black 55%, transparent); }
+    .listing-hero h1 {
+      background: linear-gradient(0deg, transparent, rgb(0 0 0 / 40%) 159%);
+      background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+  }
+}
+@keyframes listing-rise {
+  from { transform: translateY(170px); }
+  to { transform: translateY(0); }
+}
+
+/* Shared by the Work listing and the related cards on project details. */
+:is(.listing-page-work, [data-detail-motion]) .listing-roles-window {
+  margin-top: 20px;
+  overflow-x: auto;
+  scrollbar-width: none;
+}
+[data-roles-running] .listing-roles-window { overflow: clip; }
+:is(.listing-page-work, [data-detail-motion]) .listing-roles-track {
+  display: flex;
+  width: max-content;
+  overflow-anchor: none;
+}
+/* Match the measured Inter Display glyph advances for each moving repeat. */
+[data-roles-running] .listing-roles-track > ul {
+  font-feature-settings: "salt", "ss01", "ss02", "ss03", "ss04", "ss07";
+}
+:is(.listing-page-work, [data-detail-motion]) .listing-roles-track > ul {
+  margin: 0;
+  padding-right: 10px;
+}
+:is(.listing-page-work, [data-detail-motion]) .listing-work-preview {
+  overflow: clip;
+  opacity: 0;
+}
+.listing-case-secondary > div {
+  /* The audit box includes the rotation. Keep that box and rotate the inset video. */
+  position: absolute;
+  inset: 4.22% 1.36%;
+  transform: rotate(-3deg);
+  border-radius: 12px;
+  overflow: clip;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  [data-primary-cards] .listing-card-link {
+    --work-ease: 1.4s cubic-bezier(.17,.8,.35,1);
+    --active: 0;
+  }
+  [data-primary-cards] .listing-work-poster {
+    transform: scale(calc(1.1 - .1 * var(--active)));
+    filter: blur(calc(10px * var(--active)));
+    transition: transform var(--work-ease), filter var(--work-ease);
+  }
+  [data-primary-cards] .listing-work-preview {
+    opacity: var(--active);
+    transform: scaleY(calc(1 + .10375 * var(--active)));
+    border-radius: calc(10px + 2px * var(--active));
+    transition: transform var(--work-ease), opacity var(--work-ease), border-radius var(--work-ease);
+  }
+  [data-primary-cards] .listing-work-meta h2 { overflow: clip; }
+  [data-primary-cards] .listing-work-meta h2 span {
+    display: block;
+    text-shadow: 0 calc(1lh + 4px) currentColor;
+    transform: translateY(calc((-1lh - 5px) * var(--active)));
+    transition: transform var(--work-ease);
+  }
+
+}
+
+@media (min-width: 1728px) and (prefers-reduced-motion: no-preference) {
+  .listing-page-case-study .listing-card-link {
+    --active: 0;
+    --case-spring: .85s linear(0, .04 3%, .14 6%, .41 12%, .635 15%, .81 18.5%, .982 24%, 1.075 29%, 1.094 35%, 1.041 47%, .991 65%, .997 82%, 1);
+  }
+  .listing-case-secondary {
+    transform: translateX(calc(-200px * var(--active)));
+    transition: transform var(--case-spring);
+  }
+  .listing-case-primary {
+    transform: rotate(calc(1deg * var(--active)));
+    transition: transform var(--case-spring);
+  }
+  .listing-case-side {
+    transform: rotate(calc(-3deg * var(--active)));
+    transition: transform var(--case-spring);
+  }
+
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  :is([data-primary-cards], .listing-page-case-study) .listing-card-link:focus-visible { --active: 1; }
+  @media (hover: hover) and (pointer: fine) {
+    :is([data-primary-cards], .listing-page-case-study) .listing-card-link:hover { --active: 1; }
+  }
 }

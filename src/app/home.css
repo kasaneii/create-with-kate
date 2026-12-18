@@ -182,3 +182,88 @@
   .home-experience .section-heading { align-self: stretch; flex: none; }
   .home-profile { gap: 48px; }
 }
+
+/* Phase 6B. The CSS color field is also the script-free canvas fallback. */
+.home-color-field {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background: radial-gradient(ellipse 90% 66% at 64% 110%,
+    #efff82 0 53%, #def38a 62%, #6293c7 75%, #1c3c82 85%, #171717 100%);
+}
+.home-color-field canvas, .home-grain { width: 100%; height: 100%; }
+.home-grain {
+  position: absolute;
+  inset: 0;
+  opacity: .05;
+  background-size: 200px auto;
+  background-repeat: repeat;
+}
+.home-loader, .hero-pointer { position: fixed; pointer-events: none; }
+.hero-pointer {
+  z-index: 8;
+  inset: 0 auto auto 0;
+  width: 16px;
+  height: 16px;
+  border-radius: 50%;
+  background: #7c7c7c;
+  opacity: 0;
+}
+.home-loader {
+  display: none;
+  inset: 0;
+  z-index: 11;
+  place-items: center;
+  overflow: clip;
+  color: var(--color-paper);
+  background: var(--color-ink);
+  visibility: hidden;
+}
+.loader-label {
+  text-align: center;
+  font: 700 clamp(28px, 8.2vw, 32px)/1.2 var(--font-display);
+  letter-spacing: -.03em;
+}
+.loader-label small {
+  display: block;
+  margin-top: 4px;
+  font: 600 9px/1.2 var(--font-display);
+  letter-spacing: -.04em;
+  color: var(--color-muted);
+}
+@media (width >= 810px) {
+  .loader-label { font-size: 48px; }
+  .loader-label small { font-size: 14px; }
+}
+@keyframes loader-safety {
+  from, to { visibility: visible; }
+}
+@media (scripting: enabled) and (prefers-reduced-motion: no-preference) {
+  .home-loader:not([hidden]) {
+    display: grid;
+    animation: loader-safety 3.6s;
+  }
+}
+.home-page:has(:target) .home-loader, body:has(:focus-visible) .home-loader { display: none; }
+/* A sticky layer must not become the browser's scroll anchor when it is
+   enabled during hydration. Firefox otherwise pulls later fragments to Intro. */
+@media (width >= 1728px) and (prefers-reduced-motion: no-preference) {
+  .home-intro { overflow-anchor: none; }
+}
+.home-intro.intro-sticky { position: sticky; top: 0; z-index: 0; }
+.home-intro.intro-sticky .home-experience { position: sticky; top: 100px; align-self: start; }
+
+.home-loader:not([data-ready]) .loader-label { visibility: hidden; }
+.home-loader::after {
+  content: "";
+  position: absolute;
+  inset: -20%;
+  background: var(--loader-noise) repeat;
+  filter: invert(1);
+  opacity: .027;
+  animation: loader-grain 1s steps(5) infinite;
+}
+@keyframes loader-grain { to { transform: translate(10%, -10%); } }
+.home-intro-anchor { position: absolute; }
+/* Later opaque sections paint above the sticky Introduction even when unpositioned. */
+.home-intro.intro-sticky ~ section { isolation: isolate; }

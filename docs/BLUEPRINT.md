@@ -64,7 +64,7 @@ Map 296 retained downloads to licensed production assets after approval. Resolve
 
 ## Final review — 2026-12-10
 The complete media map has 28 Mux references (14 details, 14 previews) plus the downloaded showreel. These are not a verified master-file count. Use [video register](migration/video-inventory.json), [rights review](migration/11-RIGHTS-REVIEW.md) and [storage plan](migration/10-STORAGE-PLAN.md). General Sans requires closed-source license handling; other identified families have upstream OFL evidence with exact-file provenance still to verify.
-Upcountry width:200% overflow and broken endpoint links are approved repairs in principle. Endpoint destinations remain unverified. Non-disruptive accessibility is approved; materially visual changes remain separate. Exact motion calibration may occur in Phase 6, with five families requiring targeted investigation before acceptance. D036 explicitly authorizes Phase 2 foundation; further phases remain gated.
+Phase 5 repaired Upcountry overflow and implemented the owner-approved LumenVoice and Techsourcify wraparound links. Non-disruptive accessibility is approved; materially visual changes remain separate. Exact motion calibration may occur in Phase 6, with five families requiring targeted investigation before acceptance. D036 explicitly authorizes Phase 2 foundation; further phases remain gated.
 
 ## Final approval and dependency sequencing
 The owner explicitly resequenced original-video delivery: Phase 2 initialization and non-video-dependent development may proceed after the separate start instruction. All original 15 videos remain mandatory. The 28 Mux references comprise 14 details and 14 previews plus one downloaded showreel; they do not establish 29 distinct masters. Export mapping, original delivery, total original size and production hosting remain unresolved. Do not substitute unrelated footage or permanent screenshot replacements, depend permanently on Mux without approval, mark video-dependent sections complete before integration/validation, or approve deployment with mandatory videos unresolved.
@@ -72,8 +72,12 @@ A/B/C storage separation is approved. Reviewed documentation/manifests/reusable 
 
 ## Phase 2 implemented foundation
 
-See [actual architecture](ARCHITECTURE.md), [animation conventions](ANIMATION-GUIDELINES.md) and [testing setup](TESTING-GUIDELINES.md). Next 16.5.1 / React 19.3.1 / strict TypeScript 6.0.3 / Tailwind 4.3.5 are pinned. Root content remains server-rendered with a narrow Lenis provider. Only / and the framework not-found response exist. Tested production output excludes the audit material and browser/testing dependencies. No unreviewed font or media was copied.
+See [actual architecture](ARCHITECTURE.md), [animation conventions](ANIMATION-GUIDELINES.md) and [testing setup](TESTING-GUIDELINES.md). Next 16.5.1 / React 19.3.1 / strict TypeScript 6.0.3 / Tailwind 4.3.5 are pinned. Root content remains server-rendered with a narrow Lenis provider. At the Phase 2 checkpoint only the root and framework 404 existed. Tested production output excludes the audit material and browser/testing dependencies. No unreviewed font or media was copied.
 
-Phase 2 final approval, dependency maintenance, exact intentional skips and the nine-file reference reconciliation are recorded in [closure](migration/PHASE-2-CLOSURE.md). Original media, rights, endpoint destinations, backup, final motion and external integration visibility remain unresolved.
+Phase 2 final approval, dependency maintenance, exact intentional skips and the nine-file reference reconciliation are recorded in [closure](migration/PHASE-2-CLOSURE.md). Original media, outstanding rights, external destinations, backup and integration visibility remain unresolved.
 
-Phase 3 establishes local OFL typography, source breakpoints and global primitives. The interactive gallery is the review surface for shared components. Production portfolio route assembly remains scheduled for Phases 4 and 5. [Design system](DESIGN-SYSTEM.md)
+Phase 3 establishes local OFL typography, source breakpoints and global primitives. The interactive gallery is the review surface for shared components. Phases 4 and 5 assembled the homepage and all inner routes. [Design system](DESIGN-SYSTEM.md)
+
+## Approved Phase 6 architecture
+
+All 20 routes use the shared [architecture](ARCHITECTURE.md) with scoped motion and a single GSAP-driven Lenis owner. [Phase 6 closure](migration/PHASE-6-CLOSURE.md) records the 16 family statuses, provisional effects and release gates. Preserve all mandatory videos and defer new responsive work until Phase 7 authorization.

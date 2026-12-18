@@ -128,7 +128,6 @@
   place-items: center;
 }
 
-.home-tool-link:hover { background: var(--tile-fill); }
 
 .home-tool-mark {
   display: grid;
@@ -334,4 +333,107 @@
   .home-testimonial-group { gap: 420px; }
   .home-testimonial-group-1 .home-testimonial-card:first-child { width: 370px; }
   .home-testimonial-card blockquote { font-size: 20px; }
+}
+
+/* The wide transition scales inside the original 1421.203px flow box. */
+/* WebKit can anchor the document to a moving column after a wide resize. */
+.home-recent-ticker[data-scroll] { overflow-anchor: none; }
+.home-recent-ticker[data-scroll] .home-recent-ticker-columns {
+  --ticker-card-height: 393.734375px;
+  --ticker-card-gap: 20px;
+  inset: 200px 0 0;
+  translate: none;
+  grid-template-columns: repeat(3, 700px);
+  justify-content: center;
+  overflow: clip;
+}
+.home-recent-ticker[data-scroll] .home-recent-ticker-column { translate: none; }
+
+.home-service-mask,
+.home-service-tags,
+.home-technology { overflow: clip; }
+.home-service-mask { min-width: 0; }
+.home-services-panel { position: relative; isolation: isolate; overflow: clip; }
+.home-services-panel::before {
+  content: "";
+  position: absolute;
+  inset: -120px;
+  z-index: -1;
+  pointer-events: none;
+  border-radius: inherit;
+  background: var(--service-grain, none) repeat;
+  opacity: .027;
+}
+.home-services-panel[data-visible]::before { animation: service-grain 1s steps(5) infinite; }
+@keyframes service-grain { to { transform: translate(120px, -120px); } }
+
+.home-technology-title [data-roll] { display: inline; }
+@media (width >= 1728px) and (prefers-reduced-motion: no-preference) {
+  .home-technology-title > span { overflow: clip; }
+  .home-technology-title [data-roll] {
+    display: inline-block;
+    vertical-align: top;
+    text-shadow: 0 204px, 0 408px, 0 612px, 0 -204px, 0 -408px, 0 -612px;
+  }
+}
+
+@media (width >= 810px) and (hover: hover) and (pointer: fine) {
+  .home-tool-link { position: relative; isolation: isolate; }
+  .home-tool-link::before {
+    content: "";
+    position: absolute;
+    z-index: -1;
+    inset: 22px;
+    border-radius: 14px;
+    background: rgb(29 100 255 / 0%);
+  }
+  .home-tool-link:is(:hover, :focus-visible)::before {
+    inset: 0;
+    border-radius: 0;
+    background: #1d64ff;
+  }
+  .home-tool-link:is(:hover, :focus-visible) { color: white; }
+  @media (prefers-reduced-motion: no-preference) {
+    .home-tool-link::before, .home-tool-link { transition: inset .6s cubic-bezier(.2,.9,.3,1), border-radius .6s, background-color .6s cubic-bezier(.2,.9,.3,1), color .4s; }
+  }
+}
+
+/* Exclude the stage before hydration picks a scroll anchor for #cta. */
+.home-testimonial-stage { overflow-anchor: none; }
+.home-testimonials[data-scroll] .home-testimonial-stage { position: sticky; top: 0; }
+.home-testimonials[data-scroll] .home-testimonial-cards { position: relative; }
+.home-testimonial-card { background: var(--color-ink); }
+.home-testimonials[data-scroll] .home-review-window {
+  display: grid;
+  grid-template-columns: minmax(0,1fr);
+  align-items: center;
+  overflow: clip;
+  padding-inline: 10px;
+  height: 213px;
+}
+.home-testimonials[data-scroll] .home-review-track {
+  display: flex;
+  width: max-content;
+  color: white;
+  white-space: nowrap;
+  font: 700 133px/168px var(--font-display);
+  letter-spacing: -.05em;
+}
+/* The source preserves two spaces between successive titles. */
+.home-testimonials[data-scroll] .home-review-track > * { padding-right: .3434em; }
+.home-testimonials[data-scroll] .home-testimonial-title {
+  min-height: 0;
+  color: inherit;
+  font: inherit;
+  letter-spacing: inherit;
+}
+@media (width >= 810px) {
+  .home-testimonials[data-scroll] .home-review-window { height: 194px; }
+  .home-testimonials[data-scroll] .home-review-track { font-size: 166px; }
+}
+@media (width >= 1200px) {
+  .home-testimonials[data-scroll] .home-review-track { font-size: 208px; }
+}
+@media (width >= 1728px) {
+  .home-testimonials[data-scroll] .home-review-window { height: 200px; }
 }

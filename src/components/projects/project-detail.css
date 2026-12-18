@@ -89,7 +89,10 @@
   content: "";
 }
 
-a.detail-line-link:hover::after, a.detail-line-link:focus-visible::after { width: 100%; }
+a.detail-line-link:focus-visible::after { width: 100%; }
+@media (hover: hover) and (pointer: fine) {
+  a.detail-line-link:hover::after { width: 100%; }
+}
 
 .detail-work-shell { padding: 140px var(--detail-edge) 0; }
 
@@ -170,6 +173,8 @@ a.detail-line-link:hover::after, a.detail-line-link:focus-visible::after { width
 .detail-video-slot { position: absolute; inset: 10% 10%; border-radius: inherit; background: var(--color-paper); }
 
 .detail-case-hero {
+  /* Only the temporary 2x entrance glyphs can extend beyond this full-width hero. */
+  overflow-x: clip;
   --detail-text: var(--color-ink);
   --detail-tag-pad: 7.6px;
   --detail-tag-bg: #e0e0e0;
@@ -339,12 +344,6 @@ a.detail-line-link:hover::after, a.detail-line-link:focus-visible::after { width
   .project-detail[data-project="upcountry-manpower-agency"] .detail-project-button { margin-top: 28px; }
   .project-detail[data-project="molly"] .detail-related { --related-gutter: 16px; }
 
-  .project-detail-case .booking-link-contact {
-    left: 50%;
-    transform: translateX(-50%);
-    margin-inline: 0;
-  }
-
   .project-detail-case .home-contact-labels { font-size: clamp(7px, 2.75vw, 9px); }
 }
 
@@ -424,4 +423,50 @@ a.detail-line-link:hover::after, a.detail-line-link:focus-visible::after { width
   .project-detail-work .detail-related { padding-inline-end: 16px; }
   .detail-related-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .detail-project-nav { padding-inline-end: 0; }
+}
+
+/* Keep the document anchors in flow while the two adjacent surfaces move. */
+.project-detail[data-detail-motion] :is(.detail-work-shell, .detail-case-stage, .detail-related) {
+  overflow-anchor: none;
+}
+.project-detail[data-detail-motion] :is(.detail-work-shell, .detail-case-stage) {
+  position: relative;
+  z-index: 1;
+  overflow: clip;
+}
+.project-detail[data-detail-motion] .detail-related { overflow: clip; }
+.project-detail[data-detail-motion] h1 { position: relative; }
+.project-detail h1:has(> [data-glyph]) { color: transparent; }
+.project-detail [data-glyph] {
+  position: absolute;
+  color: var(--detail-text);
+  pointer-events: none;
+  user-select: none;
+}
+.project-detail [data-glyph]::before { content: attr(data-glyph); }
+.detail-button-mask { overflow: clip; }
+.detail-button-mask > span { display: block; }
+
+@media (prefers-reduced-motion: no-preference) {
+  .project-detail[data-detail-motion] .detail-line-link::after {
+    transition: width 1.2s cubic-bezier(.18,.76,.34,1);
+  }
+  .project-detail[data-detail-motion] .detail-project-button {
+    --roll: 0;
+    transition: padding-right .65s ease-out;
+    padding-right: calc(12px + 4px * var(--roll));
+  }
+  .detail-button-mask > span {
+    text-shadow: 0 1lh currentColor;
+    transform: translateY(calc(-100% * var(--roll, 0)));
+    transition: transform .8s cubic-bezier(.17,.8,.35,1);
+  }
+  .project-detail[data-detail-motion] .detail-project-button svg {
+    transform: scale(calc(1 + .66 * var(--roll)));
+    transition: transform .65s ease-out;
+  }
+  .project-detail[data-detail-motion] .detail-project-button:focus-visible { --roll: 1; }
+  @media (hover: hover) and (pointer: fine) {
+    .project-detail[data-detail-motion] .detail-project-button:hover { --roll: 1; }
+  }
 }

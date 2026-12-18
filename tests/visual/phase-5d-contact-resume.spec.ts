@@ -58,6 +58,8 @@ for (const route of ["/contact", "/resume"] as const) {
         scroll: { width: number; height: number };
       };
       await page.setViewportSize({ width, height });
+      // Compare the audited flow boxes without the live Footer release.
+      await page.emulateMedia({ reducedMotion: "reduce" });
       await page.goto(route);
       await page.evaluate(() => document.fonts.ready);
       const local = await page.evaluate(() => ({ width: document.documentElement.scrollWidth, height: document.documentElement.scrollHeight }));
@@ -90,7 +92,7 @@ for (const route of ["/contact", "/resume"] as const) {
           typography.push({ label: "About paragraph " + (index + 1), expectedLines, ...actual });
         }
       }
-      const output = path.join(".git", route === "/resume" ? "phase5e" : "phase5d", "visual", key, String(width));
+      const output = path.join(".git", "phase6f", "visual", key, String(width));
       await mkdir(output, { recursive: true });
       await writeFile(path.join(output, "geometry.json"), JSON.stringify({ width, sourcePage: audit.scroll, local, measures, typography }, null, 2));
       for (const measure of measures) {

@@ -26,9 +26,13 @@ for (const { width, height } of referenceViewports) {
     expect(sourceTiles).toHaveLength(audit.images.length);
 
     await page.setViewportSize({ width, height });
-    await page.clock.setFixedTime(new Date(audit.timestamp));
+    // Preserve the original displayed minute while letting GSAP advance.
+    const time = new Date(audit.timestamp);
+    time.setSeconds(0, 0);
+    await page.clock.install({ time });
     await page.goto(route);
     await page.evaluate(() => document.fonts.ready);
+    await page.locator(".site-header").evaluate(node => Promise.all(node.getAnimations().map(animation => animation.finished)));
     const field = page.getByRole("region", { name: "Artwork field" });
     const heading = page.getByRole("heading", { name: "Playground" });
     await expect(heading).toHaveCSS("font-weight", "400");
@@ -36,6 +40,8 @@ for (const { width, height } of referenceViewports) {
     await expect(heading).toHaveCSS("font-family", /Instrument Serif/i);
     await expect(page.locator(".site-footer")).toHaveCount(0);
 
+    await expect(field).toHaveCSS("transform", "none");
+    await field.evaluate(node => Promise.all(node.getAnimations({ subtree: true }).map(animation => animation.finished)));
     const local = await page.evaluate(() => {
       const rect = (node: Element) => {
         const { x, y, width, height } = node.getBoundingClientRect();
@@ -108,7 +114,7 @@ for (const { width, height } of referenceViewports) {
     }
     expect(visibleTiles).toBeGreaterThan(1);
 
-    const output = path.join(".git", "phase5e", "visual", "playground", String(width));
+    const output = path.join(".git", "phase6f", "visual", "playground", String(width));
     await mkdir(output, { recursive: true });
     await writeFile(path.join(output, "geometry.json"), JSON.stringify({ width, height, visibleTiles, measurements, title: local.title }, null, 2));
     for (const measure of measurements) expect(measure.maxDelta, measure.name).toBeLessThanOrEqual(1);

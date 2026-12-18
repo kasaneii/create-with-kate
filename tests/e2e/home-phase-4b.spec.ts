@@ -2,7 +2,7 @@ import { expect, test } from "../helpers/browser";
 
 test("home sections and project destinations follow the approved order", async ({ page }) => {
   await page.goto("/");
-  const headings = page.locator("main > section:nth-child(-n+5)").getByRole("heading", { level: 2 });
+  const headings = page.locator("main > section:nth-of-type(-n+5)").getByRole("heading", { level: 2 });
   await expect(headings).toHaveText(["Years of Experience", "Showreel", "Work History", "Recent Works"]);
   await expect(page.locator(".home-history-row")).toHaveCount(5);
   await expect(page.locator(".home-recent-card")).toHaveCount(4);
@@ -10,7 +10,8 @@ test("home sections and project destinations follow the approved order", async (
   for (const route of ["sevendollarsites", "alex-carter", "the-builder-brand", "lumenvoice"]) {
     await expect(page.locator('.home-recent-preview[href="/work/' + route + '"]')).toBeVisible();
   }
-  await expect(page.locator("main video, main iframe, main canvas")).toHaveCount(0);
+  await expect(page.locator("main video, main iframe, main canvas:not(.home-color-field canvas)")).toHaveCount(0);
+  await expect(page.locator(".home-color-field canvas")).toHaveCount(1);
 });
 
 test("wide Work History notes appear on hover and keyboard focus", async ({ page }) => {
