@@ -10,10 +10,10 @@ For every phase: review changes, run applicable checks, update the decision/prog
 | 0 — Preparation | 0.5 | Completed and approved |
 | 1 — Source audit | 2–3 | Completed and finally approved; checkpoint authorized |
 | 2 — Initialization | 0.5 | Completed and approved; checkpoint authorized |
-| 3 — Design system and global components | 2–3 | Not started |
-| 4 — Homepage | 3–4 | Not started |
-| 5 — Inner pages | 3–4 | Not started; 19 inner pages across seven templates |
-| 6 — Animations and interactions | 3–5 | Approved and closed under D077 |
+| 3 — Design system and global components | 2–3 | Completed, approved and committed (`c1f7e49`, D044) |
+| 4 — Homepage | 3–4 | Completed, approved and committed (`ee490dc`, D055) |
+| 5 — Inner pages | 3–4 | Completed, approved and committed (`22542a9`, D067); 19 inner pages across seven templates |
+| 6 — Animations and interactions | 3–5 | Approved (D077) and committed (`5c755d2`); pushed to the migration branch |
 | 7 — Responsive verification | 1.5–2.5 | Not started |
 | 8 — SEO, accessibility, performance | 1.5–2.5 | Not started |
 | 9 — QA and visual comparison | 2–4.5 | Not started |
@@ -98,6 +98,10 @@ D069 approves the [6A foundation and motion map](migration/PHASE-6A-REPORT.md). 
 - [x] Verify media-independent threshold, timing, route, focus, resize and interaction behavior across the approved matrix.
 
 The [closure record](migration/PHASE-6-CLOSURE.md) carries forward A16 playback, fitted effects, physical input and performance gates.
+
+## Proposed adjustments (not approved), 2026-12-18
+
+An assessment-only media and hosting track (proposals P001–P007 in the [decision log](DECISION-LOG.md)) may run alongside Phase 7 and must end in a report before Phase 8: asset gap check, hosting eligibility comparison, object-storage evaluation, video recovery feasibility and international-client readiness scope. No extraction, upload, account, spending or hosting change is authorized. Vercel remains the confirmed target.
 
 ## Phase 7 — Responsive Development
 Dependencies: implemented routes/interactions and audited breakpoint matrix.

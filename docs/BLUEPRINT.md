@@ -1,6 +1,6 @@
 # Technical Blueprint
 
-Status: Phase 1 approved; Phase 2 foundation implemented and validated; owner-approved after final verification; Phase 3 shared components and final refinements are approved. Phase 4 awaits explicit authorization. See ARCHITECTURE.md for the actual implementation boundaries.
+Status (reconciled 2026-12-18): Phases 0–6 are approved and committed (Phase 6 at `5c755d2`). All 20 routes and the motion system are implemented. Phase 7 has not been authorized. Media, rights, hosting and deployment gates remain open. See ARCHITECTURE.md for the actual implementation boundaries and docs/migration/CLAUDE-CODE-HANDOVER.md for the current audit.
 Planning date: 2026-12-09 (Asia/Manila).
 
 ## Objectives and migration strategy
@@ -60,7 +60,7 @@ Phase 2 installs/configures the dependency; Phase 6 completes integration; Phase
 
 ## Audit-backed implementation proposal
 See [implementation plan](migration/05-IMPLEMENTATION-PLAN.md) and [source specifications](migration/PHASE-1-REPORT.md). Use static work/case-study slug generation, a separate resume and playground composition, server-rendered content and narrow client islands. One provider owns Lenis and the GSAP ticker; individual components own scoped timelines/ScrollTriggers. Retain native touch, reduced motion, keyboard, anchors/history/restoration, overlay locks, nested/horizontal gestures and sticky geometry.
-Map 296 retained downloads to licensed production assets after approval. Resolve export identity/delivery for the original 15 plus 13 newly discovered iframe references; delivery is explicitly resequenced to dependent completion and deployment. Preserve original typography/gradient artwork; approved non-disruptive semantic fixes must retain appearance. The Phase 2 source/provider/typed-data structure is established; no production portfolio pages/assets have been implemented.
+Map 296 retained downloads to licensed production assets after approval. Resolve export identity/delivery for the original 15 plus 13 newly discovered iframe references; delivery is explicitly resequenced to dependent completion and deployment. Preserve original typography/gradient artwork; approved non-disruptive semantic fixes must retain appearance. The Phase 2 source/provider/typed-data structure was established first. Phases 3–6 have since implemented the shared components, the ten-section homepage, all 20 routes and the motion system. Only approved assets are bundled; uncleared media remains provisional.
 
 ## Final review — 2026-12-10
 The complete media map has 28 Mux references (14 details, 14 previews) plus the downloaded showreel. These are not a verified master-file count. Use [video register](migration/video-inventory.json), [rights review](migration/11-RIGHTS-REVIEW.md) and [storage plan](migration/10-STORAGE-PLAN.md). General Sans requires closed-source license handling; other identified families have upstream OFL evidence with exact-file provenance still to verify.

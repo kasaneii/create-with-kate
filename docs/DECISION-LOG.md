@@ -270,6 +270,22 @@ D038 remains restricted to the same two development-only transitive packages. ES
 | --- | --- | --- |
 | D077 | Owner accepts [6G](migration/PHASE-6G-REPORT.md), including the corrected geometry and interactions, validation and documented exclusions. No further refinement batch required. | [Close Phase 6](migration/PHASE-6-CLOSURE.md) with one reviewed commit and a normal push to migration/framer-to-nextjs only. Retain provisional motion, all 15 required videos, rights and asset gates. Physical input moves to 7 and 9, broader profiling to 8. Phase 7 and deployment require separate authorization. |
 
+## Proposed decisions awaiting assessment, 2026-12-18
+
+These are proposals from the Claude Code handover. They are **not approved** and authorize no implementation, extraction, upload, hosting change or spending. Each needs a detailed assessment and a separate owner decision before it becomes a D-number.
+
+| ID | Proposal | Open questions and constraints |
+| --- | --- | --- |
+| P001 | Recover accessible Mux video renditions using FFmpeg | AGENTS.md currently forbids reconstructing streams. This needs an explicit owner decision superseding that rule. Confirm the owner has rights to all 28 references. Renditions are re-encoded copies, not the masters. Obtaining the original exports remains preferred. FFmpeg is not installed locally. |
+| P002 | Accept recovered renditions only after quality comparison and owner approval | Define comparison criteria (resolution, bitrate, duration, visual match) and treat the 15 mandatory originals as unsatisfied until the owner accepts. |
+| P003 | Comprehensive extraction of accessible and authorized Framer assets | 296 downloads, 13 posters and 47 inline references already exist. Assess the remaining gap (variants, favicon, social images). Rights clearance is the larger gap. Do not delete existing references. |
+| P004 | Cloudflare R2 as a possible replacement for Mux | Verify current free-tier limits, egress terms, range-request and caching behavior and custom-domain delivery. Requires an account; no account or upload is authorized. |
+| P005 | Cloudflare Pages or Workers as alternatives to Vercel | Compare commercial-use eligibility (Vercel Hobby is non-commercial), limits, cost and Next.js 16 compatibility (static export versus the OpenNext adapter). Vercel remains the confirmed target until changed. |
+| P006 | Prefer free and open-source tools and zero recurring hosting subscriptions where practical | Principle only. Do not trade away parity, accessibility or reliability. |
+| P007 | Prepare the portfolio for international freelance client acquisition | Scope undefined. Content, SEO or contact changes may deviate from 1:1 parity and need approved deviations. |
+
+Proposed assessment order: P003 gap check, then P005 hosting eligibility, then P004 storage, then P001/P002 video recovery with the owner's decision on stream reconstruction, then P007 scope.
+
 ## Phase 6H gradient artwork clearance, 2026-12-18
 
 | ID | Decision | Scope |
