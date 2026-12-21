@@ -15,7 +15,8 @@ const transform = (element: Locator) => element.evaluate(el => {
 
 for (const [name, route, distance, triggers] of [
   ["Alex", "/work/alex-carter", 570, 9],
-  ["Upcountry", "/case-study/upcountry-manpower-agency", 870, 6],
+  // Phase 7A.1: the shared homepage CTA adds the footer release on case studies.
+  ["Upcountry", "/case-study/upcountry-manpower-agency", 870, 7],
 ] as const) {
   const work = name === "Alex";
 
@@ -130,11 +131,11 @@ for (const [name, route, distance, triggers] of [
     ]);
     for (let pass = 0; pass < 2; pass++) {
       await page.locator('a[href="' + route + '"]').click();
-      await expect.poll(counts).toEqual([triggers, 2, work ? 0 : 1]);
+      await expect.poll(counts).toEqual([triggers, 2, 1]);
       await page.emulateMedia({ reducedMotion: "reduce" });
       await expect.poll(counts).toEqual([0, 0, 0]);
       await page.emulateMedia({ reducedMotion: "no-preference" });
-      await expect.poll(counts).toEqual([triggers, 2, work ? 0 : 1]);
+      await expect.poll(counts).toEqual([triggers, 2, 1]);
       await page.goBack();
       await expect.poll(counts).toEqual([1, 0, 0]);
     }

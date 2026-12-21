@@ -7,26 +7,40 @@ const sections = [
   ["education", "Education"], ["skills", "Skills"], ["stack", "Stack"], ["contact", "Contact"],
 ] as const;
 
+// Source layout: four links, the toggle, four links. The toggle stays first in
+// the DOM so keyboard order is toggle, then the eight sections in reading order.
 export function ResumeNavigation() {
-  const details = useRef<HTMLDetailsElement>(null);
-  const summary = useRef<HTMLElement>(null);
-
-  function close() {
-    if (details.current) details.current.open = false;
-  }
+  const [open, setOpen] = useState(false);
+  const toggle = useRef<HTMLButtonElement>(null);
+  const group = (from: number, to: number) => (
+    <ul role="list">
+      {sections.slice(from, to).map(([id, label]) => (
+        <li key={id}>
+          <a href={"#" + id} onClick={() => {
+            // The source collapses after a selection on phones and stays open from tablet up.
+            if (window.matchMedia("(width < 810px)").matches) setOpen(false);
+          }}>{label}</a>
+        </li>
+      ))}
+    </ul>
+  );
 
   return (
-    <details ref={details} className="resume-navigation" onKeyDown={event => {
-      if (event.key === "Escape") {
-        close();
-        summary.current?.focus();
+    <div className="resume-navigation" data-open={open || undefined} onKeyDown={event => {
+      if (event.key === "Escape" && open) {
+        setOpen(false);
+        toggle.current?.focus();
       }
     }}>
-      <summary ref={summary} aria-label="Resume sections"><span aria-hidden="true">+</span></summary>
-      <nav aria-label="Resume sections">
-        {sections.map(([id, label]) => <a key={id} href={"#" + id} onClick={close}>{label}</a>)}
+      <button ref={toggle} type="button" className="resume-nav-toggle" aria-label="Resume sections"
+        aria-expanded={open} aria-controls="resume-sections" onClick={() => setOpen(value => !value)}>
+        <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3.5 3.5l9 9m0-9l-9 9" /></svg>
+      </button>
+      <nav id="resume-sections" aria-label="Resume sections">
+        {group(0, 4)}
+        {group(4, 8)}
       </nav>
-    </details>
+    </div>
   );
 }
 

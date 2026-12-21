@@ -7,7 +7,7 @@ The approved project instructions live in AGENTS.md and are imported here. They 
 ## Orientation
 
 - Current state and handover audit: [docs/migration/CLAUDE-CODE-HANDOVER.md](docs/migration/CLAUDE-CODE-HANDOVER.md)
-- Latest closed phase: [Phase 6 closure](docs/migration/PHASE-6-CLOSURE.md) (D077), committed as 5c755d2 and pushed. Phase 6H/6H.1 homepage refinements: [report](docs/migration/PHASE-6H-REPORT.md) (D078, D079), committed as 8245f4d. Phase 7 has not been authorized. Proposed decisions P001–P007 in the decision log are assessments only.
+- Latest closed phase: [Phase 6 closure](docs/migration/PHASE-6-CLOSURE.md) (D077), committed as 5c755d2 and pushed. Phase 6H/6H.1 homepage refinements: [report](docs/migration/PHASE-6H-REPORT.md) (D078, D079), committed as 8245f4d. Phase 7A.1 (shared CTA, Resume navigation, Contact gradient, fixed header) was approved under D080 and committed as "feat: unify portfolio CTA and persistent navigation": [report](docs/migration/PHASE-7A1-REPORT.md). The rest of Phase 7A is not started. Phase 7B has not been authorized. Proposed decisions P001–P007 in the decision log are assessments only.
 - Decisions: [docs/DECISION-LOG.md](docs/DECISION-LOG.md). Asset and video gates: [04-ASSET-INVENTORY.md](docs/migration/04-ASSET-INVENTORY.md), [09-VIDEO-INVENTORY.md](docs/migration/09-VIDEO-INVENTORY.md), [11-RIGHTS-REVIEW.md](docs/migration/11-RIGHTS-REVIEW.md).
 - Architecture, motion and testing: [ARCHITECTURE.md](docs/ARCHITECTURE.md), [ANIMATION-GUIDELINES.md](docs/ANIMATION-GUIDELINES.md), [TESTING-GUIDELINES.md](docs/TESTING-GUIDELINES.md).
 - Read `node_modules/next/dist/docs/` before writing Next.js code (Next 16.5.1).

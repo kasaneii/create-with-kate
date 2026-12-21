@@ -40,7 +40,7 @@ test("Resume anchors work by pointer and keyboard and copy preserves the publish
   await page.goto("/resume");
   await expect(page.getByRole("heading", { name: "Kate Pearzel Cayabyab" })).toBeVisible();
   await expect(page.getByRole("contentinfo", { name: "Site footer" })).toHaveCount(0);
-  const trigger = page.locator(".resume-navigation summary");
+  const trigger = page.locator(".resume-nav-toggle");
   await trigger.click();
   const nav = page.getByRole("navigation", { name: "Resume sections" });
   const fragments = ["intro", "about", "work", "experience", "education", "skills", "stack", "contact"];
@@ -51,14 +51,12 @@ test("Resume anchors work by pointer and keyboard and copy preserves the publish
   }
   await nav.getByRole("link", { name: "Experience" }).click();
   await expect(page).toHaveURL(/\/resume#experience$/);
-  await expect(nav).toBeHidden();
-  await trigger.focus();
-  await trigger.press("Enter");
+  // Phase 7A.1: like the source, the tablet/desktop navigation stays open after a selection.
+  await expect(nav).toBeVisible();
   const about = nav.getByRole("link", { name: "About" });
   await about.focus();
   await about.press("Enter");
   await expect(page).toHaveURL(/\/resume#about$/);
-  await trigger.click();
   await nav.getByRole("link", { name: "Work" }).press("Escape");
   await expect(nav).toBeHidden();
   await expect(trigger).toBeFocused();

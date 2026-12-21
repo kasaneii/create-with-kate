@@ -138,7 +138,7 @@ export function ProjectDetail({ detail }: { detail: Detail }) {
         <DetailMotion key={detail.slug} work={detail.kind === "work"} />
         {detail.kind === "work" ? <WorkBody detail={detail} /> : <CaseBody detail={detail} />}
         <RelatedProjects detail={detail} />
-        <HomeContact showTicker={detail.kind !== "work"} />
+        <HomeContact />
       </main>
       <SiteFooter backToTopHref="#main-content" />
     </>

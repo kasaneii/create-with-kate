@@ -3,6 +3,7 @@ import path from "node:path";
 import sharp from "sharp";
 import { expect, test } from "@playwright/test";
 import { referenceManifest, referenceViewports, verifyReference } from "../helpers/references";
+import { sharedCtaExpectation } from "../helpers/shared-cta";
 
 // Measure the untransformed frames independently of entrance progress.
 test.use({ reducedMotion: "reduce" });
@@ -27,22 +28,26 @@ for (const route of ["work", "case-study"]) {
       await page.evaluate(() => document.fonts.ready);
 
       const measures: { name: string; actual: Rect; source: Rect; delta: Rect }[] = [];
-      const measure = (name: string, actual: Rect | null, source?: AuditNode) => {
+      const measure = (name: string, actual: Rect | null, source?: AuditNode, expected?: Rect) => {
         if (!actual || !source) throw new Error("Missing geometry for " + name);
-        const r = source.rect;
+        const r = expected ?? source.rect;
         measures.push({ name, source: r, actual, delta: {
           x: actual.x - r.x, y: actual.y - r.y, width: actual.width - r.width, height: actual.height - r.height,
         } });
       };
       const contact = audit.nodes.findIndex(node => node.name === "CTA");
       const footer = audit.nodes.slice(contact).find(node => node.text?.startsWith("Create with Kate"));
+      // D080: the CTA and the footer after it follow the approved homepage CTA.
+      const sharedCta = sharedCtaExpectation(width, audit.nodes[contact]!.rect);
       for (const [name, locator, node] of [
         ["hero", ".listing-hero", audit.nodes.find(el => el.name === "Hero")],
         ["heading", ".listing-hero h1", audit.nodes.find(el => el.tag === "h1")],
         ["listing", ".listing-projects", audit.nodes.find(el => el.name === (route === "work" ? "Works" : "Case Studies"))],
         ["contact", ".home-contact", audit.nodes[contact]],
         ["footer", ".site-footer", footer],
-      ] as const) measure(name, await page.locator(locator).boundingBox(), node);
+      ] as const) {
+        measure(name, await page.locator(locator).boundingBox(), node, name === "contact" ? sharedCta.contact : name === "footer" ? sharedCta.footer : undefined);
+      }
 
       const sourceIndexes = audit.nodes.flatMap((node, index) => node.tag === "a" && node.href?.includes(".website/" + route + "/") ? [index] : []);
       const cards = page.locator(".listing-card-link");

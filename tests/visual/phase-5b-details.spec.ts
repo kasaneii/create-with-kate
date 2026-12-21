@@ -3,6 +3,7 @@ import path from "node:path";
 import sharp from "sharp";
 import { expect, test } from "@playwright/test";
 import { referenceManifest, referenceViewports, verifyReference } from "../helpers/references";
+import { sharedCtaExpectation } from "../helpers/shared-cta";
 
 // Compare stationary layout separately from the reversible project transforms.
 test.use({ reducedMotion: "reduce" });
@@ -77,11 +78,13 @@ for (const route of routes) {
         ] as const),
       ] as const;
       const measures = [];
+      // D080: the CTA and the footer after it follow the approved homepage CTA.
+      const sharedCta = sharedCtaExpectation(width, find("CTA")!.rect);
       for (const [name, selector, sourceNode, offset] of locators) {
         if (!sourceNode) throw new Error("Missing source " + name);
         const actual = await page.locator(selector).boundingBox();
         if (!actual) throw new Error("Missing implementation " + name);
-        const source = sourceNode.rect;
+        const source = name === "contact" ? sharedCta.contact : name === "footer" ? sharedCta.footer : sourceNode.rect;
         measures.push({ name, source, actual, delta: { x: actual.x - source.x, y: actual.y - source.y - offset, width: actual.width - source.width, height: actual.height - source.height } });
       }
       const relatedIndex = nodes.indexOf(related);

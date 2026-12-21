@@ -184,23 +184,6 @@
 
 .listing-page + .site-footer { position: relative; margin-block-start: -170px; }
 
-.listing-page-case-study .home-contact {
-  --contact-gutter: 32px;
-  --contact-booking-gap: 90px;
-  padding-block-start: 200px;
-}
-
-.listing-page-case-study .home-contact-content { padding-block-end: 400px; }
-.listing-page-case-study .home-contact-ticker { height: 460px; }
-.listing-page-case-study .home-contact-labels li:last-child { display: list-item; }
-
-@media (width < 810px) {
-  .listing-page-work .home-contact-content { padding-block-end: 250px; }
-
-  .listing-page-case-study .home-contact-labels {
-    font-size: clamp(7px, 2.75vw, 9px);
-  }
-}
 
 @media (width >= 810px) {
   .listing-hero { padding: 188px 16px 30px; }

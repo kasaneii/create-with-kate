@@ -144,18 +144,20 @@ test("contact fragment, static gradient, booking focus and footer release", asyn
   await expect(title).toHaveCSS("transform", "none");
 });
 
-test("shared Footer keeps six links, rotation and page-specific release, Resume stays standalone", async ({ page }) => {
+// Phase 7A.1: every route with the shared homepage CTA uses its footer release; only
+// Contact, which has no CTA, keeps the ticker-driven release.
+test("shared Footer keeps six links, rotation and the CTA release, Resume stays standalone", async ({ page }) => {
   for (const path of ["/work", "/case-study", "/work/alex-carter", "/case-study/upcountry-manpower-agency", "/contact"]) {
     await page.goto(path);
     await settleLayout(page);
     const footer = page.locator(".site-footer");
     await expect(footer.locator("a")).toHaveCount(6);
-    const fixed = path.startsWith("/case-study");
-    if (fixed) await expect(footer).toHaveCSS("transform", "none");
-    else await expect.poll(async () => (await matrix(footer)).y).toBe(-170);
+    await expect.poll(async () => (await matrix(footer)).y).toBe(-170);
     await page.evaluate(() => scrollTo(0, document.documentElement.scrollHeight));
     await expect.poll(() => page.evaluate(() => Math.abs(document.documentElement.scrollHeight - innerHeight - scrollY))).toBeLessThanOrEqual(1);
-    await expect.poll(async () => (await matrix(footer)).y).toBe(0);
+    // Firefox stops a fraction of a pixel short of a fractional maximum scroll; where the
+    // release ends at that clamped maximum (case studies) up to .06px remains (Phase 7A.1).
+    await expect.poll(async () => Math.abs((await matrix(footer)).y)).toBeLessThanOrEqual(.1);
     const tile = footer.locator(".footer-tile").last();
     await tile.hover();
     await expect.poll(async () => (await matrix(tile.locator(".footer-icon"))).scale).toBeCloseTo(-1, 4);

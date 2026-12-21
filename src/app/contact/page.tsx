@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Image from "next/image";
 import { ViewportBlur } from "@/components/inner-pages/viewport-blur";
 import { ContactArtworkTicker } from "@/components/home/home-contact";
 import { ActionLink } from "@/components/inner-pages/action-link";
@@ -43,7 +44,13 @@ export default function ContactPage() {
             <ul role="list">{labels.map(label => <li key={label}>{label}</li>)}</ul>
           </div>
         </section>
-        <div className="contact-page-graphic" aria-hidden="true" data-source-asset="asset-025" data-media-state="provisional" />
+        {/* Source FAQ layer: asset-025, the homepage wave artwork, drawn upside down
+            and rising above the dark band into the light hero (D078, Phase 7A.1). */}
+        <div className="contact-page-graphic" aria-hidden="true">
+          <div className="contact-page-art" data-source-asset="asset-025">
+            <Image src="/images/home/testimonials-transition.png" alt="" width={3952} height={1802} sizes="100vw" />
+          </div>
+        </div>
         <ContactArtworkTicker />
       </ContactContent>
       <SiteFooter backToTopHref="#hero" />

@@ -16,51 +16,77 @@
 .resume-page :is(h1, h2, h3, p, ul, figure, blockquote) { margin: 0; }
 .resume-content { min-width: 0; }
 
+/* Source: a fixed pill whose toggle sits between two groups of four links.
+   The open layout is always applied, so links never move under the pointer;
+   only the backdrop, the toggle and the link opacity change state. */
 .resume-navigation {
   position: fixed;
   z-index: var(--header-layer);
-  top: 18px;
+  top: 16px;
   left: 50%;
-  transform: translateX(-50%);
+  translate: -50% 0;
   display: grid;
   justify-items: center;
-  color: var(--color-ink);
+  gap: 20px;
+  width: 220px;
+  padding: 16px 2px;
+  color: var(--color-paper);
+  pointer-events: none;
 }
 
-.resume-navigation summary {
+.resume-navigation::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  border-radius: 8px;
+  background: var(--color-ink);
+  opacity: 0;
+  clip-path: inset(0 calc(50% - 18px) calc(100% - 36px) round 8px);
+}
+
+.resume-navigation[data-open]::before { opacity: 1; clip-path: inset(0 round 8px); }
+
+.resume-nav-toggle {
   display: grid;
   width: 32px;
   height: 32px;
   place-items: center;
-  margin-inline: auto;
-  list-style: none;
+  padding: 0;
+  border: 0;
   border-radius: 6px;
-  background: var(--tile-fill);
-  color: #686868;
+  background: rgb(23 23 23 / .1);
+  backdrop-filter: blur(10px);
+  color: var(--resume-muted);
   cursor: pointer;
-  font: 400 24px/1 var(--font-display);
+  pointer-events: auto;
+  translate: 0 -14px;
 }
 
-.resume-navigation summary::-webkit-details-marker { display: none; }
-.resume-navigation[open] summary span { transform: rotate(45deg); }
+.resume-nav-toggle svg { width: 16px; height: 16px; rotate: 45deg; fill: none; stroke: currentColor; stroke-width: 1; stroke-linecap: round; }
+.resume-navigation[data-open] .resume-nav-toggle { background: var(--color-paper); translate: none; }
+.resume-navigation[data-open] .resume-nav-toggle svg { rotate: none; }
 
 .resume-navigation nav {
-  position: relative;
-  isolation: isolate;
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: center;
-  width: min(430px, calc(100vw - 32px));
-  gap: 8px 12px;
-  margin-top: 8px;
-  padding: 10px;
-  border-radius: 8px;
-  background: var(--color-paper);
-  box-shadow: 0 2px 12px rgb(23 23 23 / .12);
-  font: 600 14px/17px var(--font-display);
+  display: grid;
+  gap: 20px;
+  width: 100%;
+  padding-inline: 16px;
+  opacity: 0;
+  visibility: hidden;
 }
 
-.resume-navigation a:hover { text-decoration: underline; }
+.resume-navigation[data-open] nav { opacity: 1; visibility: visible; pointer-events: auto; }
+/* Without scripting the toggle cannot run, so the section links stay reachable. */
+@media (scripting: none) {
+  .resume-navigation::before { opacity: 1; clip-path: inset(0 round 8px); }
+  .resume-navigation nav { opacity: 1; visibility: visible; pointer-events: auto; }
+  .resume-nav-toggle { visibility: hidden; }
+}
+.resume-navigation ul { display: grid; justify-items: center; gap: 12px; margin: 0; padding: 0; list-style: none; }
+.resume-navigation a { display: block; font: 600 14px/21px var(--font-jakarta); letter-spacing: -.03em; white-space: nowrap; }
+.resume-page .resume-navigation a:is(:hover, :focus-visible) { color: var(--color-paper); }
+.resume-page .resume-navigation a:focus-visible { text-decoration: underline; }
 
 .resume-inner { width: min(700px, calc(100% - 32px)); margin-inline: auto; min-width: 0; }
 .resume-intro { padding-top: 100px; }
@@ -200,9 +226,14 @@
 
 @media (width >= 810px) {
   .resume-page { --resume-body-size: 16px; --resume-heading-size: 16px; --resume-meta-size: 11px; --resume-display-size: 14px; --resume-card-copy-size: 11px; --resume-section-end: 60px; }
-  .resume-navigation nav { position: absolute; inset: 0 auto auto 50%; transform: translateX(-50%); width: max-content; flex-wrap: nowrap; padding: 7px 0; gap: 8px; box-shadow: none; }
-  .resume-navigation nav a:nth-child(4) { margin-right: 35px; }
-  .resume-navigation summary { position: relative; z-index: 1; }
+  .resume-navigation { grid-template-columns: repeat(3, auto); column-gap: 16px; width: max-content; padding: 2px 18px; }
+  .resume-navigation::before { clip-path: inset(0 38px round 8px); }
+  .resume-nav-toggle { grid-area: 1 / 2; translate: none; }
+  .resume-nav-toggle svg { rotate: -45deg; }
+  .resume-navigation nav { display: grid; grid-area: 1 / 1 / 2 / 4; grid-template-columns: subgrid; gap: 16px; padding: 0; }
+  .resume-navigation ul { display: flex; align-items: center; gap: 16px; }
+  .resume-navigation ul:last-child { grid-column: 3; }
+  .resume-navigation a { font: 600 11px/13.2px var(--font-display); letter-spacing: -.04em; }
   .resume-profile { flex-direction: row; justify-content: space-between; gap: 16px; }
   .resume-profile-info { flex-direction: row; }
   .resume-portrait { width: 122px; height: 122px; }
@@ -218,6 +249,7 @@
 }
 
 @media (width >= 1200px) {
+  .resume-navigation a { font-size: 14px; line-height: 16.8px; }
   .resume-page { --resume-heading-size: 20px; --resume-meta-size: 14px; --resume-display-size: 16px; --resume-card-copy-size: 14px; }
 }
 
@@ -233,19 +265,6 @@
 }
 .resume-work-media { overflow: clip; }
 .resume-work-media::before { content: ""; display: block; height: 100%; background: var(--tile-fill); }
-/* Scale the backdrop alone so focus cannot move links between down and up. */
-.resume-navigation[open] nav { background: transparent; color: var(--color-paper); }
-.resume-navigation[open] nav::before {
-  content: "";
-  position: absolute;
-  inset: 0;
-  z-index: -1;
-  border-radius: inherit;
-  background: var(--color-ink);
-  pointer-events: none;
-}
-.resume-navigation[open] summary { background: var(--color-paper); color: var(--color-ink); }
-.resume-page .resume-navigation a:is(:hover, :focus-visible) { color: var(--color-paper); text-decoration: underline; }
 .resume-copy-status:not(.sr-only) { white-space: nowrap; }
 .resume-copy-email:is(:hover, :focus-visible) > span { color: var(--color-ink); }
 .resume-page :is(.resume-profile-actions a, .resume-profile-socials a, .resume-view-work, .resume-stack a):is(:hover, :focus-visible),
@@ -256,12 +275,17 @@
 .resume-work-card:is(:hover, :focus-visible) svg { color: #0a0a0a; }
 
 @media (prefers-reduced-motion: no-preference) {
-  .resume-navigation summary span, .resume-work-content svg, .resume-work-media::before {
+  .resume-work-content svg, .resume-work-media::before {
     transition: transform .45s cubic-bezier(.2,.75,.25,1);
   }
-  .resume-navigation[open] nav { animation: resume-nav-fade .4s ease-out; }
-  .resume-navigation[open] nav::before { animation: resume-nav-in .4s ease-out; }
-  .resume-navigation[open] nav:focus-within, .resume-navigation[open] nav:focus-within::before { animation: none; }
+  /* Sampled open/close: settled by about 220 ms in the source captures. */
+  .resume-navigation { --resume-nav-motion: .3s cubic-bezier(.2,.75,.25,1); }
+  .resume-navigation::before { transition: opacity var(--resume-nav-motion), clip-path var(--resume-nav-motion); }
+  /* Links become focusable at once on open and leave the tab order only after the fade. */
+  .resume-navigation nav { transition: opacity var(--resume-nav-motion), visibility 0s .3s; }
+  .resume-navigation[data-open] nav { transition: opacity var(--resume-nav-motion), visibility 0s; }
+  .resume-nav-toggle { transition: background-color var(--resume-nav-motion), translate var(--resume-nav-motion); }
+  .resume-nav-toggle svg { transition: rotate var(--resume-nav-motion); }
   .resume-profile-actions a::after { transition: transform .7s cubic-bezier(.18,.74,.22,1); }
   .resume-content :is(a, svg, .resume-work-content, .resume-work-content p, .resume-copy-email span) {
     transition: color .24s, background-color .24s;
@@ -269,10 +293,4 @@
   .resume-content .resume-work-content svg { transition: color .24s, transform .45s ease-out; }
   .resume-work-card:is(:hover, :focus-visible) svg { transform: rotate(-45deg); }
   .resume-work-card:is(:hover, :focus-visible) .resume-work-media::before { transform: scale(1.047); }
-}
-
-@keyframes resume-nav-fade { from { opacity: 0; } }
-@keyframes resume-nav-in {
-  from { scale: .855 1; }
-  to { scale: 1; }
 }

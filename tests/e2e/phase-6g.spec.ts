@@ -32,7 +32,7 @@ test("the Resume menu keeps links under the pointer during its reveal", async ({
   await page.goto("/resume");
   await expect(page.locator("html")).toHaveAttribute("data-scroll-mode", "smooth");
   await page.evaluate(() => document.fonts.ready);
-  await page.locator(".resume-navigation summary").press("Enter");
+  await page.locator(".resume-nav-toggle").press("Enter");
   const work = page.locator('.resume-navigation a[href="#work"]');
   const box = (await work.boundingBox())!;
   await page.mouse.move(box.x + box.width / 2, box.y + box.height / 2);

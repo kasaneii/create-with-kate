@@ -8,6 +8,9 @@
   --contact-inner-radius: 32px;
   position: relative;
   isolation: isolate;
+  /* The shared CTA clips its own sideways motion (the booking pair can transition
+     past the edge on a breakpoint change); its art still rises above the section. */
+  overflow-x: clip;
   padding: 100px var(--contact-gutter) 200px;
   background: var(--color-ink);
   color: var(--color-paper);
@@ -312,15 +315,15 @@
 }
 
 .home-cta-anchor { position: absolute; }
-.home-page .home-contact-content { position: relative; }
-.home-page .home-contact-art {
+.home-contact-content { position: relative; }
+.home-contact-art {
   inset: auto 0 -100px;
   height: 120%;
   overflow: clip;
 }
 /* Owner-cleared asset-033 (D078). The source layer is a static, centred
    object-fit: cover image at full opacity with normal blending. */
-.home-page .home-contact-art img {
+.home-contact-art img {
   position: absolute;
   inset: 0;
   width: 100%;
@@ -329,10 +332,10 @@
   object-position: 50% 50%;
 }
 @media (width >= 810px) {
-  .home-page .home-contact-art { height: 155%; }
+  .home-contact-art { height: 155%; }
 }
 @media (width >= 1728px) {
-  .home-page .home-contact-art { height: auto; aspect-ratio: 2440 / 2851; }
+  .home-contact-art { height: auto; aspect-ratio: 2440 / 2851; }
 }
 
 :is(.home-page, .listing-page, [data-detail-motion]) .home-contact-strip { display: flex; width: max-content; padding-inline-start: 10px; }

@@ -26,7 +26,6 @@ export function SiteHeader({ fixedTime, contactHref = "/contact" }: { fixedTime?
  const exit = useRef<gsap.core.Tween | null>(null);
  const { lock } = useSmoothScroll();
  const pathname = usePathname();
- const scrollsWithPage = pathname === "/contact" || pathname === "/work" || pathname.startsWith("/work/");
 
  useLayoutEffect(() => {
   const node = dialog.current;
@@ -79,7 +78,7 @@ export function SiteHeader({ fixedTime, contactHref = "/contact" }: { fixedTime?
  }
 
  return <>
- <header ref={header} className="site-header" data-scroll-with-page={scrollsWithPage || undefined} data-standalone={pathname === "/resume" || undefined} aria-label="Site header" onFocusCapture={event => {
+ <header ref={header} className="site-header" data-standalone={pathname === "/resume" || undefined} aria-label="Site header" onFocusCapture={event => {
   event.currentTarget.dataset.entered = "";
  }}>
   <div className="header-location"><span>Based in PH</span><PhilippineClock fixedTime={fixedTime} /></div>

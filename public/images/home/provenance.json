@@ -46,7 +46,11 @@
     "path": "public/images/home/testimonials-transition.png",
     "sha256": "afb4f6ffc0defead4bdaea62f759683979b8c783cbe7d452abad2d5d7b8786c3",
     "sourceUrl": "https://framerusercontent.com/images/PABwGQNQH3Ocfpk9TRhFanxsk.png",
-    "approval": "Owner confirmed own artwork and reuse for the homepage Tech Stack to Testimonials transition on 2026-12-18 (D078)"
+    "approval": "Owner confirmed own artwork and reuse for the homepage Tech Stack to Testimonials transition on 2026-12-18 (D078)",
+    "placements": [
+      "Homepage Tech Stack to Testimonials transition (Phase 6H)",
+      "Contact page graphic below Contact Now, same Framer image ID on the live page (Phase 7A.1)"
+    ]
   },
   {
     "asset": "asset-033",
@@ -54,6 +58,10 @@
     "sha256": "2d0eb934b304ebac98a96787ffcb2122a5ff370c55c5826fce37f13a458d79ba",
     "sourceUrl": "https://framerusercontent.com/images/7SOjn3Y2Kq9YTFhfieWQeV5BYpo.png?width=2440&height=2851",
     "derivation": "Unmodified AVIF that the Framer image service delivers to the live page at full size (2440 x 2851). The archived palette PNG (SHA-256 565ea4af...dbe29b) quantizes alpha into a visible rounded patch that the live page never shows.",
-    "approval": "Owner confirmed own artwork and reuse for the homepage Testimonials to Get in Touch gradient on 2026-12-18 (D078)"
+    "approval": "Owner confirmed own artwork and reuse for the homepage Testimonials to Get in Touch gradient on 2026-12-18 (D078)",
+    "placements": [
+      "Homepage Get in Touch CTA (Phase 6H)",
+      "Shared CTA on /work, /case-study, 11 Work details and 3 case-study details, same Framer image ID on the live pages (Phase 7A.1)"
+    ]
   }
 ]

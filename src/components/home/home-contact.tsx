@@ -15,16 +15,14 @@ const tickerFrames = [
   { asset: "asset-043", width: 190, height: 136 },
 ] as const;
 
-export function HomeContact({ showTicker = true, gradient = false }: { showTicker?: boolean; gradient?: boolean }) {
+// The approved homepage CTA (D078/D079), shared unchanged by the homepage,
+// the two project listings and all fourteen project details (Phase 7A.1).
+export function HomeContact() {
   return (
     <section id="home-contact" className="home-contact" aria-labelledby="home-contact-title" data-motion-target="contact-sticky">
-      {gradient ? (
-        <div className="home-contact-art" aria-hidden="true" data-source-asset="asset-033">
-          <Image src="/images/home/contact-gradient.avif" alt="" width={2440} height={2851} sizes="100vw" />
-        </div>
-      ) : (
-        <div className="home-contact-art" aria-hidden="true" data-source-asset="asset-033" data-media-state="provisional" />
-      )}
+      <div className="home-contact-art" aria-hidden="true" data-source-asset="asset-033">
+        <Image src="/images/home/contact-gradient.avif" alt="" width={2440} height={2851} sizes="100vw" />
+      </div>
       <div className="home-contact-content">
         <SectionHeading id="home-contact-title" className="home-contact-title" data-motion-target="contact-heading">
           Get in Touch
@@ -34,7 +32,7 @@ export function HomeContact({ showTicker = true, gradient = false }: { showTicke
         </ul>
         <BookingLink variant="contact" />
       </div>
-      {showTicker && <ContactArtworkTicker />}
+      <ContactArtworkTicker />
     </section>
   );
 }

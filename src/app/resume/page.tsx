@@ -147,7 +147,7 @@ export default function ResumePage() {
             ))}
           </div>
         </ResumeSection>
-        <ResumeSection id="contact" title="Let?s Build Something Meaningful Together" className="resume-contact">
+        <ResumeSection id="contact" title="Let’s Build Something Meaningful Together" className="resume-contact">
           <p className="resume-copy">{introContact}</p>
           <ul className="resume-actions" role="list">
             {contactActions.map(action => <li key={action.href}><ActionLink {...action} className="resume-action-card" /></li>)}

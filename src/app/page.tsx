@@ -32,7 +32,7 @@ export default function Home() {
         <HomeTechnologyStack />
         <HomeTestimonials />
         <span id="cta" className="home-cta-anchor" tabIndex={-1} />
-        <HomeContact gradient />
+        <HomeContact />
       </main>
       <SiteFooter backToTopHref="#main-content" />
       <ViewportBlur />

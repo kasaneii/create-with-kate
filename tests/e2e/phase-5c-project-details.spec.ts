@@ -133,9 +133,12 @@ for (const project of projects) {
       await expect(page.locator("#hero h1")).toBeVisible();
       await page.waitForLoadState("load");
       await page.evaluate(() => document.fonts.ready);
+      // goBack can resolve on a same-document history event from the departing page,
+      // before the cross-document traversal commits; wait for the destination first.
       await page.goBack();
-      await page.evaluate(() => document.fonts.ready);
       await expect(page).toHaveURL(url => url.pathname + url.hash === route);
+      await page.waitForLoadState("load");
+      await page.evaluate(() => document.fonts.ready);
     }
 
     const relatedSlugs = project.slug === "lumenvoice" ? ["alex-carter", "pruvia-marketing"]

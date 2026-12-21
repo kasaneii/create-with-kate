@@ -1,3 +1,4 @@
+import type { Locator, Page } from "@playwright/test";
 import { expect, test } from "../helpers/browser";
 
 for (const width of [1440, 768, 390]) {
@@ -68,7 +69,7 @@ test("Resume fragment movement, focus, direct reload and history", async ({ page
   await expect(page.locator("html")).toHaveAttribute("data-scroll-mode", "smooth");
   await page.evaluate(() => document.fonts.ready);
   const target = page.locator("#experience");
-  await page.locator(".resume-navigation summary").click();
+  await page.locator(".resume-nav-toggle").click();
   await page.locator('a[href="#experience"]').press("Enter");
   await expect(target).toBeFocused();
   await expect(page).toHaveURL(/#experience$/);
@@ -100,12 +101,37 @@ test("menu navigation restores scroll on return and releases the overlay", async
   expect(await page.evaluate(() => scrollY)).toBe(0);
 });
 
+// The project links ride the scroll-scrubbed "more projects" layer (1.2s lag), which rises
+// from beneath the stationary work stage under Lenis smoothing. Playwright's minimal
+// scroll-into-view stops with the link at the viewport edge, still under the stage, and its
+// actionability retries then race the scrub (Firefox under load). Click only once the link
+// is stationary and topmost, scrolling on by wheel as a visitor would.
+async function clickSettled(page: Page, link: Locator) {
+  await link.scrollIntoViewIfNeeded();
+  await expect.poll(async () => {
+    const state = await link.evaluate(node => new Promise<string>(resolve => {
+      const before = node.getBoundingClientRect();
+      setTimeout(() => requestAnimationFrame(() => {
+        const after = node.getBoundingClientRect();
+        if (Math.abs(after.y - before.y) >= .5 || document.documentElement.classList.contains("lenis-scrolling")) return resolve("moving");
+        const hit = document.elementFromPoint(after.x + after.width / 2, after.y + after.height / 2);
+        resolve(after.top >= 0 && after.bottom <= innerHeight && !!hit && node.contains(hit) ? "ready" : "covered");
+      }), 250);
+    }));
+    // The related section rises from beneath the stationary stage (Phase 6 reveal), so the
+    // link only becomes hittable once a visitor scrolls further; wheel like one would.
+    if (state === "covered") await page.mouse.wheel(0, 240);
+    return state;
+  }, { timeout: 20_000 }).toBe("ready");
+  await link.click();
+}
+
 test("both project wraparounds arrive at their hero", async ({ page }) => {
   await page.goto("/work/lumenvoice");
   for (const [rel, slug] of [["prev", "techsourcify"], ["next", "lumenvoice"]]) {
     await expect(page.locator("html")).toHaveAttribute("data-scroll-mode", "smooth");
     await page.waitForLoadState("load");
-    await page.locator('a[rel="' + rel + '"]').click();
+    await clickSettled(page, page.locator('a[rel="' + rel + '"]'));
     await expect(page).toHaveURL(new RegExp("/work/" + slug + "#hero$"));
     await expect(page.locator("#hero h1")).toBeInViewport();
   }
@@ -143,13 +169,16 @@ test("GSAP cleans up the fixture trigger and repeated menu timelines", async ({ 
   await expect.poll(counts).toEqual([1, 0, 0]);
 });
 
-test("the Work and Contact header scrolls with its page", async ({ page }) => {
+// Phase 7A.1: on owner instruction the header stays fixed on these routes too
+// (the source scrolls it away on Work and Contact; recorded as a deviation).
+test("the Work and Contact header stays fixed while the page scrolls", async ({ page }) => {
   for (const route of ["/work", "/work/alex-carter", "/contact"]) {
     await page.goto(route);
     const header = page.locator(".site-header");
     await header.evaluate(node => node.getAnimations().forEach(animation => animation.finish()));
     await page.evaluate(() => scrollTo(0, 600));
-    await expect.poll(() => header.evaluate(n => n.getBoundingClientRect().top + scrollY)).toBeCloseTo(20, 0);
-    await expect(header).not.toBeInViewport();
+    await expect.poll(() => page.evaluate(() => scrollY)).toBeGreaterThan(500);
+    await expect.poll(() => header.evaluate(n => n.getBoundingClientRect().top)).toBeCloseTo(20, 0);
+    await expect(header).toBeInViewport();
   }
 });

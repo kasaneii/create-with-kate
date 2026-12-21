@@ -333,18 +333,10 @@ a.detail-line-link:focus-visible::after { width: 100%; }
 .detail-related .listing-card-link { padding: 16px; }
 
 .project-detail + .site-footer { position: relative; margin-block-start: -170px; }
-.project-detail-work .home-contact { padding-block-start: 200px; }
-.project-detail-work .home-contact-content { padding-block-end: 0; }
-.project-detail-case .home-contact { --contact-gutter: 32px; --contact-booking-gap: 90px; padding-block-start: 200px; }
-.project-detail-case .home-contact-content { padding-block-end: 400px; }
-.project-detail-case .home-contact-ticker { height: 460px; }
-.project-detail-case .home-contact-labels li:last-child { display: list-item; }
 
 @media (width < 810px) {
   .project-detail[data-project="upcountry-manpower-agency"] .detail-project-button { margin-top: 28px; }
   .project-detail[data-project="molly"] .detail-related { --related-gutter: 16px; }
-
-  .project-detail-case .home-contact-labels { font-size: clamp(7px, 2.75vw, 9px); }
 }
 
 @media (width >= 810px) {
@@ -393,7 +385,6 @@ a.detail-line-link:focus-visible::after { width: 100%; }
 
   .project-detail-case .detail-related { --work-frame-height: 691px; }
   .detail-project-nav p { font-size: 14px; }
-  .project-detail-work .home-contact-content { padding-block-end: 200px; }
 }
 
 @media (width >= 1200px) {

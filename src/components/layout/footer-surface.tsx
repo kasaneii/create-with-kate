@@ -11,7 +11,7 @@ export function FooterSurface({ children }: { children: ReactNode }) {
     const contact = main?.querySelector(".home-contact");
     const strip = main?.querySelector(".home-contact-ticker");
     const trigger = contact ?? strip;
-    if (!trigger || main?.matches(".project-detail-case, .listing-page-case-study")) return;
+    if (!trigger) return;
     const media = gsap.matchMedia();
     media.add("(prefers-reduced-motion: no-preference)", () => {
       // CSS owns flow from first paint. Only the overlap is animated.

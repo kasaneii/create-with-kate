@@ -6,9 +6,8 @@ export function projectTracks(main: HTMLElement, media: gsap.MatchMedia, kind: "
   const strip = main.querySelector<HTMLElement>(".home-contact-strip");
   if (strip) media.add(normal, () => loopVisibleTrack(strip, 40));
 
-  const titleQuery = kind === "case-study" ? normal
-    : normal + " and (width < 810px), " + normal + " and (min-width: 1728px)";
-  media.add(titleQuery, () => revealContactTitle(main));
+  // The shared homepage CTA keeps the homepage's title entrance widths.
+  media.add(normal + " and (width < 810px), " + normal + " and (min-width: 1728px)", () => revealContactTitle(main));
 
   // Editorial related cards use the primary Work treatment from tablet up.
   if (kind !== "work" && !detail) return;

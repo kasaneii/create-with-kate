@@ -101,10 +101,11 @@ test("Resume fades once, work and profile respond, copy restores and failure ann
 
 test("Resume all eight sections support activation and retain focus with the audited offsets", async ({ page }) => {
   await go(page, "/resume");
-  const toggle = page.locator(".resume-navigation summary");
+  const toggle = page.locator(".resume-nav-toggle");
   const ids = ["about", "work", "experience", "education", "skills", "stack", "contact", "intro"];
   for (const [index, id] of ids.entries()) {
-    await toggle.press("Enter");
+    // The source keeps the tablet/desktop navigation open after each selection.
+    if (await toggle.getAttribute("aria-expanded") !== "true") await toggle.press("Enter");
     const action = page.locator('.resume-navigation a[href="#' + id + '"]');
     if (index % 2) await action.click();
     else await action.press("Enter");
@@ -187,7 +188,7 @@ test("live reduction settles motion, keeps direct field pan and Resume keyboard 
   await expect.poll(() => offset(page)).toEqual({ x: 364, y: 0, scale: 1 });
   await stationary(page);
   await menu(page, "/resume");
-  await page.locator(".resume-navigation summary").press("Enter");
+  await page.locator(".resume-nav-toggle").press("Enter");
   await page.locator('.resume-navigation [href="#skills"]').press("Enter");
   await expect(page.locator("#skills")).toBeInViewport();
   await expect(page.locator("#skills .resume-heading")).toHaveCSS("opacity", "1");

@@ -26,7 +26,7 @@
 | 4 Homepage (4A–4E) | Approved and committed (D055) | `ee490dc` |
 | 5 Inner pages (5A–5F), all 20 routes | Approved and committed (D067) | `22542a9` |
 | **6 Motion (6A–6G)** | **Approved and closed (D077), not committed** | PHASE-6-CLOSURE. D077 authorized one commit, `feat: implement and validate portfolio motion system`, and a normal push. That has not happened. |
-| 7 Responsive verification | Not authorized | 7A/7B/7C recommended in PHASE-6-CLOSURE |
+| 7 Responsive verification | 7A.1 approved (D080); rest of 7A, 7B and 7C not authorized | 7A/7B/7C recommended in PHASE-6-CLOSURE |
 | 8 SEO, accessibility, performance | Not started | — |
 | 9 QA and visual comparison | Not started | — |
 | 10 Deployment and domain | Not started; no hosting configured | — |

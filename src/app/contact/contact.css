@@ -134,7 +134,22 @@
 }
 
 .contact-page-heading li:last-child { display: none; }
-.contact-page-graphic { height: var(--contact-graphic-height); background: var(--color-ink); }
+.contact-page-hero { position: relative; z-index: 3; }
+.contact-page-graphic { position: relative; height: var(--contact-graphic-height); background: var(--color-ink); }
+/* Source: full-width, intrinsic-ratio image turned 180 degrees at z-index 1, below
+   the transparent z-index 3 hero and the later Ticker, which covers its lower edge. */
+.contact-page-art {
+  --contact-art-rise: 100px;
+  position: absolute;
+  z-index: 1;
+  top: calc(var(--contact-art-rise) * -1);
+  left: 0;
+  width: 100%;
+  aspect-ratio: 3952 / 1802;
+  rotate: 180deg;
+  pointer-events: none;
+}
+.contact-page-art img { display: block; width: 100%; height: 100%; object-fit: cover; }
 
 .contact-page .home-contact-ticker {
   --contact-gutter: var(--contact-edge);
@@ -151,6 +166,7 @@
 
 @media (width >= 810px) {
   .contact-page { --contact-edge: 16px; --contact-language-font: 14px; --contact-action-font: 13px; --contact-graphic-height: 400px; }
+  .contact-page-art { --contact-art-rise: 200px; }
   .contact-page-hero { padding-top: 130px; }
   .contact-page-top { gap: 60px; }
   .contact-page-actions { width: 100%; }
@@ -164,6 +180,7 @@
 
 @media (width >= 1728px) {
   .contact-page { --contact-edge: 32px; --contact-graphic-height: 650px; }
+  .contact-page-art { --contact-art-rise: 400px; }
   .contact-page-hero { padding-block: 116px 200px; }
   .contact-page-top { grid-template-columns: 490px 500px; justify-content: space-between; padding: 0 24px; }
   .contact-page-actions { align-self: end; margin-bottom: 120px; }
