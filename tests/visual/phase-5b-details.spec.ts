@@ -79,7 +79,8 @@ for (const route of routes) {
       ] as const;
       const measures = [];
       // D080: the CTA and the footer after it follow the approved homepage CTA.
-      const sharedCta = sharedCtaExpectation(width, find("CTA")!.rect);
+      // D081: every project route uses the listing variant, referenced to the source /work CTA.
+      const sharedCta = sharedCtaExpectation(width, find("CTA")!.rect, "work");
       for (const [name, selector, sourceNode, offset] of locators) {
         if (!sourceNode) throw new Error("Missing source " + name);
         const actual = await page.locator(selector).boundingBox();

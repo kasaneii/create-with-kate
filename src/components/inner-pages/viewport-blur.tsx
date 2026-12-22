@@ -1,7 +1,8 @@
 import styles from "./viewport-blur.module.css";
 
-// Fixed bottom-edge blur shared by the homepage, Contact and Playground; the
-// source homepage uses the same layers as Contact (checked at 1440, 768 and 390).
+// Fixed bottom-edge blur shared by the homepage, Contact, Playground, both project
+// listings and all fourteen project details (Phase 7A.2). Every one of those source
+// pages uses the same layers (checked at 1440 and 390; Resume has none).
 // The source layers sample one another. Each mask ramps over an eighth
 // of the bottom 150px, with twice the preceding radius.
 export function ViewportBlur() {

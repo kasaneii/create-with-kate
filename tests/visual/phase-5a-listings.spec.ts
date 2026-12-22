@@ -37,8 +37,9 @@ for (const route of ["work", "case-study"]) {
       };
       const contact = audit.nodes.findIndex(node => node.name === "CTA");
       const footer = audit.nodes.slice(contact).find(node => node.text?.startsWith("Create with Kate"));
-      // D080: the CTA and the footer after it follow the approved homepage CTA.
-      const sharedCta = sharedCtaExpectation(width, audit.nodes[contact]!.rect);
+      // D080: the CTA and the footer after it follow the approved shared CTA; Phase 7A.2
+      // gives both listings the source /work framing of it.
+      const sharedCta = sharedCtaExpectation(width, audit.nodes[contact]!.rect, "work");
       for (const [name, locator, node] of [
         ["hero", ".listing-hero", audit.nodes.find(el => el.name === "Hero")],
         ["heading", ".listing-hero h1", audit.nodes.find(el => el.tag === "h1")],

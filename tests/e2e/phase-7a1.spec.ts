@@ -35,12 +35,19 @@ const ctaGeometry = (page: Page) => page.evaluate(() => {
   };
 });
 
-test("all sixteen project routes render the approved homepage CTA unchanged", async ({ page }) => {
+// Phase 7A.2 (D081): all sixteen project routes use the listing variant. It keeps the
+// homepage content geometry but has its own section height, gradient crop and ticker
+// offset (verified against the source in phase-7a2.spec.ts), identical on every route.
+const content = ({ title, labels, booking }: Awaited<ReturnType<typeof ctaGeometry>>) => ({ title, labels, booking });
+
+test("all sixteen project routes render the approved shared CTA in its listing variant", async ({ page }) => {
   test.setTimeout(240_000);
   expect(projectRoutes).toHaveLength(16);
   await page.setViewportSize({ width: 1440, height: 1000 });
   await ready(page, "/");
   const home = await ctaGeometry(page);
+  await ready(page, "/work");
+  const listing = await ctaGeometry(page);
   for (const route of projectRoutes) {
     await ready(page, route);
     const cta = page.locator(".home-contact");
@@ -52,19 +59,25 @@ test("all sixteen project routes render the approved homepage CTA unchanged", as
     await expect.soft(cta.locator(".home-contact-ticker"), route).toHaveAttribute("data-media-state", "provisional");
     await expect.soft(cta.getByRole("heading", { name: "Get in Touch" }), route).toBeVisible();
     await expect.soft(cta.locator(".booking-link-contact"), route).toHaveAttribute("href", "https://cal.com/katepearzel/call");
-    expect.soft(await ctaGeometry(page), route).toEqual(home);
+    const geometry = await ctaGeometry(page);
+    expect.soft(content(geometry), route).toEqual(content(home));
+    expect.soft(geometry, route).toEqual(listing);
   }
 });
 
-test("the shared CTA matches the homepage at every reference width", async ({ page }) => {
+test("the project-route CTA keeps the homepage content at every reference width", async ({ page }) => {
   test.setTimeout(300_000);
   for (const width of widths) {
     await page.setViewportSize({ width, height: height(width) });
     await ready(page, "/");
     const home = await ctaGeometry(page);
+    let listing: Awaited<ReturnType<typeof ctaGeometry>> | undefined;
     for (const route of ["/work", "/case-study/molly", "/work/alex-carter"]) {
       await ready(page, route);
-      expect.soft(await ctaGeometry(page), route + " at " + width).toEqual(home);
+      const geometry = await ctaGeometry(page);
+      listing ??= geometry;
+      expect.soft(content(geometry), route + " at " + width).toEqual(content(home));
+      expect.soft(geometry, route + " at " + width).toEqual(listing);
       expect.soft(await page.evaluate(() => document.documentElement.scrollWidth), route + " overflow at " + width).toBe(width);
     }
   }

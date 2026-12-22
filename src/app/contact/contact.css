@@ -3,7 +3,9 @@
   --contact-language-font: 12px;
   --contact-action-font: 10px;
   --contact-graphic-height: 350px;
-  padding-bottom: 170px;
+  /* No bottom padding (Phase 7A.2): the footer ends at its natural position
+     after the release, as on the source page (2671px at 1440). The Phase 5
+     padding compensated a static overlap and left 170px blank below the footer. */
   background: var(--color-paper);
   color: var(--color-ink);
 }

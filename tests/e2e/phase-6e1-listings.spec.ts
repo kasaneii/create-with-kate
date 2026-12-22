@@ -106,7 +106,10 @@ for (const [route, count] of [["work", 11], ["case-study", 3]] as const) {
           await page.waitForLoadState("load");
           await page.evaluate(() => document.fonts.ready);
           await expect(page).toHaveURL(baseURL! + path);
+          // goBack can resolve before the cross-document traversal commits (see 5c).
           await page.goBack();
+          await expect(page).toHaveURL(baseURL + "/" + route);
+          await page.waitForLoadState("load");
           await expect.poll(error).toBeLessThanOrEqual(1);
           await page.waitForLoadState("load");
           await page.evaluate(() => document.fonts.ready);

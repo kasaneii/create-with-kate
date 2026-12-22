@@ -12,6 +12,7 @@
   background: var(--color-paper);
   color: var(--detail-text);
   font-family: var(--font-jakarta);
+  font-weight: 600;
 }
 
 .project-detail h1, .project-detail p, .project-detail dl, .project-detail dd { margin: 0; }

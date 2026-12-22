@@ -1,5 +1,6 @@
 import { ListingSurface } from "./listing-surface";
 import { HomeContact } from "@/components/home/home-contact";
+import { ViewportBlur } from "@/components/inner-pages/viewport-blur";
 import { SiteFooter } from "@/components/layout/site-footer";
 import { SiteHeader } from "@/components/navigation/site-header";
 import { MediaFrame } from "@/components/ui/elements";
@@ -103,9 +104,10 @@ export function ProjectListing({ kind }: { kind: ListingKind }) {
             {projects.map(project => <ListingCard key={project.slug} project={project} />)}
           </div>
         </section>
-        <HomeContact />
+        <HomeContact variant="listing" />
       </ListingSurface>
       <SiteFooter backToTopHref="#main-content" />
+      <ViewportBlur />
     </>
   );
 }

@@ -1,5 +1,6 @@
 import { DetailMotion } from "./detail-motion";
 import { HomeContact } from "@/components/home/home-contact";
+import { ViewportBlur } from "@/components/inner-pages/viewport-blur";
 import { SiteFooter } from "@/components/layout/site-footer";
 import { ProjectPreviewCard } from "@/components/listing/project-listing";
 import { SiteHeader } from "@/components/navigation/site-header";
@@ -138,9 +139,10 @@ export function ProjectDetail({ detail }: { detail: Detail }) {
         <DetailMotion key={detail.slug} work={detail.kind === "work"} />
         {detail.kind === "work" ? <WorkBody detail={detail} /> : <CaseBody detail={detail} />}
         <RelatedProjects detail={detail} />
-        <HomeContact />
+        <HomeContact variant="listing" />
       </main>
       <SiteFooter backToTopHref="#main-content" />
+      <ViewportBlur />
     </>
   );
 }

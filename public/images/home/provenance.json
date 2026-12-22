@@ -61,7 +61,8 @@
     "approval": "Owner confirmed own artwork and reuse for the homepage Testimonials to Get in Touch gradient on 2026-12-18 (D078)",
     "placements": [
       "Homepage Get in Touch CTA (Phase 6H)",
-      "Shared CTA on /work, /case-study, 11 Work details and 3 case-study details, same Framer image ID on the live pages (Phase 7A.1)"
+      "Shared CTA on /work, /case-study, 11 Work details and 3 case-study details, same Framer image ID on the live pages (Phase 7A.1)",
+        "Listing CTA crop on all 16 project routes matching the source /work layer: unchanged bytes (Phase 7A.2, D081)"
     ]
   }
 ]

@@ -113,6 +113,8 @@ Dependencies: implemented routes/interactions and audited breakpoint matrix.
 Deliverables: responsive verification matrix, fixes, Phase 7 report.
 Checkpoint: approve responsive parity and any explicit exceptions.
 
+Status: [Phase 7A.1](migration/PHASE-7A1-REPORT.md) (shared CTA, Resume navigation, Contact gradient, fixed header) is approved under D080. [Phase 7A.2](migration/PHASE-7A2-REPORT.md) (the /work CTA framing on all 16 project routes, the bottom-edge blur, the Contact footer and the Firefox font weight) is approved under D081 and D082. The original Phase 7A responsive audit (intermediate widths, landscape, zoom, overflow and sticky boundaries) is still pending. Phase 7B awaits approval.
+
 ## Phase 8 — SEO, Accessibility and Performance Optimization
 Dependencies: stable routes, content, and interactions.
 - [ ] Finalize verified metadata, canonical URLs, social previews, sitemap/robots needs, and redirects.

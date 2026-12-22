@@ -15,11 +15,15 @@ const tickerFrames = [
   { asset: "asset-043", width: 190, height: 136 },
 ] as const;
 
-// The approved homepage CTA (D078/D079), shared unchanged by the homepage,
-// the two project listings and all fourteen project details (Phase 7A.1).
-export function HomeContact() {
+// The approved homepage CTA (D078/D079), shared by the homepage, the two project
+// listings and all fourteen project details (Phase 7A.1, D080). The listing variant
+// (Phase 7A.2, D081) is used on all sixteen project routes: same content and motion,
+// with the source /work CTA framing. The section clips its gradient at its own
+// edges, the gradient is cropped shorter, and phones keep 50px more space below
+// Book a call. The homepage keeps the default framing and its rise into Testimonials.
+export function HomeContact({ variant = "default" }: { variant?: "default" | "listing" }) {
   return (
-    <section id="home-contact" className="home-contact" aria-labelledby="home-contact-title" data-motion-target="contact-sticky">
+    <section id="home-contact" className={variant === "listing" ? "home-contact home-contact-listing" : "home-contact"} aria-labelledby="home-contact-title" data-motion-target="contact-sticky" data-contact-variant={variant}>
       <div className="home-contact-art" aria-hidden="true" data-source-asset="asset-033">
         <Image src="/images/home/contact-gradient.avif" alt="" width={2440} height={2851} sizes="100vw" />
       </div>

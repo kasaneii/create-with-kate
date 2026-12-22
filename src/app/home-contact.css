@@ -338,6 +338,22 @@
   .home-contact-art { height: auto; aspect-ratio: 2440 / 2851; }
 }
 
+/* Listing variant (Phase 7A.2): the source /work CTA. The section clips at its own
+   edges, so the light page shows above a clean full-width gradient edge. The
+   gradient still ends 100px below the section, at 130% (phone) or 135% of its
+   height; from 1728px both variants use the image's own aspect ratio. */
+.home-contact-listing { overflow: clip; }
+.home-contact-listing .home-contact-art { height: 130%; }
+@media (width < 810px) {
+  .home-contact-listing .home-contact-content { padding-block-end: 250px; }
+}
+@media (width >= 810px) {
+  .home-contact-listing .home-contact-art { height: 135%; }
+}
+@media (width >= 1728px) {
+  .home-contact-listing .home-contact-art { height: auto; }
+}
+
 :is(.home-page, .listing-page, [data-detail-motion]) .home-contact-strip { display: flex; width: max-content; padding-inline-start: 10px; }
 :is(.home-page, .listing-page, [data-detail-motion]) .home-contact-strip > * {
   display: flex;

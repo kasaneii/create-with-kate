@@ -75,7 +75,12 @@ for (const route of ["/contact", "/resume"] as const) {
         return { name, source, actual, delta };
       }));
       if (route === "/resume") await expect(page.locator(".site-footer")).toHaveCount(0);
-      expect(Math.abs(local.height - audit.scroll.height)).toBeLessThanOrEqual(1);
+      // Phase 7A.2: without motion the Contact footer keeps its static 170px overlap
+      // (the source's top-of-page release state) but no longer reserves 170px of blank
+      // space after itself. With motion the page height equals the source exactly
+      // (phase-7a2.spec.ts, eleven widths).
+      const staticOverlap = route === "/contact" ? 170 : 0;
+      expect(Math.abs(local.height - (audit.scroll.height - staticOverlap))).toBeLessThanOrEqual(1);
 
       const typography = [];
       if (route === "/resume") {
