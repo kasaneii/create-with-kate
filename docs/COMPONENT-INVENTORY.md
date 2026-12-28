@@ -17,7 +17,7 @@
 | C11 | Related collection | /work/lumenvoice | Deferred | Two-card and case variants in Phase 5 after card and asset work |
 | C12 | Previous/next | /work/lumenvoice | Blocked | Owner must confirm Lumenvoice Previous and Techsourcify Next |
 | C13 | Case study card | /case-study | ui/elements.tsx | Gallery frame diagnostic; stack, category, imagery and full case variant in Phase 5 |
-| C14 | Custom cursor | / | Deferred | Desktop-only behavior, native fallback and exact motion in Phase 6 |
+| C14 | Custom cursor | / | Implemented (Phase 7B, pending review) | `PointerDot`: page-wide homepage dot, fine pointers only, native cursor kept; see the [7B report](migration/PHASE-7B-REPORT.md) |
 | C15 | Booking control | / | ui/elements.tsx | Cleared portrait and live booking href; plus/YOU and swap animation provisional |
 | C16 | Social icons | /contact | navigation/site-header.tsx | Accessible text destinations; original brand icons await clearance |
 | C17 | Tags | / | ui/elements.tsx | Service pill with responsive typography; role and contact variants pending |

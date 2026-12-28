@@ -147,6 +147,10 @@
 }
 .native-menu { position:fixed; top:16px; right:16px; z-index:var(--overlay-layer); background:var(--color-ink); color:var(--color-paper); padding:8px; }
 .native-menu a { display:block; padding:8px; }
+/* Source pointer dot (Phase 7B). Popover resets keep the UA top-layer box from
+   adding margin, border, padding or a Canvas fill. The z-index only applies
+   where the popover API is missing: above the header, blur, menu and loader. */
+.pointer-dot { position:fixed; inset:0 auto auto 0; z-index:12; width:16px; height:16px; margin:0; padding:0; border:0; overflow:visible; border-radius:50%; background:#7c7c7c; color:inherit; opacity:0; pointer-events:none; }
 @media (scripting:none) { .menu-trigger { visibility:hidden; } }
 
 .menu-surface {

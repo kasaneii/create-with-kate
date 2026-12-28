@@ -21,6 +21,11 @@ export const panelSlide = sampled([
 
 export const menuLinks = sampled([0, .13, .375, .61, .787, .903, .969, 1.001, 1.013, 1.015, 1.012, 1.008, 1.005, 1.003, 1.001, 1]);
 
+// Phase 7B: the source pointer dot fades in and out over about .24s with the
+// same ease-out shape in both directions (opacity sampled every ~60ms).
+export const pointerFadeDuration = .24;
+export const pointerFade = sampled([0, .44, .78, .98, 1]);
+
 export const fragmentTravel = sampled([
   0, .006, .015, .052, .133, .303, .502, .637, .727, .792, .842,
   .88, .911, .935, .954, .969, .98, .989, .994, .998, 1,

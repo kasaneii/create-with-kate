@@ -73,6 +73,12 @@ Phase 2 final smoke tests passed with Strict Mode enabled. Single-instance owner
 
 The Phase 3 menu uses a native dialog and the provider's reference-counted lock. The panel uses native nested scrolling. Escape and the close button release the lock and restore focus. The basic menu uses CSS states. Source transitions, footer tile motion, ticker, custom cursor and scrolling calibration remain future motion work.
 
+## Phase 7B pointer and scrolling input
+
+The source pointer dot is `PointerDot` (`src/components/ui/pointer-dot.tsx`), mounted on the homepage only. It is a manual popover in the top layer, positioned with `gsap.quickSetter` on passive window pointer events (mouse only), and faded with `pointerFade` over `.24s`. It has no animation loop, no React updates and no hover variants. It is disabled without a fine, hover-capable pointer and under reduced motion. Touch or pen input, leaving the document, window blur and hidden tabs hide it. Opening a dialog re-raises it above the menu.
+
+During a Lenis glide only, the provider calls `lenis.reset()` when a native scrolling key (PageUp, PageDown, Home, End, Space, ArrowUp, ArrowDown), Tab or a scrollbar press arrives, so the browser's own scroll is not reverted. Do not change lerp or add a second loop to fix input conflicts.
+
 ## Phase 6G interaction constraints
 
 Keep Resume link rectangles stable while the backdrop scales. Contain temporary doubled glyphs at the full case hero boundary. Center narrow booking buttons in layout and allow the title to reflow on font failure. Measure sticky release from layout height before transforms. Compare Playground velocities using actual event intervals and record frame cadence separately. See [motion evidence and limits](migration/PHASE-6G-REPORT.md).

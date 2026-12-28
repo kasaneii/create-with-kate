@@ -11,6 +11,7 @@ import { HomeIntroduction } from "@/components/home/home-introduction";
 import { SiteFooter } from "@/components/layout/site-footer";
 import { SiteHeader } from "@/components/navigation/site-header";
 import { ViewportBlur } from "@/components/inner-pages/viewport-blur";
+import { PointerDot } from "@/components/ui/pointer-dot";
 import "./home.css";
 import "./home-work.css";
 import "./home-content.css";
@@ -36,6 +37,7 @@ export default function Home() {
       </main>
       <SiteFooter backToTopHref="#main-content" />
       <ViewportBlur />
+      <PointerDot />
     </>
   );
 }

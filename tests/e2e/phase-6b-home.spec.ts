@@ -1,6 +1,6 @@
 import { expect, test } from "../helpers/browser";
 
-test("cold entry and refresh settle, loader is finite and pointer follows only inside Hero", async ({ page }) => {
+test("cold entry and refresh settle, loader is finite and the pointer dot follows the page", async ({ page }) => {
   await page.goto("/", { waitUntil: "domcontentloaded" });
   const loader = page.locator(".home-loader");
   const title = page.locator(".home-title");
@@ -13,13 +13,18 @@ test("cold entry and refresh settle, loader is finite and pointer follows only i
   await expect(page.locator(".home-statement")).toHaveCSS("transform", "none");
   await expect(page.locator(".home-grain")).toHaveCSS("opacity", "0.05");
   await expect(page.locator(".home-grain")).toHaveCSS("background-image", /data:image/);
-  const dot = page.locator(".hero-pointer");
+  const dot = page.locator(".pointer-dot");
   await page.mouse.move(300, 500);
   await expect(dot).toHaveCSS("opacity", "1");
   expect((await dot.boundingBox())?.x).toBeCloseTo(291, 0);
   await page.mouse.move(100, 200);
   await expect.poll(async () => (await dot.boundingBox())?.y).toBeCloseTo(189, 0);
+  // Phase 7B: the source dot covers the whole homepage, header included, and
+  // hides when the pointer leaves the document.
   await page.mouse.move(1400, 30);
+  await expect.poll(async () => (await dot.boundingBox())?.x).toBeCloseTo(1391, 0);
+  await expect(dot).toHaveCSS("opacity", "1");
+  await page.evaluate(() => document.documentElement.dispatchEvent(new PointerEvent("pointerout", { bubbles: true, pointerType: "mouse" })));
   await expect(dot).toHaveCSS("opacity", "0");
   await page.reload({ waitUntil: "domcontentloaded" });
   await expect(loader).toBeVisible();
@@ -78,7 +83,7 @@ test("touch and reduced motion leave the static field and usable introduction", 
     await page.emulateMedia({ reducedMotion: "no-preference" });
     await expect(canvas).toHaveAttribute("data-state", "running");
     await page.touchscreen.tap(80, 300);
-    await expect(page.locator(".hero-pointer")).toHaveCSS("opacity", "0");
+    await expect(page.locator(".pointer-dot")).toHaveCSS("opacity", "0");
     await expect(page.locator(".home-loader")).toBeHidden();
     await page.emulateMedia({ reducedMotion: "reduce" });
     await expect(canvas).toHaveAttribute("data-state", "static");
@@ -131,7 +136,7 @@ test("route exit disconnects the canvas and returning creates one field", async 
     const count = () => page.evaluate(() => Reflect.get(window, "paintedFields")() as number);
     await expect.poll(count).toBe(1);
     const previousHero = await page.locator(".home-hero").elementHandle();
-    const previousDot = await page.locator(".hero-pointer").elementHandle();
+    const previousDot = await page.locator(".pointer-dot").elementHandle();
     await page.locator(".menu-trigger").press("Enter");
     await page.locator('.menu-list a[href="/work"]').press("Enter");
     await expect(page.locator(".listing-hero")).toBeVisible();
@@ -139,7 +144,7 @@ test("route exit disconnects the canvas and returning creates one field", async 
     await page.evaluate(() => new Promise(resolve => requestAnimationFrame(() => requestAnimationFrame(resolve))));
     expect(await count()).toBe(0);
     // A stale pointer handler would still move the old dot after unmount.
-    await previousHero!.evaluate(el => el.dispatchEvent(new PointerEvent("pointermove", {
+    await page.evaluate(() => window.dispatchEvent(new PointerEvent("pointermove", {
       clientX: 500, clientY: 400, pointerType: "mouse",
     })));
     expect(await previousDot!.evaluate(el => (el as HTMLElement).style.transform)).toBe("");

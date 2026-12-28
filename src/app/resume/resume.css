@@ -194,7 +194,9 @@
 .resume-work-content { display: grid; gap: 8px; padding: 16px; }
 .resume-work-content > div { display: flex; align-items: center; justify-content: space-between; gap: 8px; min-height: 18px; }
 .resume-work-content h3 { font: 600 var(--resume-display-size)/1.2 var(--font-display); letter-spacing: -.4px; overflow-wrap: anywhere; }
-.resume-work-content svg { width: 18px; height: 18px; flex: 0 0 18px; color: var(--resume-muted); }
+/* Source: the up-right arrow rests turned 45° clockwise (pointing right) and
+   returns to up-right on hover or focus (Phase 7B closure). */
+.resume-work-content svg { width: 18px; height: 18px; flex: 0 0 18px; color: var(--resume-muted); transform: rotate(45deg); }
 .resume-work-content p { color: var(--resume-muted); font: 600 var(--resume-card-copy-size)/1.2 var(--font-display); letter-spacing: -.04em; }
 
 .resume-timeline { display: grid; gap: 48px; }
@@ -226,7 +228,7 @@
 .resume-action-card { display: flex; gap: 32px; align-items: center; padding: 8px 16px; border-radius: 8px; background: white; font: 600 var(--resume-display-size)/1.2 var(--font-display); letter-spacing: -.4px; }
 .resume-action-card > span > span { font-feature-settings: "salt", "ss01", "ss02", "ss03", "ss04", "ss07"; }
 .resume-action-card svg { width: 20px; height: 20px; color: var(--resume-muted); }
-.resume-action-card:is(:hover, :focus-visible) { box-shadow: inset 0 0 0 1px #aaa; }
+.resume-action-card:focus-visible { box-shadow: inset 0 0 0 1px #aaa; }
 
 @media (width >= 810px) {
   .resume-page { --resume-body-size: 16px; --resume-heading-size: 16px; --resume-meta-size: 11px; --resume-display-size: 14px; --resume-card-copy-size: 11px; --resume-section-end: 60px; }
@@ -274,9 +276,17 @@
 .resume-page :is(.resume-profile-actions a, .resume-profile-socials a, .resume-view-work, .resume-stack a):is(:hover, :focus-visible),
 .resume-stack a:is(:hover, :focus-visible) svg { color: #1d64ff; }
 .resume-profile-actions a:is(:hover, :focus-visible)::after { transform: scaleX(1); }
-.resume-work-card:is(:hover, :focus-visible) .resume-work-content { background: #1d64ff; color: var(--color-paper); }
-.resume-work-card:is(:hover, :focus-visible) p { color: var(--color-paper); }
-.resume-work-card:is(:hover, :focus-visible) svg { color: #0a0a0a; }
+.resume-work-card:focus-visible .resume-work-content { background: #1d64ff; color: var(--color-paper); }
+.resume-work-card:focus-visible p { color: var(--color-paper); }
+.resume-work-card:focus-visible svg { color: #0a0a0a; transform: none; }
+/* Phase 7B: the source's work and action card variants ignore taps, so their
+   hover states apply to fine pointers only and never stick after a touch. */
+@media (hover: hover) and (pointer: fine) {
+  .resume-action-card:hover { box-shadow: inset 0 0 0 1px #aaa; }
+  .resume-work-card:hover .resume-work-content { background: #1d64ff; color: var(--color-paper); }
+  .resume-work-card:hover p { color: var(--color-paper); }
+  .resume-work-card:hover svg { color: #0a0a0a; transform: none; }
+}
 
 @media (prefers-reduced-motion: no-preference) {
   .resume-work-content svg, .resume-work-media::before {
@@ -294,7 +304,10 @@
   .resume-content :is(a, svg, .resume-work-content, .resume-work-content p, .resume-copy-email span) {
     transition: color .24s, background-color .24s;
   }
-  .resume-content .resume-work-content svg { transition: color .24s, transform .45s ease-out; }
-  .resume-work-card:is(:hover, :focus-visible) svg { transform: rotate(-45deg); }
-  .resume-work-card:is(:hover, :focus-visible) .resume-work-media::before { transform: scale(1.047); }
+  /* Sampled from the source: about .3s each way, fitted within .5% of the turn. */
+  .resume-content .resume-work-content svg { transition: color .24s, transform .3s cubic-bezier(.45,0,.55,1); }
+  .resume-work-card:focus-visible .resume-work-media::before { transform: scale(1.047); }
+  @media (hover: hover) and (pointer: fine) {
+    .resume-work-card:hover .resume-work-media::before { transform: scale(1.047); }
+  }
 }

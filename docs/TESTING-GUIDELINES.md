@@ -69,3 +69,14 @@ Use the [6G report](migration/PHASE-6G-REPORT.md) to separate route smoke, settl
 - **Landscape, short and zoomed viewports** cover menu reachability. Browser zoom is emulated as a smaller CSS viewport at a higher device scale (1280px at 200% is 640px at DPR 2).
 
 This is emulation, not device coverage (see Limits). The source comparison sweeps behind the report are local scripts, not part of the suite.
+
+## Phase 7B interaction coverage
+
+`tests/e2e/phase-7b.spec.ts` covers:
+- the pointer dot's size, colour, offset, page-wide scope, stacking above the open menu (a screenshot changes when the dot is hidden over the opaque panel), leave, blur and touch hiding, text selection, absence on other routes, touch-only and reduced-motion contexts;
+- End, Home, PageDown, Space, Tab and scrollbar input during the Lenis glide;
+- Resume card hovers for mouse versus touch taps;
+- the touch menu lock, landscape panel scrolling, rotation and rapid taps (Chromium CDP);
+- toolbar-sized heights, the Hero 630px minimum, the header, the blur and the unrestricted viewport meta.
+
+Firefox cannot emulate a coarse-only pointer, so touch-only assertions run in Chromium and WebKit; WebKit does not tab to links by default, so it skips the Tab check. The manual device checklist is in the [7B report](migration/PHASE-7B-REPORT.md).

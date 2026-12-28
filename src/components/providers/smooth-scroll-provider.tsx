@@ -116,11 +116,30 @@ export function SmoothScrollProvider({
       target.focus({ preventScroll: true });
       engine.scrollTo(target, { duration: .67, easing: fragmentTravel });
     };
+    // Phase 7B: for about two seconds after a wheel gesture Lenis re-applies its
+    // smoothed position every frame, which swallowed End, Space, PageDown, the
+    // arrows, Tab focus scrolling and scrollbar drags. Stop only that remaining
+    // glide (Lenis' documented reset) so the browser's own scroll takes over.
+    const scrollKeys = new Set(["PageUp", "PageDown", "Home", "End", " ", "ArrowUp", "ArrowDown", "Tab"]);
+    const editable = "input, textarea, select, [contenteditable]:not([contenteditable='false'])";
+    const yieldToKeys = (event: KeyboardEvent) => {
+      const engine = instance.current;
+      if (!engine?.isSmooth || event.defaultPrevented || !scrollKeys.has(event.key)) return;
+      const target = event.target instanceof Element ? event.target : null;
+      if (event.key !== "Tab" && target?.closest(event.key === " " ? editable + ", button, summary" : editable)) return;
+      engine.reset();
+    };
+    const yieldToScrollbar = (event: PointerEvent) => {
+      const engine = instance.current;
+      if (engine?.isSmooth && event.target === root && event.clientX >= root.clientWidth) engine.reset();
+    };
     const synchronize = () => {
       instance.current?.resize();
       instance.current?.reset();
       ScrollTrigger.refresh();
     };
+    window.addEventListener("keydown", yieldToKeys);
+    window.addEventListener("pointerdown", yieldToScrollbar);
     window.addEventListener("click", followFragment);
     reduced.addEventListener("change", configure);
     window.addEventListener("pageshow", synchronize);
@@ -128,6 +147,8 @@ export function SmoothScrollProvider({
     configure();
     return () => {
       disposed = true;
+      window.removeEventListener("keydown", yieldToKeys);
+      window.removeEventListener("pointerdown", yieldToScrollbar);
       window.removeEventListener("click", followFragment);
       reduced.removeEventListener("change", configure);
       window.removeEventListener("pageshow", synchronize);

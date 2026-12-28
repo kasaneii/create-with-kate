@@ -52,26 +52,6 @@ function enter(hero: HTMLElement, loader: HTMLElement) {
   return removeListeners;
 }
 
-function follow(hero: HTMLElement, dot: HTMLElement) {
-  const place = gsap.quickSetter(dot, "css");
-  const show = gsap.fromTo(dot, { opacity: 0 }, { opacity: 1, duration: .2, ease: subtitleEase, paused: true });
-  const hide = () => show.reverse();
-  const move = (event: PointerEvent) => {
-    if (event.pointerType !== "mouse") return;
-    place({ x: event.clientX - 9, y: event.clientY - 11 });
-    show.play();
-  };
-  hero.addEventListener("pointermove", move);
-  hero.addEventListener("pointerleave", hide);
-  window.addEventListener("blur", hide);
-  return () => {
-    hero.removeEventListener("pointermove", move);
-    hero.removeEventListener("pointerleave", hide);
-    window.removeEventListener("blur", hide);
-    gsap.set(dot, { clearProps: "transform,opacity" });
-  };
-}
-
 function revealPills(intro: HTMLElement) {
   intro.querySelectorAll<HTMLElement>(".home-disciplines li").forEach((pill, index) => {
     gsap.from(pill, {
@@ -100,14 +80,12 @@ function shrinkIntro(hero: HTMLElement, intro: HTMLElement) {
 
 export function HomeMotion() {
   const loader = useRef<HTMLDivElement>(null);
-  const dot = useRef<HTMLDivElement>(null);
   useGSAP(() => {
     const overlay = loader.current;
-    const pointer = dot.current;
     const main = overlay?.parentElement;
     const hero = main?.querySelector<HTMLElement>(".home-hero");
     const intro = main?.querySelector<HTMLElement>(".home-intro");
-    if (!main || !overlay || !pointer || !hero || !intro) return;
+    if (!main || !overlay || !hero || !intro) return;
 
     const canvas = hero.querySelector("canvas")!;
     const grain = hero.querySelector<HTMLElement>(".home-grain")!;
@@ -136,7 +114,6 @@ export function HomeMotion() {
     media.add(normal, () => revealWorkHeadings(main));
     media.add(normal + " and (min-width: 1728px)", () => expandShowreel(main));
     animateLowerHome(main, media, normal, grain.style.backgroundImage);
-    media.add(normal + " and (pointer: fine) and (hover: hover)", () => follow(hero, pointer));
     return () => {
       reduced.removeEventListener("change", skipLoader);
       media.revert();
@@ -145,14 +122,11 @@ export function HomeMotion() {
   }, { scope: loader });
 
   return (
-    <>
-      <div className="home-loader" ref={loader} aria-hidden="true">
-        <div className="loader-label">
-          <div><span>Create</span>{" "}<span>with</span>{" "}<span>Kate</span></div>
-          <small>A design developer, redefining digital</small>
-        </div>
+    <div className="home-loader" ref={loader} aria-hidden="true">
+      <div className="loader-label">
+        <div><span>Create</span>{" "}<span>with</span>{" "}<span>Kate</span></div>
+        <small>A design developer, redefining digital</small>
       </div>
-      <div className="hero-pointer" ref={dot} aria-hidden="true" />
-    </>
+    </div>
   );
 }
