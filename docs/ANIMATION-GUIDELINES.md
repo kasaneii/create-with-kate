@@ -79,6 +79,12 @@ The source pointer dot is `PointerDot` (`src/components/ui/pointer-dot.tsx`), mo
 
 During a Lenis glide only, the provider calls `lenis.reset()` when a native scrolling key (PageUp, PageDown, Home, End, Space, ArrowUp, ArrowDown), Tab or a scrollbar press arrives, so the browser's own scroll is not reverted. Do not change lerp or add a second loop to fix input conflicts.
 
+## Phase 7C.1 Playground viewport, gestures and menu lock (D086)
+
+The Playground page and canvas use `height: 100vh; height: 100dvh;` so phones size them to the visible viewport; desktop engines resolve both to the same height. The canvas uses `touch-action: pinch-zoom`: one finger pans through pointer events, two fingers stay with the browser, which cancels the drag pointer (`pointercancel` → `stop()`, no release travel). Do not return to `none`. While a field drag is active, a document `selectstart` listener (registered and aborted with the field's other listeners) blocks WebKit's text selection. The 6F drag, release (350ms velocity multiplier, ±420px) and wheel calibration is unchanged.
+
+While the scroll lock is held (the menu), the provider records `scrollY` and restores it after any `resize`, because Chromium's mobile rotation anchor otherwise moves the locked page by hit-testing the open dialog. The listener exists only while locked. Do not restore on lock release: menu navigation must keep the next page's own scroll position.
+
 ## Phase 6G interaction constraints
 
 Keep Resume link rectangles stable while the backdrop scales. Contain temporary doubled glyphs at the full case hero boundary. Center narrow booking buttons in layout and allow the title to reflow on font failure. Measure sticky release from layout height before transforms. Compare Playground velocities using actual event intervals and record frame cadence separately. See [motion evidence and limits](migration/PHASE-6G-REPORT.md).

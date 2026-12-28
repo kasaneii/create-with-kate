@@ -3,7 +3,12 @@
   --playground-title-width: 80%;
   --playground-field-top: 75px;
   position: relative;
+  /* Phase 7C.1: the source uses 100vh, which mobile browsers resolve to the
+     large viewport, so with the toolbar shown the canvas ran under it and the
+     page could scroll by the toolbar height. dvh follows the visible viewport;
+     desktop engines resolve both units to the same height. */
   height: 100vh;
+  height: 100dvh;
   overflow: clip;
   background: var(--color-paper);
   color: var(--color-ink);
@@ -32,8 +37,11 @@
   position: absolute;
   inset: var(--playground-field-top) 0 auto;
   height: 100vh;
+  height: 100dvh;
   overflow: clip;
-  touch-action: none;
+  /* One finger pans the field. Two fingers stay with the browser for pinch
+     zoom (the source uses none); the browser cancels the drag pointer. */
+  touch-action: pinch-zoom;
   user-select: none;
   cursor: grab;
 }

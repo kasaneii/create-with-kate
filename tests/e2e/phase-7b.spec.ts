@@ -326,8 +326,7 @@ test("the touch menu locks the page, scrolls its panel, survives rotation and ra
     expect(await scrollTop(page)).toBe(reading);
 
     // Landscape: the panel scrolls natively inside the dialog while the page stays put.
-    // (Returning to portrait after scrolling the panel can move the reading position
-    // in Chromium emulation; that case is on the physical-device checklist.)
+    // Phase 7C.1: returning to portrait after scrolling the panel keeps the reading position.
     await trigger.tap();
     await expect(dialog).toBeVisible();
     const panel = page.locator(".menu-panel");
@@ -340,11 +339,13 @@ test("the touch menu locks the page, scrolls its panel, survives rotation and ra
     expect(await scrollTop(page)).toBe(reading);
     expect(await page.evaluate(() => document.documentElement.scrollWidth)).toBe(844);
     await page.setViewportSize({ width: 390, height: 844 });
+    await expect.poll(() => scrollTop(page)).toBe(reading);
     await close.tap();
     await expect(dialog).toBeHidden();
     await expect(trigger).toBeFocused();
     expect(await page.evaluate(() => document.documentElement.style.overflow)).toBe("");
     expect(await page.evaluate(() => document.documentElement.scrollWidth)).toBe(390);
+    expect(await scrollTop(page)).toBe(reading);
 
     // Rapid taps where the trigger and close control overlap settle into one consistent state.
     const box = (await trigger.boundingBox())!;

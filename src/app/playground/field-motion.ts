@@ -150,6 +150,9 @@ export function attachField(field: HTMLElement, updateWindow: (offset: Point) =>
   field.addEventListener("lostpointercapture", cancel, { signal });
   field.addEventListener("wheel", wheel, { signal, passive: false });
   field.addEventListener("keydown", key, { signal });
+  // WebKit starts a text selection when a captured mouse drag leaves the field
+  // (the source then selects header text). Block selection only while dragging.
+  document.addEventListener("selectstart", event => { if (drag) event.preventDefault(); }, { signal });
   window.addEventListener("blur", interrupt, { signal });
   window.addEventListener("pagehide", interrupt, { signal });
   document.addEventListener("visibilitychange", interrupt, { signal });

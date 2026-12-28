@@ -40,6 +40,7 @@ export function SmoothScrollProvider({
     const reduced = window.matchMedia("(prefers-reduced-motion: reduce)");
     const locks = new Set<symbol>();
     let previousOverflow = "";
+    let lockedTop = 0;
     let disposed = false;
     let removeScrollListener: (() => void) | undefined;
 
@@ -81,17 +82,27 @@ export function SmoothScrollProvider({
         console.error("Smooth scrolling unavailable; native scrolling remains enabled.", error);
       }
     };
+    // Phase 7C.1: on orientation-change resizes, Chromium's mobile rotation
+    // anchor hit-tests the viewport. With the menu open that is the scrolled
+    // dialog panel, so it moved the locked page underneath. Nothing else may
+    // move the page while it is locked, so restore it after a resize.
+    const holdLockedPosition = () => {
+      if (locks.size && window.scrollY !== lockedTop) window.scrollTo({ top: lockedTop, behavior: "instant" });
+    };
     acquireLock.current = () => {
       if (disposed) return () => undefined;
       const key = Symbol("scroll-lock");
       if (!locks.size) {
         previousOverflow = root.style.overflow;
+        lockedTop = window.scrollY;
         root.style.overflow = "hidden";
         instance.current?.stop();
+        window.addEventListener("resize", holdLockedPosition);
       }
       locks.add(key);
       return () => {
         if (disposed || !locks.delete(key) || locks.size) return;
+        window.removeEventListener("resize", holdLockedPosition);
         root.style.overflow = previousOverflow;
         instance.current?.start();
       };
@@ -153,6 +164,7 @@ export function SmoothScrollProvider({
       reduced.removeEventListener("change", configure);
       window.removeEventListener("pageshow", synchronize);
       window.removeEventListener("popstate", synchronize);
+      window.removeEventListener("resize", holdLockedPosition);
       if (locks.size) root.style.overflow = previousOverflow;
       locks.clear();
       acquireLock.current = () => () => undefined;

@@ -79,4 +79,6 @@ This is emulation, not device coverage (see Limits). The source comparison sweep
 - the touch menu lock, landscape panel scrolling, rotation and rapid taps (Chromium CDP);
 - toolbar-sized heights, the Hero 630px minimum, the header, the blur and the unrestricted viewport meta.
 
+`tests/e2e/phase-7c1.spec.ts` covers the Playground through toolbar-sized, rotated, tablet, short and desktop resizes (page equals the viewport, tile coverage, preserved pan, no document scroll), Ctrl+wheel left to the browser, secondary buttons, no selection or link activation after drags (including WebKit), and in Chromium CDP: two-finger pinch zoom with drag cancellation, a drag held through an orientation change, and menu navigation after a rotation. The 7B menu test now asserts the full rotation round trip. Raw `Input.dispatchTouchEvent` multi-touch produces pinch zoom in headless Chromium; `Input.synthesizePinchGesture` does not.
+
 Firefox cannot emulate a coarse-only pointer, so touch-only assertions run in Chromium and WebKit; WebKit does not tab to links by default, so it skips the Tab check. The manual device checklist is in the [7B report](migration/PHASE-7B-REPORT.md).
