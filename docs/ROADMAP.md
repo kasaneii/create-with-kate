@@ -113,7 +113,14 @@ Dependencies: implemented routes/interactions and audited breakpoint matrix.
 Deliverables: responsive verification matrix, fixes, Phase 7 report.
 Checkpoint: approve responsive parity and any explicit exceptions.
 
-Status: [Phase 7A.1](migration/PHASE-7A1-REPORT.md) (shared CTA, Resume navigation, Contact gradient, fixed header) is approved under D080. [Phase 7A.2](migration/PHASE-7A2-REPORT.md) (the /work CTA framing on all 16 project routes, the bottom-edge blur, the Contact footer and the Firefox font weight) is approved under D081 and D082. The [Phase 7A responsive audit](migration/PHASE-7A-REPORT.md) is approved under D083: six corrections, and the Hero 630px minimum retained. Enlarged-text clipping moves to Phase 8 remediation and Phase 9 verification. Physical devices, toolbars, safe areas and the custom cursor move to Phase 7B. [Phase 7B](migration/PHASE-7B-REPORT.md) (page-wide source pointer dot, keyboard and scrollbar input during the Lenis glide, Resume touch hovers, viewport and performance audit, device checklist) is approved under D084 and D085, including its closure batch (Resume work-card arrow, final validation); device checks are pending for Phase 7C. [Phase 7C.1](migration/PHASE-7C1-REPORT.md) (Playground viewport and gestures, menu rotation shift, WebKit drag selection, owner device checklist) is approved under D086. Phase 7C.2 (device results, confirmed fixes, final Phase 7 regression and closure) awaits the owner's physical-device testing.
+Status: [Phase 7A.1](migration/PHASE-7A1-REPORT.md) (shared CTA, Resume navigation, Contact gradient, fixed header) is approved under D080. [Phase 7A.2](migration/PHASE-7A2-REPORT.md) (the /work CTA framing on all 16 project routes, the bottom-edge blur, the Contact footer and the Firefox font weight) is approved under D081 and D082. The [Phase 7A responsive audit](migration/PHASE-7A-REPORT.md) is approved under D083: six corrections, and the Hero 630px minimum retained. Enlarged-text clipping moves to Phase 8 remediation and Phase 9 verification. Physical devices, toolbars, safe areas and the custom cursor move to Phase 7B. [Phase 7B](migration/PHASE-7B-REPORT.md) (page-wide source pointer dot, keyboard and scrollbar input during the Lenis glide, Resume touch hovers, viewport and performance audit, device checklist) is approved under D084 and D085, including its closure batch (Resume work-card arrow, final validation); device checks are pending for Phase 7C. [Phase 7C.1](migration/PHASE-7C1-REPORT.md) (Playground viewport and gestures, menu rotation shift, WebKit drag selection, owner device checklist) is approved under D086. **Phase 7 is closed under D087** ([closure](migration/PHASE-7-CLOSURE.md)): responsive and interaction implementation complete; browser-emulated validation passed; physical-device validation deferred to Phase 9.
+
+## Phase 7D — Framer Asset Recovery and Integration
+Status: read-only discovery and planning audit authorized under D087. Recovery, downloads, video work, the external backup and integration each need separate owner approval.
+- [ ] Reconcile every original asset on the 20 routes against the preserved references and current placements.
+- [ ] Video recovery proposal for the 15 mandatory originals and 28 Mux references.
+- [ ] Reference backup to an approved destination with SHA-256 and restore verification.
+- [ ] Approved recovery, optimization and integration with untouched masters kept separately.
 
 ## Phase 8 — SEO, Accessibility and Performance Optimization
 Dependencies: stable routes, content, and interactions.
@@ -127,6 +134,8 @@ Checkpoint: approve optimization results and release criteria before final QA.
 
 ## Phase 9 — Quality Assurance and Visual Comparison
 Dependencies: completed implementation and approved optimization criteria.
+- [ ] **Required gate (D087):** complete the physical-device checklist in [Phase 7 closure section 4](migration/PHASE-7-CLOSURE.md#4-phase-9-required-gate-physical-device-validation-deferred-under-d087) on iPhone Safari, Android, tablet and hybrid devices against a production build; none is passed yet.
+- [ ] Re-check the three intermittent Firefox risks (D082 font request, D084 resize read, D087 provider-harness click).
 - [ ] Run production build, type/lint checks, and relevant Playwright scenarios.
 - [ ] Compare every route/state across the agreed browser/viewport matrix.
 - [ ] Validate links, forms/integrations if present, media, reduced motion, and console/network behavior.

@@ -24,7 +24,7 @@ Before accepting comparisons, reproduce the recorded initial/settled/revealed st
 
 ## Limits
 
-All Playwright coverage is browser emulation: viewport sizes, device scale, touch flags and zoom are simulated in desktop engines, not real iOS or Android devices. Real touch, the browser toolbar and dynamic viewport behavior, safe areas, the custom cursor and device performance belong to Phase 7B and Phase 9. Final assets, fonts and the 15 original videos are still outstanding, so no passing test clears those gates.
+All Playwright coverage is browser emulation: viewport sizes, device scale, touch flags and zoom are simulated in desktop engines, not real iOS or Android devices. Real touch, the browser toolbar and dynamic viewport behavior, safe areas, the custom cursor and device performance are a required Phase 9 gate (D087; checklist in [Phase 7 closure](migration/PHASE-7-CLOSURE.md)). Final assets, fonts and the 15 original videos are still outstanding, so no passing test clears those gates.
 
 ## Development-only provider fixture
 
@@ -80,5 +80,7 @@ This is emulation, not device coverage (see Limits). The source comparison sweep
 - toolbar-sized heights, the Hero 630px minimum, the header, the blur and the unrestricted viewport meta.
 
 `tests/e2e/phase-7c1.spec.ts` covers the Playground through toolbar-sized, rotated, tablet, short and desktop resizes (page equals the viewport, tile coverage, preserved pan, no document scroll), Ctrl+wheel left to the browser, secondary buttons, no selection or link activation after drags (including WebKit), and in Chromium CDP: two-finger pinch zoom with drag cancellation, a drag held through an orientation change, and menu navigation after a rotation. The 7B menu test now asserts the full rotation round trip. Raw `Input.dispatchTouchEvent` multi-touch produces pinch zoom in headless Chromium; `Input.synthesizePinchGesture` does not.
+
+Intermittent Firefox risks for Phase 9: the `phase-5c` font request (D082), the `home-phase-4e` 1px resize read (D084) and a click interception in the development-only `provider-contract` harness (D087). Only one Playwright run may use the development server at a time: the temporary harness route refuses to be created twice.
 
 Firefox cannot emulate a coarse-only pointer, so touch-only assertions run in Chromium and WebKit; WebKit does not tab to links by default, so it skips the Tab check. The manual device checklist is in the [7B report](migration/PHASE-7B-REPORT.md).
