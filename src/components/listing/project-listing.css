@@ -97,6 +97,9 @@
 }
 
 .listing-work-meta .listing-card-identity { flex: 1; gap: 8px; }
+/* Phase 7A: on phones the source keeps the title on one line until it nears the
+   right-aligned category (10px apart at 361px), so the gap is a small minimum. */
+@media (width < 810px) { .listing-work-meta { gap: 8px; } }
 .listing-work-meta h2 { font: inherit; overflow-wrap: anywhere; }
 .listing-work-meta time { display: none; }
 .listing-work-meta :is(p, time) { margin: 0; color: var(--listing-copy-muted); }

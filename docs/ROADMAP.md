@@ -101,7 +101,7 @@ The [closure record](migration/PHASE-6-CLOSURE.md) carries forward A16 playback,
 
 ## Proposed adjustments (not approved), 2026-12-18
 
-An assessment-only media and hosting track (proposals P001–P007 in the [decision log](DECISION-LOG.md)) may run alongside Phase 7 and must end in a report before Phase 8: asset gap check, hosting eligibility comparison, object-storage evaluation, video recovery feasibility and international-client readiness scope. No extraction, upload, account, spending or hosting change is authorized. Vercel remains the confirmed target.
+An assessment-only media and hosting track (proposals P021–P027 in the [decision log](DECISION-LOG.md)) may run alongside Phase 7 and must end in a report before Phase 8: asset gap check, hosting eligibility comparison, object-storage evaluation, video recovery feasibility and international-client readiness scope. No extraction, upload, account, spending or hosting change is authorized. Vercel remains the confirmed target.
 
 ## Phase 7 — Responsive Development
 Dependencies: implemented routes/interactions and audited breakpoint matrix.
@@ -113,7 +113,7 @@ Dependencies: implemented routes/interactions and audited breakpoint matrix.
 Deliverables: responsive verification matrix, fixes, Phase 7 report.
 Checkpoint: approve responsive parity and any explicit exceptions.
 
-Status: [Phase 7A.1](migration/PHASE-7A1-REPORT.md) (shared CTA, Resume navigation, Contact gradient, fixed header) is approved under D080. [Phase 7A.2](migration/PHASE-7A2-REPORT.md) (the /work CTA framing on all 16 project routes, the bottom-edge blur, the Contact footer and the Firefox font weight) is approved under D081 and D082. The original Phase 7A responsive audit (intermediate widths, landscape, zoom, overflow and sticky boundaries) is still pending. Phase 7B awaits approval.
+Status: [Phase 7A.1](migration/PHASE-7A1-REPORT.md) (shared CTA, Resume navigation, Contact gradient, fixed header) is approved under D080. [Phase 7A.2](migration/PHASE-7A2-REPORT.md) (the /work CTA framing on all 16 project routes, the bottom-edge blur, the Contact footer and the Firefox font weight) is approved under D081 and D082. The [Phase 7A responsive audit](migration/PHASE-7A-REPORT.md) is approved under D083: six corrections, and the Hero 630px minimum retained. Enlarged-text clipping moves to Phase 8 remediation and Phase 9 verification. Physical devices, toolbars, safe areas and the custom cursor move to Phase 7B, which awaits approval.
 
 ## Phase 8 — SEO, Accessibility and Performance Optimization
 Dependencies: stable routes, content, and interactions.

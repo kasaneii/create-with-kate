@@ -206,6 +206,10 @@
 .resume-employer-mark { width: 32px; height: 32px; flex: 0 0 32px; border-radius: 6px; background: var(--tile-fill); }
 .resume-date { margin-inline-start: auto; text-align: end; }
 .resume-page .resume-bullets { display: grid; gap: 8px; padding-inline-start: 1.4318em; list-style: disc; }
+/* Phase 7A: Firefox draws disc markers in its internal bullet font, whose metrics
+   raise each item's first line from 21 to 22.7px (+18px over the page). The source
+   sets the marker in the text font; with it every engine keeps 21px lines. */
+.resume-page .resume-bullets li::marker { font-family: inherit; }
 
 .resume-page .resume-skills, .resume-page .resume-actions { display: flex; flex-wrap: wrap; gap: 16px; padding: 0; list-style: none; }
 .resume-skills li { padding: 8px 16px; border-radius: 8px; background: white; color: var(--resume-muted); font: 600 var(--resume-display-size)/1.2 var(--font-display); letter-spacing: -.4px; box-shadow: 0 2px 12px rgb(23 23 23 / .04); }

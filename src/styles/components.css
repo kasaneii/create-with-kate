@@ -65,7 +65,7 @@
 .footer-social-pair, .footer-action-pair { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:var(--footer-gap); }
 .footer-brand { position:absolute; z-index:-1; top:50%; left:50%; transform:translate(-50%,-50%); white-space:nowrap; margin:0; font:600 32px/38.4px var(--font-display); letter-spacing:-.96px; }
 .footer-tile { display:flex; flex-direction:column; justify-content:space-between; height:156px; min-width:0; padding:32px; background:var(--tile-fill); border-radius:var(--radius-card); font:700 16px/20.8px var(--font-jakarta); letter-spacing:-.48px; backdrop-filter:blur(10px); }
-.footer-tile > span:first-child { overflow-wrap:anywhere; }
+.footer-tile > span:first-child { overflow-wrap:anywhere; margin-inline-end:-24px; } /* Phase 7A: like the source, a label may use the tile's right padding (8px stays clear) before wrapping */
 .footer-icon { display:flex; align-self:flex-end; align-items:center; justify-content:center; width:48px; height:48px; border-radius:50%; background:var(--color-paper); }
 @media (810px <= width < 1200px) {
  .footer-brand { font-size:64px; line-height:76.8px; letter-spacing:-1.92px; }
@@ -83,6 +83,12 @@
  .footer-social-pair .footer-tile { height:146px; }
 }
 @media(min-width:810px) { .service-tag { font-size:16px; line-height:19.2px; } }
+/* Phase 7A: the source tablet header (810-1199px) has no location or clock; the
+   14px identity sits at the left, with GET IN TOUCH and the menu on the right. */
+@media (810px <= width < 1200px) {
+ .header-location { display:none; }
+ .header-identity { font-size:14px; line-height:16.8px; }
+}
 @media(width < 810px) {
  .site-header { height:20px; font-size:12px; line-height:14.4px; }
  .header-location, .header-contact, .identity-desktop { display:none; } .identity-mobile { display:inline; }

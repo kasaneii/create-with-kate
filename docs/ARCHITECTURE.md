@@ -1,10 +1,18 @@
 # Application Architecture
 
-Current through [Phase 6 closure](migration/PHASE-6-CLOSURE.md).
+Current through [Phase 7A.2](migration/PHASE-7A2-REPORT.md) (D082) and the Phase 7A responsive audit.
 
 ## Runtime and boundaries
 
-Next.js App Router keeps route content server-rendered. Client components own the dialog, scroll provider, interactive controls and scoped animation lifecycles. Shared header behavior varies by route. Resume and Playground keep their standalone endings. The development gallery returns 404 in production.
+Next.js App Router keeps route content server-rendered. Client components own the dialog, scroll provider, interactive controls and scoped animation lifecycles.
+
+Shared surfaces:
+- **Header:** the global header stays fixed on all 20 routes (D080).
+- **Contact CTA:** one component, `HomeContact`. The homepage uses its default framing; all 16 project routes use the `listing` variant, the source /work framing (D081, D082).
+- **Bottom-edge blur:** `ViewportBlur` renders on 19 routes, every route except /resume.
+- **Endings:** Resume and Playground keep their standalone endings, with no shared footer.
+
+The development gallery returns 404 in production.
 
 ### Shared motion lifecycle
 
@@ -14,13 +22,22 @@ Scoped GSAP contexts and matchMedia own triggers, timelines and cleanup. The Her
 
 ## Actual directories
 
-- src/app: root layout, 20 public route entries, development gallery and shared styles.
-- src/components/providers: global scrolling lifecycle.
-- src/lib/animation: safe GSAP/ScrollTrigger/useGSAP registration.
+- src/app: root layout, 20 public route entries, development gallery and route styles.
+- src/components:
+  - providers: the global scrolling lifecycle;
+  - navigation: header, menu and clock;
+  - layout: footer and its release surface, plus primitives;
+  - home: homepage sections and their motion;
+  - listing: the /work and /case-study listings;
+  - projects: the shared project-page template, data and motion;
+  - inner-pages: the Resume controls and the bottom-edge blur;
+  - ui: shared elements and the booking link.
+- src/lib/animation: safe GSAP/ScrollTrigger/useGSAP registration, sampled motion curves from the Phase 6 captures (`motion-curves.ts`) and the measured marquee loop (`visible-track.ts`).
+- src/styles: tokens, font faces and shared component styles. src/dev: the development-only component gallery.
 - src/hooks: the typed scrolling hook; provider context is separate so component edits preserve Fast Refresh.
 - src/data: verified route plans and unresolved video requirements.
 - src/types: production asset approval contracts.
-- tests/e2e, tests/helpers, tests/visual: browser smoke tests and immutable-reference comparison.
+- tests/e2e, tests/helpers, tests/visual, tests/fixtures: browser behavior tests, immutable-reference comparison, shared helpers (reference integrity, CTA expectations) and the development scroll harness.
 - public directories are created only when a reviewed production asset is ready; there are no empty placeholder trees.
 
 ## Routes and templates

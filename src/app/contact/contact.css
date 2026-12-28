@@ -137,6 +137,11 @@
 
 .contact-page-heading li:last-child { display: none; }
 .contact-page-hero { position: relative; z-index: 3; }
+/* Phase 7A: the viewport-sized "Contact Now" heading overhangs its container by
+   about 0.85% by design. Clip horizontally, as the homepage and listings already
+   do at page level, so enlarged text spacing cannot make the page scroll sideways.
+   No visual change at default text settings. */
+.contact-page-hero { overflow-x: clip; }
 .contact-page-graphic { position: relative; height: var(--contact-graphic-height); background: var(--color-ink); }
 /* Source: full-width, intrinsic-ratio image turned 180 degrees at z-index 1, below
    the transparent z-index 3 hero and the later Ticker, which covers its lower edge. */

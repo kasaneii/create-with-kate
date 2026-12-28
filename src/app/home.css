@@ -122,6 +122,13 @@
 
 .home-disciplines li { max-width: 100%; }
 
+/* Phase 7A: from 360px the source keeps the widest pill on one line and lets it
+   run up to 5px into the left gutter (flex-end overflow). Below 360px the
+   approved No-Code Builder wrap (D047) still applies. */
+@media (360px <= width < 810px) {
+  .home-disciplines li { flex-shrink: 0; max-width: calc(100% + 16px); }
+}
+
 .discipline-tag {
   display: block;
   padding: 12px 24px 16px;

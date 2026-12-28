@@ -2,9 +2,9 @@
 
 ## Commands
 
-Use npm.cmd on Windows: npm.cmd run dev, npm.cmd run build, npm.cmd run start, npm.cmd run lint, npm.cmd run typecheck and npm.cmd test. The lint command runs ESLint directly; no deprecated next lint. Run npm.cmd run test:visual for the explicitly skipped Phase 2 parity suite.
+Use npm.cmd on Windows: npm.cmd run dev, npm.cmd run build, npm.cmd run start, npm.cmd run lint, npm.cmd run typecheck and npm.cmd test. The lint command runs ESLint directly; no deprecated next lint. `npm.cmd run test:visual` runs the Chromium visual suite in tests/visual. Its per-phase geometry comparisons read the immutable Phase 1 audits; the 27 whole-page pixel cases in reference-comparison.spec.ts stay opt-in (see below).
 
-Playwright starts its own development server at 127.0.0.1:3100. For production tests, build first and set PW_SERVER_MODE=production; the suite starts next start at 127.0.0.1:3101. PW_PORT overrides the test port. Servers are bound to localhost and reused servers are rejected to avoid testing the wrong application. To test a production build made in an isolated copy, so the root .next is not rebuilt, also set PW_APP_DIR to that copy's folder. Playwright then starts and stops next start there, and development-only tests are skipped as in any production run.
+Playwright starts its own development server at 127.0.0.1:3100. For production tests, build first and set PW_SERVER_MODE=production; the suite starts next start at 127.0.0.1:3101. PW_PORT overrides the test port. Servers are bound to localhost. An already running server is rejected, so the wrong application is not tested, except in development when PW_REUSE_PREVIEW=1. Use that with PW_PORT=3000 to test the running preview; Next 16 allows only one development server per project folder. To test a production build made in an isolated copy, so the root .next is not rebuilt, also set PW_APP_DIR to that copy's folder. Playwright then starts and stops next start there, and development-only tests are skipped as in any production run.
 
 Browser binaries are stored at playwright/.browsers, ignored from Git. Set PLAYWRIGHT_BROWSERS_PATH to that absolute path when installing with npx.cmd playwright install chromium firefox webkit. Configuration sets the same path when running tests. No binaries or test outputs belong in production.
 
@@ -14,17 +14,17 @@ Chromium, Firefox and WebKit run foundation smoke tests. Tests check HTTP/root r
 
 Reference settings are read from the immutable Phase 1 manifest: widths 1920/1440/1280/1024/768/430/390/375/320, heights 1000 for widths above 768 and 900 otherwise, DPR 1, en-US and Asia/Manila. Chromium is primary for visual comparison. Emulated narrow desktop viewports are not real mobile-device coverage.
 
-## Future visual comparisons
+## Visual comparisons
 
 tests/helpers/references.ts validates source SHA-256 and byte counts. The separate visual config reads existing Framer PNGs as expected snapshots; updateSnapshots is none and update-snapshots CLI flags are rejected. Actual/expected/diff outputs go under tests/visual/results. Never overwrite the Phase 1 captures.
 
-PORTFOLIO_VISUAL_PARITY=1 is a future explicit opt-in after page implementation; REFERENCE_ROUTE selects a route. It is intentionally unset in Phase 2 because a minimal foundation cannot yield a meaningful portfolio parity score. Missing references are failures, never new baselines.
+PORTFOLIO_VISUAL_PARITY=1 is an explicit opt-in for whole-page pixel comparison; REFERENCE_ROUTE selects a route. It stays unset because artwork, fonts, media and motion are still provisional. The phase specs in tests/visual compare measured geometry with the immutable audits instead, at unchanged tolerances. Missing references are failures, never new baselines.
 
 Before accepting comparisons, reproduce the recorded initial/settled/revealed state, font readiness, scroll position and DPR. Freeze/normalize clocks, cursor, video frames and looping motion with a documented capture policy. Preserve original captures, record approved overflow/accessibility deviations, and separate engine rendering differences. Exact acceptance thresholds and dynamic-state masks remain implementation-stage decisions, not a Phase 2 parity claim.
 
 ## Limits
 
-Full multi-route history restoration, real touch devices, final assets/fonts, modal focus behavior, pinned sections, all portfolio motion and visual parity require later implemented pages. No passing foundation test clears those requirements.
+All Playwright coverage is browser emulation: viewport sizes, device scale, touch flags and zoom are simulated in desktop engines, not real iOS or Android devices. Real touch, the browser toolbar and dynamic viewport behavior, safe areas, the custom cursor and device performance belong to Phase 7B and Phase 9. Final assets, fonts and the 15 original videos are still outstanding, so no passing test clears those gates.
 
 ## Development-only provider fixture
 
@@ -55,3 +55,17 @@ Run the standard Playwright configuration for the three browser engines. The Pha
 ## Motion regression coverage
 
 Use the [6G report](migration/PHASE-6G-REPORT.md) to separate route smoke, settled geometry and timed state evidence. Check the menu at 810 and 1200px boundaries, press and release during Resume opening, and verify 320px width during glyph entry and after scrolling to the booking control. Exercise a failed display font with JavaScript disabled. Development instrumentation is excluded from production. Never replace the audited captures with generated output.
+
+## Phase 7A responsive coverage
+
+`tests/e2e/phase-7a.spec.ts` adds the extended widths (2560, 1728, 1600, 1536, 1366, 1200, 1023, 834, 820, 810, 809, 767, 600, 480, 414, 360) and both sides of the source breakpoints (1729/1727, 1201/1199, 811, 361/359) to the nine Phase 1 widths that phase-5f covers.
+
+- **All 20 routes** in Chromium, and the eight templates in Firefox and WebKit, are checked for:
+  - document width at the top and after scrolling to the end;
+  - the fixed header;
+  - the bottom-edge blur;
+  - the CTA variant.
+- **Targeted tests** cover each Phase 7A correction.
+- **Landscape, short and zoomed viewports** cover menu reachability. Browser zoom is emulated as a smaller CSS viewport at a higher device scale (1280px at 200% is 640px at DPR 2).
+
+This is emulation, not device coverage (see Limits). The source comparison sweeps behind the report are local scripts, not part of the suite.
