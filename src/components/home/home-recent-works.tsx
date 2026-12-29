@@ -1,3 +1,4 @@
+import { PhArrowUpBold, PhArrowUpRightBold } from "@/components/icons/phosphor";
 import { MediaFrame, TextLink } from "@/components/ui/elements";
 import { HomeSectionHeading } from "./home-section-heading";
 import { recentWorks } from "./home-work-data";
@@ -48,8 +49,8 @@ function RecentWorkCard({ project }: { project: (typeof recentWorks)[number] }) 
         <div className="home-recent-facts">
           <div className="home-recent-facts-main">
             <div className="home-recent-facts-col">
-              <dl><dt>Live Site</dt><dd><TextLink href={project.liveUrl}><span>{project.site}</span></TextLink></dd></dl>
-              <TextLink className="home-recent-view" href={project.href} aria-label={"View project: " + project.title}><span>VIEW PROJECT</span></TextLink>
+              <dl><dt>Live Site</dt><dd><TextLink href={project.liveUrl}><PhArrowUpRightBold className="home-recent-arrow" /><span>{project.site}</span></TextLink></dd></dl>
+              <TextLink className="home-recent-view" href={project.href} aria-label={"View project: " + project.title}><PhArrowUpBold className="home-recent-arrow" /><span>VIEW PROJECT</span></TextLink>
             </div>
             <div className="home-recent-facts-col">
               <dl><dt>Industry</dt><dd>{project.industry}</dd></dl>

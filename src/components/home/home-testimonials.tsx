@@ -1,4 +1,5 @@
 import Image from "next/image";
+import { PhSealCheckFill } from "@/components/icons/phosphor";
 import { SectionHeading } from "@/components/ui/elements";
 import { clientTestimonials } from "./home-content-data";
 
@@ -32,7 +33,7 @@ export function HomeTestimonials() {
                 <figcaption>
                   <span className="home-testimonial-avatar" aria-hidden="true" data-media-state="provisional" data-source-asset={portrait} />
                   <div className="home-testimonial-person">
-                    <span className="home-testimonial-name"><span>{name}</span><span className="home-testimonial-badge" aria-hidden="true" /></span>
+                    <span className="home-testimonial-name"><span>{name}</span><PhSealCheckFill className="home-testimonial-badge" /></span>
                     <span className="home-testimonial-role">{role}</span>
                   </div>
                   <span className="home-testimonial-mark" aria-hidden="true" data-media-state="provisional" data-source-asset="asset-027" />

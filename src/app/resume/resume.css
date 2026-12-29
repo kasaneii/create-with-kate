@@ -7,6 +7,8 @@
   --resume-card-copy-size: 9px;
   --resume-section-end: 0px;
   --resume-muted: #7c7c7c;
+  /* Source icon tint for the profile location, copy, social and View all icons (D089). */
+  --resume-icon: #595959;
   background: var(--color-paper);
   color: var(--color-ink);
   font-family: var(--font-jakarta);
@@ -63,7 +65,8 @@
   translate: 0 -14px;
 }
 
-.resume-nav-toggle svg { width: 16px; height: 16px; rotate: 45deg; fill: none; stroke: currentColor; stroke-width: 1; stroke-linecap: round; }
+/* Phosphor X (regular), turned to read as a plus while closed (D089). */
+.resume-nav-toggle svg { width: 16px; height: 16px; rotate: 45deg; }
 .resume-navigation[data-open] .resume-nav-toggle { background: var(--color-paper); translate: none; }
 .resume-navigation[data-open] .resume-nav-toggle svg { rotate: none; }
 
@@ -121,7 +124,9 @@
 }
 
 .resume-place { display: inline-flex; align-items: center; gap: 2px; min-height: 14px; }
-.resume-place::before { content: ""; width: 14px; height: 14px; flex: 0 0 14px; }
+.resume-place-icon { width: 14px; height: 14px; flex: 0 0 14px; }
+/* D090: the source profile location text is rgb(138,138,145); timeline locations stay muted. */
+.resume-profile-meta.resume-place { color: rgb(138 138 145); }
 .resume-profile-title .resume-available { margin-top: 4px; display: flex; align-items: center; gap: 4px; color: var(--color-ink); }
 .resume-available::before { content: ""; width: 6px; height: 6px; border-radius: 50%; background: #00ba42; }
 
@@ -161,6 +166,7 @@
 .resume-profile-socials { display: flex; align-items: center; gap: 16px; }
 .resume-profile-socials a, .resume-view-work { display: flex; align-items: center; gap: 4px; }
 .resume-inline-icon { display: block; width: 16px; height: 16px; }
+.resume-profile-meta .resume-place-icon, .resume-profile-socials svg, .resume-view-work svg { color: var(--resume-icon); }
 
 .resume-email-control { position: relative; }
 .resume-copy-email {
@@ -173,10 +179,7 @@
   cursor: pointer;
 }
 
-.resume-copy-icon { position: relative; flex: 0 0 16px; height: 16px; color: var(--resume-muted); }
-.resume-copy-icon::before, .resume-copy-icon::after { position: absolute; width: 8px; height: 8px; content: ""; border: 1px solid currentColor; }
-.resume-copy-icon::before { left: 2px; top: 5px; }
-.resume-copy-icon::after { left: 5px; top: 2px; }
+.resume-copy-icon { flex: 0 0 16px; width: 16px; height: 16px; color: var(--resume-icon); }
 .resume-copy-status { position: absolute; inset: calc(100% + 3px) 0 auto; text-align: center; color: var(--resume-muted); font: 600 10px/1.2 var(--font-display); }
 .resume-page a:hover, .resume-copy-email:hover > span:last-child { color: var(--color-ink); }
 
@@ -220,14 +223,16 @@
 .resume-stack a { display: flex; align-items: center; gap: 12px; min-height: 46px; }
 .resume-stack-icon { width: 46px; height: 46px; flex: 0 0 46px; border: 1px solid #ddd; border-radius: 8px; background: white; }
 .resume-tool-name { display: flex; align-items: center; gap: 4px; }
-.resume-tool-name svg { width: 14px; height: 14px; color: var(--resume-muted); }
+/* Source: a 16px Phosphor arrow centred in an 18px slot after the tool name. */
+.resume-tool-name svg { width: 16px; height: 16px; margin-inline: 1px; color: var(--resume-muted); }
 .resume-stack small, .resume-action-card small { display: block; margin-top: 4px; color: var(--resume-muted); font: 600 var(--resume-meta-size)/1.2 var(--font-display); letter-spacing: -.04em; }
 
 .resume-contact { padding-bottom: 60px; }
 .resume-contact .resume-inner { gap: 16px; }
 .resume-action-card { display: flex; gap: 32px; align-items: center; padding: 8px 16px; border-radius: 8px; background: white; font: 600 var(--resume-display-size)/1.2 var(--font-display); letter-spacing: -.4px; }
 .resume-action-card > span > span { font-feature-settings: "salt", "ss01", "ss02", "ss03", "ss04", "ss07"; }
-.resume-action-card svg { width: 20px; height: 20px; color: var(--resume-muted); }
+/* Source: Phosphor ArrowUp turned 45° clockwise (pointing up-right), static on hover. */
+.resume-action-card svg { width: 20px; height: 20px; color: var(--resume-muted); rotate: 45deg; }
 .resume-action-card:focus-visible { box-shadow: inset 0 0 0 1px #aaa; }
 
 @media (width >= 810px) {
@@ -273,8 +278,20 @@
 .resume-work-media::before { content: ""; display: block; height: 100%; background: var(--tile-fill); }
 .resume-copy-status:not(.sr-only) { white-space: nowrap; }
 .resume-copy-email:is(:hover, :focus-visible) > span { color: var(--color-ink); }
-.resume-page :is(.resume-profile-actions a, .resume-profile-socials a, .resume-view-work, .resume-stack a):is(:hover, :focus-visible),
-.resume-stack a:is(:hover, :focus-visible) svg { color: #1d64ff; }
+.resume-page :is(.resume-profile-actions a, .resume-view-work, .resume-stack a):is(:hover, :focus-visible),
+.resume-stack a:is(:hover, :focus-visible) svg,
+.resume-page .resume-view-work:is(:hover, :focus-visible) svg,
+.resume-page .resume-profile-socials a:focus-visible,
+.resume-page .resume-profile-socials a:focus-visible svg { color: #1d64ff; }
+/* D090: measured source: Dribbble and LinkedIn turn text and icon blue on hover from 810px;
+   below 810px the source's mobile variant has no hover change. Focus stays blue at every width. */
+@media (width >= 810px) {
+  .resume-page .resume-profile-socials a:hover,
+  .resume-page .resume-profile-socials a:hover svg { color: #1d64ff; }
+}
+@media (width < 810px) {
+  .resume-page .resume-profile-socials a:not(:focus-visible):hover { color: var(--resume-muted); }
+}
 .resume-profile-actions a:is(:hover, :focus-visible)::after { transform: scaleX(1); }
 .resume-work-card:focus-visible .resume-work-content { background: #1d64ff; color: var(--color-paper); }
 .resume-work-card:focus-visible p { color: var(--color-paper); }

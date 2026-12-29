@@ -26,7 +26,7 @@
 | 4 Homepage (4A–4E) | Approved and committed (D055) | `ee490dc` |
 | 5 Inner pages (5A–5F), all 20 routes | Approved and committed (D067) | `22542a9` |
 | **6 Motion (6A–6G)** | **Approved and closed (D077), not committed** | PHASE-6-CLOSURE. D077 authorized one commit, `feat: implement and validate portfolio motion system`, and a normal push. That has not happened. |
-| 7 Responsive verification | At audit time: 7A.1 approved (D080); rest of 7A, 7B and 7C not authorized. **Update, 2026-12-28:** 7A.2 (D082), the 7A audit (D083) and 7B (D084, D085) are approved and committed; 7C.1 is approved (D086) and committed (PHASE-7C1-REPORT.md); Phase 7 is closed under D087 (PHASE-7-CLOSURE.md) with device testing moved to a Phase 9 gate; 7D asset discovery is read-only. | See PROGRESS.md and the phase reports |
+| 7 Responsive verification | At audit time: 7A.1 approved (D080); rest of 7A, 7B and 7C not authorized. **Update, 2026-12-28:** 7A.2 (D082), the 7A audit (D083) and 7B (D084, D085) are approved and committed; 7C.1 is approved (D086) and committed (PHASE-7C1-REPORT.md); Phase 7 is closed under D087 (PHASE-7-CLOSURE.md) with device testing moved to a Phase 9 gate; 7D asset discovery is read-only. **Update, 2026-12-29:** 7D.1 (D088, D089) and 7D.2 (D089, D090) are approved and committed: verified local backup, master archive outside the repository, Phosphor icons, final hover corrections. | See PROGRESS.md and the phase reports |
 | 8 SEO, accessibility, performance | Not started | — |
 | 9 QA and visual comparison | Not started | — |
 | 10 Deployment and domain | Not started; no hosting configured | — |

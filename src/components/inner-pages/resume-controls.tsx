@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect, useRef, useState } from "react";
+import { PhCopy, PhX } from "@/components/icons/phosphor";
 
 const sections = [
   ["intro", "Intro"], ["about", "About"], ["work", "Work"], ["experience", "Experience"],
@@ -34,7 +35,7 @@ export function ResumeNavigation() {
     }}>
       <button ref={toggle} type="button" className="resume-nav-toggle" aria-label="Resume sections"
         aria-expanded={open} aria-controls="resume-sections" onClick={() => setOpen(value => !value)}>
-        <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3.5 3.5l9 9m0-9l-9 9" /></svg>
+        <PhX />
       </button>
       <nav id="resume-sections" aria-label="Resume sections">
         {group(0, 4)}
@@ -67,7 +68,7 @@ export function ResumeCopyEmail({ email }: { email: string }) {
   return (
     <span className="resume-email-control">
       <button className="resume-copy-email" type="button" onClick={copyEmail} aria-label={"Copy " + email}>
-        <span className="resume-copy-icon" aria-hidden="true" />
+        <PhCopy className="resume-copy-icon" />
         <span>{status === "Email copied" ? "Copied!" : email}</span>
       </button>
       <span className={status === "Email copied" ? "sr-only" : "resume-copy-status"} role="status">{status}</span>

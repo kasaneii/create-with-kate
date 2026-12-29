@@ -215,6 +215,8 @@
 .home-recent-facts dt, .home-recent-facts dd { overflow-wrap: anywhere; }
 .home-recent-facts .home-recent-deliverables { display: none; }
 .home-recent-view { min-height: 17px; display: flex; align-items: center; }
+/* Phosphor hover arrows (D089): shown only where the approved text slide runs. */
+.home-recent-arrow { display: none; }
 .home-recent-all {
   justify-self: center;
   max-width: 100%;
@@ -430,6 +432,36 @@
     .home-recent-facts .text-link > span { display: inline-block; transition: transform .35s cubic-bezier(.2,.9,.25,1); }
     .home-recent-facts .text-link:is(:hover, :focus-visible) > span { transform: translateX(16px); }
     .home-recent-facts .home-recent-view:is(:hover, :focus-visible) > span { transform: translateX(8px); }
+    /* Source at 1920px: a 16px bold arrow fades in from -16px. It ends at 0 before the live-site
+       link and at -8px before VIEW PROJECT, where the bold ArrowUp is turned 90° to point right. */
+    .home-recent-facts .text-link { position: relative; }
+    .home-recent-facts .home-recent-arrow {
+      display: block; position: absolute; left: 0; top: .4px; width: 16px; height: 16px;
+      opacity: 0; translate: -16px 0;
+      transition: translate .35s cubic-bezier(.2,.9,.25,1), opacity .35s cubic-bezier(.2,.9,.25,1);
+    }
+    .home-recent-facts .home-recent-view .home-recent-arrow { rotate: 90deg; }
+    .home-recent-facts .text-link:is(:hover, :focus-visible) .home-recent-arrow { opacity: 1; translate: 0 -.4px; }
+    .home-recent-facts .home-recent-view:is(:hover, :focus-visible) .home-recent-arrow { translate: -8px -.4px; }
     .home-recent-all::after { transition: transform .55s cubic-bezier(.25,.82,.38,1); }
   }
+}
+
+/* D090: the source keeps both Recent works links ink on hover at every width (no orange). */
+.home-recent-facts .text-link:is(:hover, :focus-visible) { color: inherit; }
+
+/* D090: below 1728px the source runs the same slide at 11px: an 11px arrow fades in from -11px to 0
+   before both links while the text moves 11px. Mouse-capable devices only, so touch never sticks. */
+@media (width < 1728px) and (hover: hover) and (pointer: fine) and (prefers-reduced-motion: no-preference) {
+  .home-recent-facts .text-link { position: relative; }
+  .home-recent-facts .text-link > span { display: inline-block; transition: transform .35s cubic-bezier(.2,.9,.25,1); }
+  .home-recent-facts .text-link:is(:hover, :focus-visible) > span { transform: translateX(11px); }
+  .home-recent-facts .home-recent-arrow {
+    display: block; position: absolute; left: 0; top: 2.2px; width: 11px; height: 11px;
+    opacity: 0; translate: -11px 0;
+    transition: translate .35s cubic-bezier(.2,.9,.25,1), opacity .35s cubic-bezier(.2,.9,.25,1);
+  }
+  /* Source arrow sits 2.2px below the text top; VIEW PROJECT's text is centred .9px lower here. */
+  .home-recent-facts .home-recent-view .home-recent-arrow { top: 3.1px; rotate: 90deg; }
+  .home-recent-facts .text-link:is(:hover, :focus-visible) .home-recent-arrow { opacity: 1; translate: 0 -.1px; }
 }

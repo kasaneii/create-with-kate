@@ -5,7 +5,7 @@ import { ActionLink } from "@/components/inner-pages/action-link";
 import { ResumeCopyEmail, ResumeNavigation } from "@/components/inner-pages/resume-controls";
 import { about, contactActions, contract, education, experience, introContact, recommendations, skills, stack, work } from "@/components/inner-pages/resume-data";
 import { SiteHeader } from "@/components/navigation/site-header";
-import { ArrowIcon } from "@/components/ui/elements";
+import { PhArrowUp, PhArrowUpRight, PhDownloadSimple, PhDribbbleLogo, PhLinkedinLogo, PhLinkSimple, PhMapPin } from "@/components/icons/phosphor";
 import { ResumeSurface } from "./resume-surface";
 import "./resume.css";
 
@@ -42,7 +42,7 @@ function ResumeTimeline({ items, academic = false }: { items: readonly TimelineE
         <article className="resume-timeline-entry" key={item.title}>
           <div className="resume-entry-heading">
             <div className="resume-entry-location">
-              <span className="resume-place">{item.location}</span>
+              <span className="resume-place"><PhMapPin className="resume-place-icon" />{item.location}</span>
               {academic && <span>{item.date}</span>}
             </div>
             <div className="resume-entry-name">
@@ -77,22 +77,22 @@ export default function ResumePage() {
                     <h1 id="resume-name">Kate Pearzel Cayabyab</h1>
                     <p>Web designer &amp; Developer</p>
                   </div>
-                  <p className="resume-profile-meta resume-place">Philippines</p>
+                  <p className="resume-profile-meta resume-place"><PhMapPin className="resume-place-icon" />Philippines</p>
                   <p className="resume-profile-meta resume-available">Available for work</p>
                 </div>
               </div>
               <div className="resume-profile-actions">
-                <a href="https://www.katepearzel.com/"><ArrowIcon /> Visit my portfolio</a>
+                <a href="https://www.katepearzel.com/"><PhLinkSimple /> Visit my portfolio</a>
                 <span role="link" aria-disabled="true" aria-label="Download my cv, unavailable" data-source-asset="asset-294" data-media-state="provisional">
-                  <span className="resume-download-icon" aria-hidden="true">?</span> Download my cv
+                  <PhDownloadSimple className="resume-download-icon" /> Download my cv
                 </span>
               </div>
             </div>
             <div className="resume-profile-links">
               <ResumeCopyEmail email={email} />
               <div className="resume-profile-socials">
-                <a href="https://dribbble.com/createwithkate"><span className="resume-inline-icon" aria-hidden="true" />Dribbble</a>
-                <a href="https://www.linkedin.com/in/kate-pearzel-cayabyab-aa7609177/"><span className="resume-inline-icon" aria-hidden="true" />LinkedIn</a>
+                <a href="https://dribbble.com/createwithkate"><PhDribbbleLogo className="resume-inline-icon" />Dribbble</a>
+                <a href="https://www.linkedin.com/in/kate-pearzel-cayabyab-aa7609177/"><PhLinkedinLogo className="resume-inline-icon" />LinkedIn</a>
               </div>
             </div>
           </div>
@@ -100,13 +100,13 @@ export default function ResumePage() {
         <ResumeSection id="about" title="About me" className="resume-about">
           <div className="resume-about-copy resume-copy">{about.map(paragraph => <p key={paragraph}>{paragraph}</p>)}</div>
         </ResumeSection>
-        <ResumeSection id="work" title="Some of previous works" action={<a className="resume-view-work" href="/work"><ArrowIcon />View all</a>}>
+        <ResumeSection id="work" title="Some of previous works" action={<a className="resume-view-work" href="/work"><PhArrowUpRight />View all</a>}>
           <div className="resume-work-grid">
             {work.map(project => (
               <a className="resume-work-card" key={project.title} href={project.href}>
                 <div className="resume-work-media" aria-hidden="true" data-source-asset={project.asset} data-media-state="provisional" />
                 <div className="resume-work-content">
-                  <div><h3>{project.title}</h3><ArrowIcon /></div>
+                  <div><h3>{project.title}</h3><PhArrowUpRight /></div>
                   <p>{project.description}</p>
                 </div>
               </a>
@@ -126,7 +126,7 @@ export default function ResumePage() {
                 <a href={tool.href}>
                   <span className="resume-stack-icon" data-source-asset={tool.asset} data-media-state="provisional" aria-hidden="true" />
                   <span>
-                    <span className="resume-tool-name">{tool.title}<ArrowIcon /></span>
+                    <span className="resume-tool-name">{tool.title}<PhArrowUpRight /></span>
                     <small>{tool.description}</small>
                   </span>
                 </a>
@@ -150,7 +150,7 @@ export default function ResumePage() {
         <ResumeSection id="contact" title="Let’s Build Something Meaningful Together" className="resume-contact">
           <p className="resume-copy">{introContact}</p>
           <ul className="resume-actions" role="list">
-            {contactActions.map(action => <li key={action.href}><ActionLink {...action} className="resume-action-card" /></li>)}
+            {contactActions.map(action => <li key={action.href}><ActionLink {...action} className="resume-action-card" icon={<PhArrowUp />} /></li>)}
           </ul>
         </ResumeSection>
       </main>

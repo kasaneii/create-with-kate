@@ -117,10 +117,11 @@ Status: [Phase 7A.1](migration/PHASE-7A1-REPORT.md) (shared CTA, Resume navigati
 
 ## Phase 7D — Framer Asset Recovery and Integration
 Status: read-only discovery and planning audit authorized under D087. Recovery, downloads, video work, the external backup and integration each need separate owner approval.
-- [ ] Reconcile every original asset on the 20 routes against the preserved references and current placements.
-- [ ] Video recovery proposal for the 15 mandatory originals and 28 Mux references.
-- [ ] Reference backup to an approved destination with SHA-256 and restore verification.
-- [ ] Approved recovery, optimization and integration with untouched masters kept separately.
+- [x] Reconcile every original asset on the 20 routes against the preserved references and current placements (Phase 7D discovery and 7D.1 reconciliation; approved under D089).
+- [x] Video recovery proposal for the 15 mandatory originals and 28 Mux references (owner exports still required).
+- [x] Reference backup to an approved destination with SHA-256 and restore verification (local, D088). A second copy on an external disk is outstanding.
+- [x] Master asset archive outside the repository, the nine missing assets recovered for archival, portable tools, and the Phosphor icons integrated (Phase 7D.2, D089; approved and closed under D090 with the final hover and colour corrections).
+- [ ] Approved optimization and integration of rights-cleared images, fonts, documents and videos, with untouched masters kept separately.
 
 ## Phase 8 — SEO, Accessibility and Performance Optimization
 Dependencies: stable routes, content, and interactions.
