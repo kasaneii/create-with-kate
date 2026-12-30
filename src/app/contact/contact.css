@@ -195,3 +195,4 @@
   .contact-page-status ul { flex: none; gap: 300px; }
   .contact-page .home-contact-ticker { height: 460px; }
 }
+.contact-preview-image { object-position: 50% 0%; }

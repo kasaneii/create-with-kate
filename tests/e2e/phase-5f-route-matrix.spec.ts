@@ -7,6 +7,8 @@ const manifest = JSON.parse(readFileSync("docs/migration/route-manifest.json", "
 };
 const routes = manifest.routes.filter(entry => entry.status === 200).map(entry => entry.route);
 const excludedPath = "/work/:yIyi0lGqy";
+// Phase 7D.3: published files linked from pages (the source CV download).
+const internalFiles = new Set(["/media/documents/kate-pearzel-cayabyab-cv.pdf"]);
 
 for (const { width, height } of referenceViewports) {
   test("all audited routes and responsive navigation at " + width + "px", async ({ page }, testInfo) => {
@@ -60,6 +62,7 @@ for (const { width, height } of referenceViewports) {
       for (const href of new Set(pageData.links)) {
         const target = new URL(href);
         if (target.hostname !== "127.0.0.1" || !target.protocol.startsWith("http")) continue;
+        if (internalFiles.has(target.pathname)) continue;
         const destination = internalByPath.get(target.pathname);
         if (!destination || target.hash && !destination.ids.includes(decodeURIComponent(target.hash.slice(1)))) {
           unexpected.push({ route, to: target.pathname + target.hash });

@@ -48,6 +48,7 @@
   height: var(--listing-mark-size);
   flex: 0 0 var(--listing-mark-size);
   border-radius: 6px;
+  object-fit: cover;
 }
 
 .listing-page-work {
@@ -75,6 +76,7 @@
 }
 
 .listing-work-poster { position: absolute; inset: 0; }
+.listing-case-side { overflow: clip; }
 
 .listing-work-preview {
   position: absolute;
@@ -179,7 +181,8 @@
 .listing-case-primary {
   aspect-ratio: 1045 / 637.9375;
   border-radius: 0;
-  background: var(--color-surface);
+  /* The source artwork is a transparent device mockup (no backing surface). */
+  background: none;
 }
 
 .listing-case-artwork { height: 100%; }
@@ -222,7 +225,7 @@
     border-radius: 8px;
   }
 
-  .listing-case-side[data-source-asset="asset-207"] { aspect-ratio: 300 / 258.33; }
+  .listing-case-side[data-side-asset="asset-207"] { aspect-ratio: 300 / 258.33; }
 }
 
 @media (width >= 1200px) {

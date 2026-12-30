@@ -1,12 +1,14 @@
+import { SourceImage } from "@/components/media/source-image";
 import { FooterSurface } from "./footer-surface";
 
+// Each tile carries its original 24px icon (asset-044 to asset-049, D091).
 const links = [
-  { label: "See my work", href: "/work" },
-  { label: "Pieces of the Process", href: "/playground" },
-  { label: "Design shots", href: "https://dribbble.com/createwithkate" },
-  { label: "Peek at my code", href: "https://github.com/kasaneii" },
-  { label: "Let’s connect", href: "https://www.linkedin.com/in/kate-pearzel-cayabyab-aa7609177/" },
-  { label: "Back to top", href: "/" },
+  { label: "See my work", href: "/work", icon: "asset-044" },
+  { label: "Pieces of the Process", href: "/playground", icon: "asset-045" },
+  { label: "Design shots", href: "https://dribbble.com/createwithkate", icon: "asset-046" },
+  { label: "Peek at my code", href: "https://github.com/kasaneii", icon: "asset-047" },
+  { label: "Let’s connect", href: "https://www.linkedin.com/in/kate-pearzel-cayabyab-aa7609177/", icon: "asset-048" },
+  { label: "Back to top", href: "/", icon: "asset-049" },
 ] as const;
 
 function FooterTile({ link, href = link.href }: { link: (typeof links)[number]; href?: string }) {
@@ -14,11 +16,7 @@ function FooterTile({ link, href = link.href }: { link: (typeof links)[number]; 
     <a className="footer-tile" href={href}>
       <span>{link.label}</span>
       <span className="footer-icon" aria-hidden="true">
-        {link.href === "/" && (
-          <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
-            <path d="M12 19V5m-6 6 6-6 6 6" stroke="currentColor" strokeWidth="1.5" />
-          </svg>
-        )}
+        <SourceImage asset={link.icon} className="footer-icon-image" />
       </span>
     </a>
   );

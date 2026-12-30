@@ -166,6 +166,9 @@ for (const viewport of viewports) {
 test("the tablet header (810-1199px) shows the source's left identity without location or clock", async ({ page }) => {
   for (const width of [809, 810, 1024, 1199, 1200]) {
     await page.setViewportSize({ width, height: height(width) });
+    // The resize can start a width-specific font on the page still open; let it finish before
+    // navigating, so the next goto does not abort it (Firefox reported that as a failed download).
+    await page.evaluate(async () => { void document.body.offsetHeight; await document.fonts.ready; });
     await ready(page, "/work/alex-carter");
     const header = await page.locator(".site-header").evaluate(node => {
       const visible = (selector: string) => {

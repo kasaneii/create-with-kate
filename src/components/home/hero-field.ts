@@ -9,34 +9,9 @@ const band = [
   0xedfe83, 0xeeff82, 0xefff82,
 ];
 
-// Reuse only the immutable texture across Strict Mode setup and route returns.
-let grainImage: string | undefined;
-
-function createGrain() {
-  const tile = document.createElement("canvas");
-  tile.width = tile.height = 400;
-  const ctx = tile.getContext("2d");
-  if (!ctx) return;
-  const noise = ctx.createImageData(400, 400);
-  // Fit the sampled transparency and contrast with an independent noise distribution.
-  const alpha = Uint8ClampedArray.from({ length: 256 }, (_, value) => {
-    const remaining = Math.min(1, (255 - value) / (255 * .617));
-    return 255 * (1 - remaining ** 1.75);
-  });
-  let seed = 51;
-  for (let i = 3; i < noise.data.length; i += 4) {
-    seed = (Math.imul(seed, 1664525) + 1013904223) >>> 0;
-    noise.data[i] = alpha[seed >>> 24]!;
-  }
-  ctx.putImageData(noise, 0, 0);
-  return "url(" + tile.toDataURL() + ")";
-}
-
-export function mountHeroField(canvas: HTMLCanvasElement, grain: HTMLElement) {
+export function mountHeroField(canvas: HTMLCanvasElement) {
   const ctx = canvas.getContext("2d");
   if (!ctx) return;
-  grainImage ??= createGrain();
-  if (grainImage) grain.style.backgroundImage = grainImage;
   const ramp = document.createElement("canvas");
   ramp.width = 1;
   const palette = ramp.getContext("2d", { willReadFrequently: true });
@@ -121,7 +96,6 @@ export function mountHeroField(canvas: HTMLCanvasElement, grain: HTMLElement) {
     motion.removeEventListener("change", sync);
     document.removeEventListener("visibilitychange", sync);
     wave.kill();
-    grain.style.removeProperty("background-image");
     delete canvas.dataset.state;
   };
 }

@@ -1,0 +1,2505 @@
+{
+  "asset-003": {
+    "base": "/media/home/hero-gradient",
+    "ext": "webp",
+    "widths": [
+      640,
+      960,
+      1280,
+      1920,
+      2560,
+      3840
+    ],
+    "width": 3840,
+    "height": 2983
+  },
+  "asset-004": {
+    "base": "/media/projects/poster-004",
+    "ext": "webp",
+    "widths": [
+      320,
+      640,
+      960,
+      1280,
+      2060
+    ],
+    "width": 2060,
+    "height": 1545
+  },
+  "asset-005": {
+    "base": "/media/projects/mark-005",
+    "ext": "webp",
+    "widths": [
+      100
+    ],
+    "width": 100,
+    "height": 100
+  },
+  "asset-006": {
+    "base": "/media/projects/poster-006",
+    "ext": "webp",
+    "widths": [
+      320,
+      640,
+      960,
+      1280,
+      2060
+    ],
+    "width": 2060,
+    "height": 1545
+  },
+  "asset-007": {
+    "base": "/media/projects/mark-007",
+    "ext": "webp",
+    "widths": [
+      100
+    ],
+    "width": 100,
+    "height": 100
+  },
+  "asset-008": {
+    "base": "/media/projects/poster-008",
+    "ext": "webp",
+    "widths": [
+      320,
+      640,
+      960,
+      1280,
+      2060
+    ],
+    "width": 2060,
+    "height": 1545
+  },
+  "asset-009": {
+    "base": "/media/projects/mark-009",
+    "ext": "webp",
+    "widths": [
+      100
+    ],
+    "width": 100,
+    "height": 100
+  },
+  "asset-010": {
+    "base": "/media/projects/poster-010",
+    "ext": "webp",
+    "widths": [
+      320,
+      640,
+      960,
+      1280,
+      2060
+    ],
+    "width": 2060,
+    "height": 1382
+  },
+  "asset-011": {
+    "base": "/media/projects/mark-011",
+    "ext": "webp",
+    "widths": [
+      100
+    ],
+    "width": 100,
+    "height": 100
+  },
+  "asset-012": {
+    "base": "/media/home/service-012",
+    "ext": "webp",
+    "widths": [
+      320,
+      640,
+      960,
+      1242
+    ],
+    "width": 1242,
+    "height": 828
+  },
+  "asset-013": {
+    "base": "/media/home/service-013",
+    "ext": "webp",
+    "widths": [
+      320,
+      640,
+      960,
+      1242
+    ],
+    "width": 1242,
+    "height": 784
+  },
+  "asset-014": {
+    "base": "/media/home/service-014",
+    "ext": "webp",
+    "widths": [
+      320,
+      640,
+      960,
+      1242
+    ],
+    "width": 1242,
+    "height": 808
+  },
+  "asset-015": {
+    "base": "/media/tools/tool-015",
+    "ext": "webp",
+    "widths": [
+      96
+    ],
+    "width": 96,
+    "height": 96
+  },
+  "asset-016": {
+    "base": "/media/tools/tool-016",
+    "ext": "webp",
+    "widths": [
+      96
+    ],
+    "width": 96,
+    "height": 96
+  },
+  "asset-017": {
+    "base": "/media/tools/tool-017",
+    "ext": "webp",
+    "widths": [
+      96
+    ],
+    "width": 96,
+    "height": 96
+  },
+  "asset-018": {
+    "base": "/media/tools/tool-018",
+    "ext": "webp",
+    "widths": [
+      96
+    ],
+    "width": 96,
+    "height": 96
+  },
+  "asset-019": {
+    "base": "/media/tools/tool-019",
+    "ext": "webp",
+    "widths": [
+      96
+    ],
+    "width": 96,
+    "height": 96
+  },
+  "asset-020": {
+    "base": "/media/tools/tool-020",
+    "ext": "webp",
+    "widths": [
+      96
+    ],
+    "width": 96,
+    "height": 96
+  },
+  "asset-021": {
+    "base": "/media/tools/tool-021",
+    "ext": "webp",
+    "widths": [
+      96
+    ],
+    "width": 96,
+    "height": 96
+  },
+  "asset-022": {
+    "base": "/media/tools/tool-022",
+    "ext": "webp",
+    "widths": [
+      96
+    ],
+    "width": 96,
+    "height": 96
+  },
+  "asset-023": {
+    "base": "/media/tools/tool-023",
+    "ext": "webp",
+    "widths": [
+      96
+    ],
+    "width": 96,
+    "height": 96
+  },
+  "asset-024": {
+    "base": "/media/tools/tool-024",
+    "ext": "webp",
+    "widths": [
+      96
+    ],
+    "width": 96,
+    "height": 96
+  },
+  "asset-025": {
+    "base": "/media/home/testimonials-transition",
+    "ext": "webp",
+    "widths": [
+      640,
+      960,
+      1280,
+      1920,
+      2560,
+      3840
+    ],
+    "width": 3840,
+    "height": 1751
+  },
+  "asset-026": {
+    "base": "/media/people/avatar-026",
+    "ext": "webp",
+    "widths": [
+      100
+    ],
+    "width": 100,
+    "height": 100
+  },
+  "asset-027": {
+    "base": "/media/people/testimonial-mark",
+    "ext": "webp",
+    "widths": [
+      195
+    ],
+    "width": 195,
+    "height": 74
+  },
+  "asset-028": {
+    "base": "/media/people/avatar-028",
+    "ext": "webp",
+    "widths": [
+      100
+    ],
+    "width": 100,
+    "height": 100
+  },
+  "asset-029": {
+    "base": "/media/people/avatar-029",
+    "ext": "webp",
+    "widths": [
+      150
+    ],
+    "width": 150,
+    "height": 150
+  },
+  "asset-030": {
+    "base": "/media/people/avatar-030",
+    "ext": "webp",
+    "widths": [
+      100
+    ],
+    "width": 100,
+    "height": 100
+  },
+  "asset-031": {
+    "base": "/media/people/avatar-031",
+    "ext": "webp",
+    "widths": [
+      150
+    ],
+    "width": 150,
+    "height": 150
+  },
+  "asset-032": {
+    "base": "/media/people/avatar-032",
+    "ext": "webp",
+    "widths": [
+      150
+    ],
+    "width": 150,
+    "height": 150
+  },
+  "asset-033": {
+    "base": "/media/home/contact-gradient",
+    "ext": "webp",
+    "widths": [
+      640,
+      960,
+      1280,
+      1920,
+      2440
+    ],
+    "width": 2440,
+    "height": 2851
+  },
+  "asset-034": {
+    "base": "/media/people/kate-booking-portrait",
+    "ext": "webp",
+    "widths": [
+      128,
+      192,
+      310
+    ],
+    "width": 310,
+    "height": 310
+  },
+  "asset-035": {
+    "base": "/media/contact/person-035",
+    "ext": "webp",
+    "widths": [
+      320,
+      380
+    ],
+    "width": 380,
+    "height": 272
+  },
+  "asset-036": {
+    "base": "/media/contact/person-036",
+    "ext": "webp",
+    "widths": [
+      320,
+      380
+    ],
+    "width": 380,
+    "height": 386
+  },
+  "asset-037": {
+    "base": "/media/contact/person-037",
+    "ext": "webp",
+    "widths": [
+      264
+    ],
+    "width": 264,
+    "height": 386
+  },
+  "asset-038": {
+    "base": "/media/contact/person-038",
+    "ext": "webp",
+    "widths": [
+      308
+    ],
+    "width": 308,
+    "height": 220
+  },
+  "asset-039": {
+    "base": "/media/contact/person-039",
+    "ext": "webp",
+    "widths": [
+      300
+    ],
+    "width": 300,
+    "height": 386
+  },
+  "asset-040": {
+    "base": "/media/contact/person-040",
+    "ext": "webp",
+    "widths": [
+      330
+    ],
+    "width": 330,
+    "height": 490
+  },
+  "asset-041": {
+    "base": "/media/contact/person-041",
+    "ext": "webp",
+    "widths": [
+      308
+    ],
+    "width": 308,
+    "height": 220
+  },
+  "asset-042": {
+    "base": "/media/contact/person-042",
+    "ext": "webp",
+    "widths": [
+      264
+    ],
+    "width": 264,
+    "height": 386
+  },
+  "asset-043": {
+    "base": "/media/contact/person-043",
+    "ext": "webp",
+    "widths": [
+      320,
+      380
+    ],
+    "width": 380,
+    "height": 272
+  },
+  "asset-044": {
+    "base": "/media/footer/briefcase",
+    "ext": "svg",
+    "widths": [],
+    "width": 32,
+    "height": 32
+  },
+  "asset-045": {
+    "base": "/media/footer/book",
+    "ext": "svg",
+    "widths": [],
+    "width": 32,
+    "height": 32
+  },
+  "asset-046": {
+    "base": "/media/footer/dribbble",
+    "ext": "svg",
+    "widths": [],
+    "width": 32,
+    "height": 32
+  },
+  "asset-047": {
+    "base": "/media/footer/github",
+    "ext": "svg",
+    "widths": [],
+    "width": 32,
+    "height": 32
+  },
+  "asset-048": {
+    "base": "/media/footer/linkedin",
+    "ext": "svg",
+    "widths": [],
+    "width": 32,
+    "height": 32
+  },
+  "asset-049": {
+    "base": "/media/footer/arrow-up",
+    "ext": "svg",
+    "widths": [],
+    "width": 32,
+    "height": 32
+  },
+  "asset-050": {
+    "base": "/media/textures/noise",
+    "ext": "webp",
+    "widths": [
+      256
+    ],
+    "width": 256,
+    "height": 256
+  },
+  "asset-051": {
+    "base": "/media/textures/hero-grain",
+    "ext": "webp",
+    "widths": [
+      400
+    ],
+    "width": 400,
+    "height": 400
+  },
+  "asset-053": {
+    "base": "/media/social/home",
+    "ext": "jpg",
+    "widths": [],
+    "width": 1200,
+    "height": 630
+  },
+  "asset-054": {
+    "base": "/media/projects/poster-054",
+    "ext": "webp",
+    "widths": [
+      320,
+      640,
+      960,
+      1280,
+      1945
+    ],
+    "width": 1945,
+    "height": 1459
+  },
+  "asset-055": {
+    "base": "/media/projects/poster-055",
+    "ext": "webp",
+    "widths": [
+      320,
+      640,
+      960,
+      1280,
+      1945
+    ],
+    "width": 1945,
+    "height": 1459
+  },
+  "asset-056": {
+    "base": "/media/projects/poster-056",
+    "ext": "webp",
+    "widths": [
+      320,
+      640,
+      960,
+      1280,
+      1945
+    ],
+    "width": 1945,
+    "height": 1459
+  },
+  "asset-057": {
+    "base": "/media/projects/poster-057",
+    "ext": "webp",
+    "widths": [
+      320,
+      640,
+      960,
+      1280,
+      1945
+    ],
+    "width": 1945,
+    "height": 1459
+  },
+  "asset-058": {
+    "base": "/media/people/history-058",
+    "ext": "webp",
+    "widths": [
+      320,
+      610
+    ],
+    "width": 610,
+    "height": 407
+  },
+  "asset-059": {
+    "base": "/media/people/history-059",
+    "ext": "webp",
+    "widths": [
+      320,
+      610
+    ],
+    "width": 610,
+    "height": 370
+  },
+  "asset-060": {
+    "base": "/media/people/history-060",
+    "ext": "webp",
+    "widths": [
+      320,
+      610
+    ],
+    "width": 610,
+    "height": 370
+  },
+  "asset-061": {
+    "base": "/media/people/history-061",
+    "ext": "webp",
+    "widths": [
+      320,
+      610
+    ],
+    "width": 610,
+    "height": 370
+  },
+  "asset-062": {
+    "base": "/media/home/ticker-062",
+    "ext": "webp",
+    "widths": [
+      320,
+      640,
+      960,
+      1400
+    ],
+    "width": 1400,
+    "height": 788
+  },
+  "asset-064": {
+    "base": "/media/home/ticker-064",
+    "ext": "webp",
+    "widths": [
+      320,
+      640,
+      960,
+      1400
+    ],
+    "width": 1400,
+    "height": 788
+  },
+  "asset-066": {
+    "base": "/media/home/ticker-066",
+    "ext": "webp",
+    "widths": [
+      320,
+      640,
+      1000
+    ],
+    "width": 1000,
+    "height": 607
+  },
+  "asset-067": {
+    "base": "/media/projects/poster-067",
+    "ext": "webp",
+    "widths": [
+      320,
+      640,
+      960,
+      1280,
+      1945
+    ],
+    "width": 1945,
+    "height": 1298
+  },
+  "asset-068": {
+    "base": "/media/home/ticker-068",
+    "ext": "webp",
+    "widths": [
+      320,
+      640,
+      960,
+      1400
+    ],
+    "width": 1400,
+    "height": 788
+  },
+  "asset-069": {
+    "base": "/media/projects/poster-069",
+    "ext": "webp",
+    "widths": [
+      320,
+      640,
+      960,
+      1280,
+      1945
+    ],
+    "width": 1945,
+    "height": 1459
+  },
+  "asset-078": {
+    "base": "/media/home/ticker-078",
+    "ext": "webp",
+    "widths": [
+      320,
+      640,
+      960,
+      1400
+    ],
+    "width": 1400,
+    "height": 788
+  },
+  "asset-079": {
+    "base": "/media/home/ticker-079",
+    "ext": "webp",
+    "widths": [
+      320,
+      640,
+      1000
+    ],
+    "width": 1000,
+    "height": 607
+  },
+  "asset-084": {
+    "base": "/media/projects/detail-084",
+    "ext": "webp",
+    "widths": [
+      640,
+      960,
+      1280,
+      1920,
+      2560
+    ],
+    "width": 2560,
+    "height": 1440
+  },
+  "asset-085": {
+    "base": "/media/tools/tool-085",
+    "ext": "webp",
+    "widths": [
+      108
+    ],
+    "width": 108,
+    "height": 108
+  },
+  "asset-086": {
+    "base": "/media/projects/detail-086",
+    "ext": "webp",
+    "widths": [
+      640,
+      960,
+      1280,
+      1920,
+      2560
+    ],
+    "width": 2560,
+    "height": 1440
+  },
+  "asset-087": {
+    "base": "/media/projects/detail-087",
+    "ext": "webp",
+    "widths": [
+      640,
+      960,
+      1280,
+      1599
+    ],
+    "width": 1599,
+    "height": 1599
+  },
+  "asset-088": {
+    "base": "/media/projects/detail-088",
+    "ext": "webp",
+    "widths": [
+      640,
+      960,
+      1280,
+      1599
+    ],
+    "width": 1599,
+    "height": 1599
+  },
+  "asset-089": {
+    "base": "/media/projects/detail-089",
+    "ext": "webp",
+    "widths": [
+      640,
+      960,
+      1280,
+      1920,
+      2560
+    ],
+    "width": 2560,
+    "height": 1440
+  },
+  "asset-090": {
+    "base": "/media/projects/detail-090",
+    "ext": "webp",
+    "widths": [
+      640,
+      960,
+      1280,
+      1920,
+      2560
+    ],
+    "width": 2560,
+    "height": 1440
+  },
+  "asset-091": {
+    "base": "/media/projects/detail-091",
+    "ext": "webp",
+    "widths": [
+      640,
+      960,
+      1280,
+      1920
+    ],
+    "width": 1920,
+    "height": 1080
+  },
+  "asset-092": {
+    "base": "/media/projects/mark-092",
+    "ext": "webp",
+    "widths": [
+      96
+    ],
+    "width": 96,
+    "height": 96
+  },
+  "asset-095": {
+    "base": "/media/projects/detail-095",
+    "ext": "webp",
+    "widths": [
+      640,
+      960,
+      1280,
+      1920,
+      2560
+    ],
+    "width": 2560,
+    "height": 1440
+  },
+  "asset-096": {
+    "base": "/media/tools/tool-096",
+    "ext": "webp",
+    "widths": [
+      108
+    ],
+    "width": 108,
+    "height": 108
+  },
+  "asset-097": {
+    "base": "/media/projects/detail-097",
+    "ext": "webp",
+    "widths": [
+      640,
+      960,
+      1280,
+      1920,
+      2560
+    ],
+    "width": 2560,
+    "height": 1440
+  },
+  "asset-098": {
+    "base": "/media/projects/detail-098",
+    "ext": "webp",
+    "widths": [
+      640,
+      960,
+      1280,
+      1599
+    ],
+    "width": 1599,
+    "height": 1599
+  },
+  "asset-099": {
+    "base": "/media/projects/detail-099",
+    "ext": "webp",
+    "widths": [
+      640,
+      960,
+      1280,
+      1599
+    ],
+    "width": 1599,
+    "height": 1599
+  },
+  "asset-100": {
+    "base": "/media/projects/detail-100",
+    "ext": "webp",
+    "widths": [
+      640,
+      960,
+      1280,
+      1920,
+      2560
+    ],
+    "width": 2560,
+    "height": 1440
+  },
+  "asset-101": {
+    "base": "/media/projects/detail-101",
+    "ext": "webp",
+    "widths": [
+      640,
+      960,
+      1280,
+      1920,
+      2560
+    ],
+    "width": 2560,
+    "height": 1440
+  },
+  "asset-102": {
+    "base": "/media/projects/detail-102",
+    "ext": "webp",
+    "widths": [
+      640,
+      960,
+      1280,
+      1920
+    ],
+    "width": 1920,
+    "height": 1080
+  },
+  "asset-104": {
+    "base": "/media/projects/detail-104",
+    "ext": "webp",
+    "widths": [
+      640,
+      960,
+      1280,
+      1920,
+      2560
+    ],
+    "width": 2560,
+    "height": 1440
+  },
+  "asset-105": {
+    "base": "/media/projects/detail-105",
+    "ext": "webp",
+    "widths": [
+      640,
+      960,
+      1280,
+      1920,
+      2560
+    ],
+    "width": 2560,
+    "height": 1440
+  },
+  "asset-106": {
+    "base": "/media/projects/detail-106",
+    "ext": "webp",
+    "widths": [
+      640,
+      960,
+      1280,
+      1599
+    ],
+    "width": 1599,
+    "height": 1599
+  },
+  "asset-107": {
+    "base": "/media/projects/detail-107",
+    "ext": "webp",
+    "widths": [
+      640,
+      960,
+      1280,
+      1599
+    ],
+    "width": 1599,
+    "height": 1599
+  },
+  "asset-108": {
+    "base": "/media/projects/detail-108",
+    "ext": "webp",
+    "widths": [
+      640,
+      960,
+      1280,
+      1920,
+      2560
+    ],
+    "width": 2560,
+    "height": 1440
+  },
+  "asset-109": {
+    "base": "/media/projects/detail-109",
+    "ext": "webp",
+    "widths": [
+      640,
+      960,
+      1280,
+      1920,
+      2560
+    ],
+    "width": 2560,
+    "height": 1440
+  },
+  "asset-110": {
+    "base": "/media/projects/detail-110",
+    "ext": "webp",
+    "widths": [
+      640,
+      960,
+      1280,
+      1920
+    ],
+    "width": 1920,
+    "height": 1080
+  },
+  "asset-113": {
+    "base": "/media/projects/detail-113",
+    "ext": "webp",
+    "widths": [
+      640,
+      960,
+      1280,
+      1920,
+      2560
+    ],
+    "width": 2560,
+    "height": 1440
+  },
+  "asset-114": {
+    "base": "/media/tools/tool-114",
+    "ext": "webp",
+    "widths": [
+      108
+    ],
+    "width": 108,
+    "height": 108
+  },
+  "asset-115": {
+    "base": "/media/projects/detail-115",
+    "ext": "webp",
+    "widths": [
+      640,
+      960,
+      1280,
+      1920,
+      2560
+    ],
+    "width": 2560,
+    "height": 1440
+  },
+  "asset-116": {
+    "base": "/media/projects/detail-116",
+    "ext": "webp",
+    "widths": [
+      640,
+      960,
+      1280,
+      1599
+    ],
+    "width": 1599,
+    "height": 1599
+  },
+  "asset-117": {
+    "base": "/media/projects/detail-117",
+    "ext": "webp",
+    "widths": [
+      640,
+      960,
+      1280,
+      1599
+    ],
+    "width": 1599,
+    "height": 1599
+  },
+  "asset-118": {
+    "base": "/media/projects/detail-118",
+    "ext": "webp",
+    "widths": [
+      640,
+      960,
+      1280,
+      1920,
+      2560
+    ],
+    "width": 2560,
+    "height": 1440
+  },
+  "asset-119": {
+    "base": "/media/projects/detail-119",
+    "ext": "webp",
+    "widths": [
+      640,
+      960,
+      1280,
+      1920,
+      2560
+    ],
+    "width": 2560,
+    "height": 1440
+  },
+  "asset-120": {
+    "base": "/media/projects/detail-120",
+    "ext": "webp",
+    "widths": [
+      640,
+      960,
+      1280,
+      1920
+    ],
+    "width": 1920,
+    "height": 1080
+  },
+  "asset-122": {
+    "base": "/media/projects/detail-122",
+    "ext": "webp",
+    "widths": [
+      640,
+      960,
+      1280,
+      1920,
+      2560
+    ],
+    "width": 2560,
+    "height": 1440
+  },
+  "asset-123": {
+    "base": "/media/tools/tool-123",
+    "ext": "webp",
+    "widths": [
+      108
+    ],
+    "width": 108,
+    "height": 108
+  },
+  "asset-124": {
+    "base": "/media/projects/detail-124",
+    "ext": "webp",
+    "widths": [
+      640,
+      960,
+      1280,
+      1920,
+      2560
+    ],
+    "width": 2560,
+    "height": 1440
+  },
+  "asset-125": {
+    "base": "/media/projects/detail-125",
+    "ext": "webp",
+    "widths": [
+      640,
+      960,
+      1280,
+      1599
+    ],
+    "width": 1599,
+    "height": 1599
+  },
+  "asset-126": {
+    "base": "/media/projects/detail-126",
+    "ext": "webp",
+    "widths": [
+      640,
+      960,
+      1280,
+      1599
+    ],
+    "width": 1599,
+    "height": 1599
+  },
+  "asset-127": {
+    "base": "/media/projects/detail-127",
+    "ext": "webp",
+    "widths": [
+      640,
+      960,
+      1280,
+      1920,
+      2560
+    ],
+    "width": 2560,
+    "height": 1440
+  },
+  "asset-128": {
+    "base": "/media/projects/detail-128",
+    "ext": "webp",
+    "widths": [
+      640,
+      960,
+      1280,
+      1920,
+      2560
+    ],
+    "width": 2560,
+    "height": 1440
+  },
+  "asset-129": {
+    "base": "/media/projects/detail-129",
+    "ext": "webp",
+    "widths": [
+      640,
+      960,
+      1280,
+      1920
+    ],
+    "width": 1920,
+    "height": 1080
+  },
+  "asset-131": {
+    "base": "/media/projects/detail-131",
+    "ext": "webp",
+    "widths": [
+      640,
+      960,
+      1280,
+      1920,
+      2560
+    ],
+    "width": 2560,
+    "height": 1440
+  },
+  "asset-132": {
+    "base": "/media/projects/detail-132",
+    "ext": "webp",
+    "widths": [
+      640,
+      960,
+      1280,
+      1920,
+      2560
+    ],
+    "width": 2560,
+    "height": 1440
+  },
+  "asset-133": {
+    "base": "/media/projects/detail-133",
+    "ext": "webp",
+    "widths": [
+      640,
+      960,
+      1280,
+      1599
+    ],
+    "width": 1599,
+    "height": 1599
+  },
+  "asset-134": {
+    "base": "/media/projects/detail-134",
+    "ext": "webp",
+    "widths": [
+      640,
+      960,
+      1280,
+      1599
+    ],
+    "width": 1599,
+    "height": 1599
+  },
+  "asset-135": {
+    "base": "/media/projects/detail-135",
+    "ext": "webp",
+    "widths": [
+      640,
+      960,
+      1280,
+      1920,
+      2560
+    ],
+    "width": 2560,
+    "height": 1440
+  },
+  "asset-136": {
+    "base": "/media/projects/detail-136",
+    "ext": "webp",
+    "widths": [
+      640,
+      960,
+      1280,
+      1920,
+      2560
+    ],
+    "width": 2560,
+    "height": 1440
+  },
+  "asset-137": {
+    "base": "/media/projects/detail-137",
+    "ext": "webp",
+    "widths": [
+      640,
+      960,
+      1280,
+      1920
+    ],
+    "width": 1920,
+    "height": 1080
+  },
+  "asset-139": {
+    "base": "/media/projects/detail-139",
+    "ext": "webp",
+    "widths": [
+      640,
+      960,
+      1280,
+      1920,
+      2560
+    ],
+    "width": 2560,
+    "height": 1440
+  },
+  "asset-140": {
+    "base": "/media/projects/detail-140",
+    "ext": "webp",
+    "widths": [
+      640,
+      960,
+      1280,
+      1920,
+      2560
+    ],
+    "width": 2560,
+    "height": 1440
+  },
+  "asset-141": {
+    "base": "/media/projects/detail-141",
+    "ext": "webp",
+    "widths": [
+      640,
+      960,
+      1280,
+      1599
+    ],
+    "width": 1599,
+    "height": 1599
+  },
+  "asset-142": {
+    "base": "/media/projects/detail-142",
+    "ext": "webp",
+    "widths": [
+      640,
+      960,
+      1280,
+      1599
+    ],
+    "width": 1599,
+    "height": 1599
+  },
+  "asset-143": {
+    "base": "/media/projects/detail-143",
+    "ext": "webp",
+    "widths": [
+      640,
+      960,
+      1280,
+      1920,
+      2560
+    ],
+    "width": 2560,
+    "height": 1440
+  },
+  "asset-144": {
+    "base": "/media/projects/detail-144",
+    "ext": "webp",
+    "widths": [
+      640,
+      960,
+      1280,
+      1920,
+      2560
+    ],
+    "width": 2560,
+    "height": 1440
+  },
+  "asset-145": {
+    "base": "/media/projects/detail-145",
+    "ext": "webp",
+    "widths": [
+      640,
+      960,
+      1280,
+      1920
+    ],
+    "width": 1920,
+    "height": 1080
+  },
+  "asset-147": {
+    "base": "/media/projects/detail-147",
+    "ext": "webp",
+    "widths": [
+      640,
+      960,
+      1280,
+      1600
+    ],
+    "width": 1600,
+    "height": 900
+  },
+  "asset-148": {
+    "base": "/media/tools/tool-148",
+    "ext": "webp",
+    "widths": [
+      108
+    ],
+    "width": 108,
+    "height": 108
+  },
+  "asset-149": {
+    "base": "/media/projects/detail-149",
+    "ext": "webp",
+    "widths": [
+      640,
+      960,
+      1280,
+      1600
+    ],
+    "width": 1600,
+    "height": 900
+  },
+  "asset-150": {
+    "base": "/media/projects/detail-150",
+    "ext": "webp",
+    "widths": [
+      640,
+      960,
+      1280,
+      1599
+    ],
+    "width": 1599,
+    "height": 1599
+  },
+  "asset-151": {
+    "base": "/media/projects/detail-151",
+    "ext": "webp",
+    "widths": [
+      640,
+      960,
+      1280,
+      1599
+    ],
+    "width": 1599,
+    "height": 1599
+  },
+  "asset-152": {
+    "base": "/media/projects/detail-152",
+    "ext": "webp",
+    "widths": [
+      640,
+      960,
+      1280,
+      1600
+    ],
+    "width": 1600,
+    "height": 900
+  },
+  "asset-153": {
+    "base": "/media/projects/detail-153",
+    "ext": "webp",
+    "widths": [
+      640,
+      960,
+      1280,
+      1600
+    ],
+    "width": 1600,
+    "height": 900
+  },
+  "asset-154": {
+    "base": "/media/projects/detail-154",
+    "ext": "webp",
+    "widths": [
+      640,
+      960,
+      1280,
+      1920
+    ],
+    "width": 1920,
+    "height": 1080
+  },
+  "asset-156": {
+    "base": "/media/projects/detail-156",
+    "ext": "webp",
+    "widths": [
+      640,
+      960,
+      1280,
+      1600
+    ],
+    "width": 1600,
+    "height": 900
+  },
+  "asset-157": {
+    "base": "/media/tools/tool-157",
+    "ext": "webp",
+    "widths": [
+      108
+    ],
+    "width": 108,
+    "height": 66
+  },
+  "asset-158": {
+    "base": "/media/projects/detail-158",
+    "ext": "webp",
+    "widths": [
+      640,
+      960,
+      1280,
+      1600
+    ],
+    "width": 1600,
+    "height": 900
+  },
+  "asset-159": {
+    "base": "/media/projects/detail-159",
+    "ext": "webp",
+    "widths": [
+      640,
+      960,
+      1280,
+      1599
+    ],
+    "width": 1599,
+    "height": 1599
+  },
+  "asset-160": {
+    "base": "/media/projects/detail-160",
+    "ext": "webp",
+    "widths": [
+      640,
+      960,
+      1280,
+      1599
+    ],
+    "width": 1599,
+    "height": 1599
+  },
+  "asset-161": {
+    "base": "/media/projects/detail-161",
+    "ext": "webp",
+    "widths": [
+      640,
+      960,
+      1280,
+      1600
+    ],
+    "width": 1600,
+    "height": 900
+  },
+  "asset-162": {
+    "base": "/media/projects/detail-162",
+    "ext": "webp",
+    "widths": [
+      640,
+      960,
+      1280,
+      1600
+    ],
+    "width": 1600,
+    "height": 900
+  },
+  "asset-163": {
+    "base": "/media/projects/detail-163",
+    "ext": "webp",
+    "widths": [
+      640,
+      960,
+      1280,
+      1920
+    ],
+    "width": 1920,
+    "height": 1080
+  },
+  "asset-165": {
+    "base": "/media/projects/detail-165",
+    "ext": "webp",
+    "widths": [
+      640,
+      960,
+      1280,
+      1600
+    ],
+    "width": 1600,
+    "height": 900
+  },
+  "asset-166": {
+    "base": "/media/projects/detail-166",
+    "ext": "webp",
+    "widths": [
+      640,
+      960,
+      1280,
+      1600
+    ],
+    "width": 1600,
+    "height": 900
+  },
+  "asset-167": {
+    "base": "/media/projects/detail-167",
+    "ext": "webp",
+    "widths": [
+      640,
+      960,
+      1280,
+      1599
+    ],
+    "width": 1599,
+    "height": 1599
+  },
+  "asset-168": {
+    "base": "/media/projects/detail-168",
+    "ext": "webp",
+    "widths": [
+      640,
+      960,
+      1280,
+      1599
+    ],
+    "width": 1599,
+    "height": 1599
+  },
+  "asset-169": {
+    "base": "/media/projects/detail-169",
+    "ext": "webp",
+    "widths": [
+      640,
+      960,
+      1280,
+      1600
+    ],
+    "width": 1600,
+    "height": 900
+  },
+  "asset-170": {
+    "base": "/media/projects/detail-170",
+    "ext": "webp",
+    "widths": [
+      640,
+      960,
+      1280,
+      1600
+    ],
+    "width": 1600,
+    "height": 900
+  },
+  "asset-171": {
+    "base": "/media/projects/detail-171",
+    "ext": "webp",
+    "widths": [
+      640,
+      960,
+      1280,
+      1920
+    ],
+    "width": 1920,
+    "height": 1080
+  },
+  "asset-173": {
+    "base": "/media/projects/detail-173",
+    "ext": "webp",
+    "widths": [
+      640,
+      960,
+      1280,
+      1600
+    ],
+    "width": 1600,
+    "height": 900
+  },
+  "asset-174": {
+    "base": "/media/projects/detail-174",
+    "ext": "webp",
+    "widths": [
+      640,
+      960,
+      1280,
+      1600
+    ],
+    "width": 1600,
+    "height": 900
+  },
+  "asset-175": {
+    "base": "/media/projects/detail-175",
+    "ext": "webp",
+    "widths": [
+      640,
+      960,
+      1280,
+      1599
+    ],
+    "width": 1599,
+    "height": 1599
+  },
+  "asset-176": {
+    "base": "/media/projects/detail-176",
+    "ext": "webp",
+    "widths": [
+      640,
+      960,
+      1280,
+      1599
+    ],
+    "width": 1599,
+    "height": 1599
+  },
+  "asset-177": {
+    "base": "/media/projects/detail-177",
+    "ext": "webp",
+    "widths": [
+      640,
+      960,
+      1280,
+      1600
+    ],
+    "width": 1600,
+    "height": 900
+  },
+  "asset-178": {
+    "base": "/media/projects/detail-178",
+    "ext": "webp",
+    "widths": [
+      640,
+      960,
+      1280,
+      1600
+    ],
+    "width": 1600,
+    "height": 900
+  },
+  "asset-179": {
+    "base": "/media/projects/detail-179",
+    "ext": "webp",
+    "widths": [
+      640,
+      960,
+      1280,
+      1920
+    ],
+    "width": 1920,
+    "height": 1080
+  },
+  "asset-181": {
+    "base": "/media/projects/detail-181",
+    "ext": "webp",
+    "widths": [
+      640,
+      960,
+      1280,
+      1920
+    ],
+    "width": 1920,
+    "height": 1080
+  },
+  "asset-182": {
+    "base": "/media/projects/detail-182",
+    "ext": "webp",
+    "widths": [
+      640,
+      960,
+      1280,
+      1920
+    ],
+    "width": 1920,
+    "height": 1080
+  },
+  "asset-183": {
+    "base": "/media/projects/detail-183",
+    "ext": "webp",
+    "widths": [
+      640,
+      960,
+      1280,
+      1920
+    ],
+    "width": 1920,
+    "height": 1080
+  },
+  "asset-184": {
+    "base": "/media/projects/detail-184",
+    "ext": "webp",
+    "widths": [
+      640,
+      960,
+      1280,
+      1920
+    ],
+    "width": 1920,
+    "height": 1080
+  },
+  "asset-185": {
+    "base": "/media/projects/detail-185",
+    "ext": "webp",
+    "widths": [
+      640,
+      960,
+      1280,
+      1954
+    ],
+    "width": 1954,
+    "height": 1710
+  },
+  "asset-186": {
+    "base": "/media/projects/mark-186",
+    "ext": "webp",
+    "widths": [
+      140
+    ],
+    "width": 140,
+    "height": 140
+  },
+  "asset-187": {
+    "base": "/media/projects/detail-187",
+    "ext": "webp",
+    "widths": [
+      640,
+      960,
+      1280,
+      1954
+    ],
+    "width": 1954,
+    "height": 1466
+  },
+  "asset-188": {
+    "base": "/media/projects/mark-188",
+    "ext": "webp",
+    "widths": [
+      108
+    ],
+    "width": 108,
+    "height": 108
+  },
+  "asset-189": {
+    "base": "/media/social/case-study-molly",
+    "ext": "jpg",
+    "widths": [],
+    "width": 1920,
+    "height": 1080
+  },
+  "asset-190": {
+    "base": "/media/projects/detail-190",
+    "ext": "webp",
+    "widths": [
+      640,
+      960,
+      1280,
+      1920
+    ],
+    "width": 1920,
+    "height": 1080
+  },
+  "asset-191": {
+    "base": "/media/projects/detail-191",
+    "ext": "webp",
+    "widths": [
+      640,
+      960,
+      1280,
+      1920
+    ],
+    "width": 1920,
+    "height": 1080
+  },
+  "asset-192": {
+    "base": "/media/projects/detail-192",
+    "ext": "webp",
+    "widths": [
+      640,
+      960,
+      1280,
+      1920
+    ],
+    "width": 1920,
+    "height": 1080
+  },
+  "asset-193": {
+    "base": "/media/projects/detail-193",
+    "ext": "webp",
+    "widths": [
+      640,
+      960,
+      1280,
+      1920
+    ],
+    "width": 1920,
+    "height": 1080
+  },
+  "asset-194": {
+    "base": "/media/projects/detail-194",
+    "ext": "webp",
+    "widths": [
+      640,
+      960,
+      1280,
+      1954
+    ],
+    "width": 1954,
+    "height": 1466
+  },
+  "asset-195": {
+    "base": "/media/projects/mark-195",
+    "ext": "webp",
+    "widths": [
+      192
+    ],
+    "width": 192,
+    "height": 192
+  },
+  "asset-196": {
+    "base": "/media/social/case-study-oh-japan",
+    "ext": "jpg",
+    "widths": [],
+    "width": 1920,
+    "height": 1080
+  },
+  "asset-197": {
+    "base": "/media/projects/detail-197",
+    "ext": "webp",
+    "widths": [
+      640,
+      960,
+      1280,
+      1920
+    ],
+    "width": 1920,
+    "height": 1080
+  },
+  "asset-198": {
+    "base": "/media/projects/detail-198",
+    "ext": "webp",
+    "widths": [
+      640,
+      960,
+      1280,
+      1920
+    ],
+    "width": 1920,
+    "height": 1080
+  },
+  "asset-199": {
+    "base": "/media/projects/detail-199",
+    "ext": "webp",
+    "widths": [
+      640,
+      960,
+      1280,
+      1920
+    ],
+    "width": 1920,
+    "height": 1080
+  },
+  "asset-200": {
+    "base": "/media/projects/detail-200",
+    "ext": "webp",
+    "widths": [
+      640,
+      960,
+      1280,
+      1920
+    ],
+    "width": 1920,
+    "height": 1080
+  },
+  "asset-201": {
+    "base": "/media/social/case-study-upcountry",
+    "ext": "jpg",
+    "widths": [],
+    "width": 1920,
+    "height": 1080
+  },
+  "asset-202": {
+    "base": "/media/case-study/case-202",
+    "ext": "webp",
+    "widths": [
+      320,
+      640,
+      960,
+      1280,
+      1569
+    ],
+    "width": 1569,
+    "height": 953
+  },
+  "asset-203": {
+    "base": "/media/case-study/case-203",
+    "ext": "webp",
+    "widths": [
+      320,
+      600
+    ],
+    "width": 600,
+    "height": 776
+  },
+  "asset-204": {
+    "base": "/media/case-study/case-204",
+    "ext": "webp",
+    "widths": [
+      320,
+      640,
+      960,
+      1280,
+      1567
+    ],
+    "width": 1567,
+    "height": 952
+  },
+  "asset-205": {
+    "base": "/media/case-study/case-205",
+    "ext": "webp",
+    "widths": [
+      320,
+      600
+    ],
+    "width": 600,
+    "height": 776
+  },
+  "asset-206": {
+    "base": "/media/case-study/case-206",
+    "ext": "webp",
+    "widths": [
+      320,
+      640,
+      960,
+      1280,
+      1566
+    ],
+    "width": 1566,
+    "height": 956
+  },
+  "asset-207": {
+    "base": "/media/case-study/case-207",
+    "ext": "webp",
+    "widths": [
+      320,
+      600
+    ],
+    "width": 600,
+    "height": 517
+  },
+  "asset-208": {
+    "base": "/media/social/case-study",
+    "ext": "jpg",
+    "widths": [],
+    "width": 1920,
+    "height": 1080
+  },
+  "asset-209": {
+    "base": "/media/contact/contact-preview",
+    "ext": "webp",
+    "widths": [
+      640,
+      960,
+      1280,
+      1440
+    ],
+    "width": 1440,
+    "height": 1184
+  },
+  "asset-210": {
+    "base": "/media/social/contact",
+    "ext": "jpg",
+    "widths": [],
+    "width": 1920,
+    "height": 1080
+  },
+  "asset-211": {
+    "base": "/media/playground/art-211",
+    "ext": "webp",
+    "widths": [
+      320,
+      585
+    ],
+    "width": 585,
+    "height": 350
+  },
+  "asset-212": {
+    "base": "/media/playground/art-212",
+    "ext": "webp",
+    "widths": [
+      320,
+      585
+    ],
+    "width": 585,
+    "height": 731
+  },
+  "asset-213": {
+    "base": "/media/playground/art-213",
+    "ext": "webp",
+    "widths": [
+      320,
+      572
+    ],
+    "width": 572,
+    "height": 801
+  },
+  "asset-214": {
+    "base": "/media/playground/art-214",
+    "ext": "webp",
+    "widths": [
+      320,
+      552
+    ],
+    "width": 552,
+    "height": 800
+  },
+  "asset-215": {
+    "base": "/media/playground/art-215",
+    "ext": "webp",
+    "widths": [
+      320,
+      585
+    ],
+    "width": 585,
+    "height": 679
+  },
+  "asset-216": {
+    "base": "/media/playground/art-216",
+    "ext": "webp",
+    "widths": [
+      320,
+      585
+    ],
+    "width": 585,
+    "height": 603
+  },
+  "asset-217": {
+    "base": "/media/playground/art-217",
+    "ext": "webp",
+    "widths": [
+      320,
+      585
+    ],
+    "width": 585,
+    "height": 745
+  },
+  "asset-218": {
+    "base": "/media/playground/art-218",
+    "ext": "webp",
+    "widths": [
+      320,
+      572
+    ],
+    "width": 572,
+    "height": 801
+  },
+  "asset-219": {
+    "base": "/media/playground/art-219",
+    "ext": "webp",
+    "widths": [
+      320,
+      585
+    ],
+    "width": 585,
+    "height": 330
+  },
+  "asset-220": {
+    "base": "/media/playground/art-220",
+    "ext": "webp",
+    "widths": [
+      320,
+      572
+    ],
+    "width": 572,
+    "height": 801
+  },
+  "asset-221": {
+    "base": "/media/playground/art-221",
+    "ext": "webp",
+    "widths": [
+      320,
+      585
+    ],
+    "width": 585,
+    "height": 439
+  },
+  "asset-222": {
+    "base": "/media/playground/art-222",
+    "ext": "webp",
+    "widths": [
+      320,
+      585
+    ],
+    "width": 585,
+    "height": 398
+  },
+  "asset-223": {
+    "base": "/media/playground/art-223",
+    "ext": "webp",
+    "widths": [
+      320,
+      585
+    ],
+    "width": 585,
+    "height": 731
+  },
+  "asset-224": {
+    "base": "/media/playground/art-224",
+    "ext": "webp",
+    "widths": [
+      320,
+      585
+    ],
+    "width": 585,
+    "height": 439
+  },
+  "asset-225": {
+    "base": "/media/playground/art-225",
+    "ext": "webp",
+    "widths": [
+      320,
+      572
+    ],
+    "width": 572,
+    "height": 801
+  },
+  "asset-226": {
+    "base": "/media/playground/art-226",
+    "ext": "webp",
+    "widths": [
+      320,
+      585
+    ],
+    "width": 585,
+    "height": 585
+  },
+  "asset-227": {
+    "base": "/media/playground/art-227",
+    "ext": "webp",
+    "widths": [
+      320,
+      533
+    ],
+    "width": 533,
+    "height": 800
+  },
+  "asset-228": {
+    "base": "/media/playground/art-228",
+    "ext": "webp",
+    "widths": [
+      320,
+      585
+    ],
+    "width": 585,
+    "height": 731
+  },
+  "asset-229": {
+    "base": "/media/playground/art-229",
+    "ext": "webp",
+    "widths": [
+      320,
+      585
+    ],
+    "width": 585,
+    "height": 731
+  },
+  "asset-230": {
+    "base": "/media/playground/art-230",
+    "ext": "webp",
+    "widths": [
+      320,
+      585
+    ],
+    "width": 585,
+    "height": 390
+  },
+  "asset-231": {
+    "base": "/media/social/playground",
+    "ext": "jpg",
+    "widths": [],
+    "width": 1920,
+    "height": 1080
+  },
+  "asset-232": {
+    "base": "/media/resume/work-232",
+    "ext": "webp",
+    "widths": [
+      320,
+      680
+    ],
+    "width": 680,
+    "height": 510
+  },
+  "asset-233": {
+    "base": "/media/resume/work-233",
+    "ext": "webp",
+    "widths": [
+      320,
+      680
+    ],
+    "width": 680,
+    "height": 510
+  },
+  "asset-234": {
+    "base": "/media/resume/work-234",
+    "ext": "webp",
+    "widths": [
+      320,
+      680
+    ],
+    "width": 680,
+    "height": 510
+  },
+  "asset-235": {
+    "base": "/media/resume/work-235",
+    "ext": "webp",
+    "widths": [
+      320,
+      680
+    ],
+    "width": 680,
+    "height": 510
+  },
+  "asset-236": {
+    "base": "/media/resume/employer-236",
+    "ext": "webp",
+    "widths": [
+      96
+    ],
+    "width": 96,
+    "height": 96
+  },
+  "asset-237": {
+    "base": "/media/resume/employer-237",
+    "ext": "webp",
+    "widths": [
+      96
+    ],
+    "width": 96,
+    "height": 58
+  },
+  "asset-238": {
+    "base": "/media/resume/employer-238",
+    "ext": "webp",
+    "widths": [
+      96
+    ],
+    "width": 96,
+    "height": 96
+  },
+  "asset-239": {
+    "base": "/media/resume/employer-239",
+    "ext": "webp",
+    "widths": [
+      96
+    ],
+    "width": 96,
+    "height": 96
+  },
+  "asset-240": {
+    "base": "/media/resume/employer-240",
+    "ext": "webp",
+    "widths": [
+      96
+    ],
+    "width": 96,
+    "height": 95
+  },
+  "asset-241": {
+    "base": "/media/tools/tool-241",
+    "ext": "svg",
+    "widths": [],
+    "width": 36,
+    "height": 36
+  },
+  "asset-242": {
+    "base": "/media/tools/tool-242",
+    "ext": "webp",
+    "widths": [
+      90
+    ],
+    "width": 90,
+    "height": 90
+  },
+  "asset-243": {
+    "base": "/media/tools/tool-243",
+    "ext": "webp",
+    "widths": [
+      90
+    ],
+    "width": 90,
+    "height": 90
+  },
+  "asset-244": {
+    "base": "/media/tools/tool-244",
+    "ext": "webp",
+    "widths": [
+      90
+    ],
+    "width": 90,
+    "height": 90
+  },
+  "asset-245": {
+    "base": "/media/social/resume",
+    "ext": "jpg",
+    "widths": [],
+    "width": 1920,
+    "height": 1080
+  },
+  "asset-246": {
+    "base": "/media/projects/poster-246",
+    "ext": "webp",
+    "widths": [
+      320,
+      640,
+      960,
+      1280,
+      1945
+    ],
+    "width": 1945,
+    "height": 1459
+  },
+  "asset-247": {
+    "base": "/media/projects/mark-247",
+    "ext": "webp",
+    "widths": [
+      96
+    ],
+    "width": 96,
+    "height": 96
+  },
+  "asset-248": {
+    "base": "/media/projects/mark-248",
+    "ext": "webp",
+    "widths": [
+      96
+    ],
+    "width": 96,
+    "height": 96
+  },
+  "asset-249": {
+    "base": "/media/projects/mark-249",
+    "ext": "webp",
+    "widths": [
+      96
+    ],
+    "width": 96,
+    "height": 96
+  },
+  "asset-250": {
+    "base": "/media/projects/mark-250",
+    "ext": "webp",
+    "widths": [
+      96
+    ],
+    "width": 96,
+    "height": 96
+  },
+  "asset-251": {
+    "base": "/media/projects/mark-251",
+    "ext": "webp",
+    "widths": [
+      96
+    ],
+    "width": 96,
+    "height": 96
+  },
+  "asset-252": {
+    "base": "/media/projects/mark-252",
+    "ext": "webp",
+    "widths": [
+      96
+    ],
+    "width": 96,
+    "height": 96
+  },
+  "asset-253": {
+    "base": "/media/social/work",
+    "ext": "jpg",
+    "widths": [],
+    "width": 1920,
+    "height": 1080
+  },
+  "asset-7d-01": {
+    "base": "/media/tools/tool-hover-01",
+    "ext": "webp",
+    "widths": [
+      96
+    ],
+    "width": 96,
+    "height": 96
+  },
+  "asset-7d-02": {
+    "base": "/media/tools/tool-hover-02",
+    "ext": "webp",
+    "widths": [
+      96
+    ],
+    "width": 96,
+    "height": 96
+  },
+  "asset-7d-03": {
+    "base": "/media/tools/tool-hover-03",
+    "ext": "webp",
+    "widths": [
+      96
+    ],
+    "width": 96,
+    "height": 96
+  },
+  "asset-7d-04": {
+    "base": "/media/tools/tool-hover-04",
+    "ext": "webp",
+    "widths": [
+      96
+    ],
+    "width": 96,
+    "height": 96
+  },
+  "asset-7d-05": {
+    "base": "/media/tools/tool-hover-05",
+    "ext": "webp",
+    "widths": [
+      96
+    ],
+    "width": 96,
+    "height": 96
+  },
+  "asset-7d-06": {
+    "base": "/media/tools/tool-hover-06",
+    "ext": "webp",
+    "widths": [
+      96
+    ],
+    "width": 96,
+    "height": 96
+  },
+  "asset-7d-07": {
+    "base": "/media/tools/tool-hover-07",
+    "ext": "webp",
+    "widths": [
+      96
+    ],
+    "width": 96,
+    "height": 96
+  },
+  "asset-7d-10": {
+    "base": "/media/tools/tool-hover-10",
+    "ext": "webp",
+    "widths": [
+      96
+    ],
+    "width": 96,
+    "height": 96
+  },
+  "asset-7d-11": {
+    "base": "/media/tools/tool-hover-11",
+    "ext": "webp",
+    "widths": [
+      96
+    ],
+    "width": 96,
+    "height": 96
+  },
+  "asset-7d-12": {
+    "base": "/media/tools/tool-hover-12",
+    "ext": "webp",
+    "widths": [
+      96
+    ],
+    "width": 96,
+    "height": 96
+  }
+}

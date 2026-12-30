@@ -199,12 +199,12 @@
     #efff82 0 53%, #def38a 62%, #6293c7 75%, #1c3c82 85%, #171717 100%);
 }
 .home-color-field canvas, .home-grain { width: 100%; height: 100%; }
+/* Source Hero grain: the original asset-051 tile at 200px and 5% opacity (D091). */
 .home-grain {
   position: absolute;
   inset: 0;
   opacity: .05;
-  background-size: 200px auto;
-  background-repeat: repeat;
+  background: url("/media/textures/hero-grain-400.webp") 0 0 / 200px auto repeat;
 }
 .home-loader { position: fixed; pointer-events: none; }
 .home-loader {
@@ -256,8 +256,8 @@
   content: "";
   position: absolute;
   inset: -20%;
-  background: var(--loader-noise) repeat;
-  filter: invert(1);
+  /* Source end-of-page noise: asset-050 at .09 inside a .3 layer (D091). */
+  background: url("/media/textures/noise-256.webp") repeat;
   opacity: .027;
   animation: loader-grain 1s steps(5) infinite;
 }

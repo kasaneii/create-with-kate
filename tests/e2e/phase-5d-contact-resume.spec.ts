@@ -66,7 +66,11 @@ test("Resume anchors work by pointer and keyboard and copy preserves the publish
   await copy.press("Enter");
   await expect(page.locator("body")).toHaveAttribute("data-clipboard-test", "hello@katepearzel.com");
   await expect(page.getByRole("status").filter({ hasText: "Email copied" })).toBeVisible();
-  await expect(page.getByRole("link", { name: "Download my cv, unavailable" })).toHaveAttribute("aria-disabled", "true");
+  // Phase 7D.3 (D091): the source CV download is published from the master archive.
+  const cv = page.getByRole("link", { name: "Download my cv" });
+  await expect(cv).toHaveAttribute("href", "/media/documents/kate-pearzel-cayabyab-cv.pdf");
+  await expect(cv).toHaveAttribute("download", "");
+  await expect(cv).not.toHaveAttribute("aria-disabled");
   await expect(page.getByRole("link", { name: "Book a call Let's connect" })).toHaveAttribute("href", "https://cal.com/pearzelkate/create-with-kate-discovery-call");
   await expect(page.getByRole("link", { name: "hello@katepearzel.com Email" })).toHaveAttribute("href", "mailto:hello@katepearzel.com");
 });

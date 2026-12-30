@@ -1,7 +1,7 @@
 /** Only individually reviewed, rights-cleared production copies may use these types. */
 export type AssetApproval = { rights: "cleared"; provenanceId: string };
 export type ProductionImage = AssetApproval & {
-  kind: "image"; src: `/images/${string}` | `/icons/${string}`;
+  kind: "image"; src: `/media/${string}`;
   width: number; height: number; alt: string;
 };
 export type ProductionVideo = AssetApproval & {

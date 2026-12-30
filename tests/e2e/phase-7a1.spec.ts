@@ -52,11 +52,13 @@ test("all sixteen project routes render the approved shared CTA in its listing v
     await ready(page, route);
     const cta = page.locator(".home-contact");
     await expect.soft(cta, route).toHaveCount(1);
-    await expect.soft(cta.locator(".home-contact-art img"), route).toHaveAttribute("src", /contact-gradient\.avif/);
+    await expect.soft(cta.locator(".home-contact-art img"), route).toHaveAttribute("src", /\/media\/home\/contact-gradient-\d+\.webp$/);
     await expect.soft(cta.locator(".home-contact-art"), route).not.toHaveAttribute("data-media-state");
     await expect.soft(cta.locator(".home-contact-labels li"), route).toHaveCount(6);
     await expect.soft(cta.locator(".home-contact-ticker-track").first().locator("[data-source-asset]"), route).toHaveCount(9);
-    await expect.soft(cta.locator(".home-contact-ticker"), route).toHaveAttribute("data-media-state", "provisional");
+    // Phase 7D.3: the ticker now shows the source portraits (D091).
+    await expect.soft(cta.locator(".home-contact-ticker"), route).not.toHaveAttribute("data-media-state");
+    await expect.soft(cta.locator(".home-contact-ticker-track").first().locator("img[data-source-asset]"), route).toHaveCount(9);
     await expect.soft(cta.getByRole("heading", { name: "Get in Touch" }), route).toBeVisible();
     await expect.soft(cta.locator(".booking-link-contact"), route).toHaveAttribute("href", "https://cal.com/katepearzel/call");
     const geometry = await ctaGeometry(page);
@@ -205,7 +207,7 @@ test("the Contact gradient is the inverted asset-025 layer measured from the sou
     await page.setViewportSize({ width, height: height(width) });
     await ready(page, "/contact");
     const art = page.locator(".contact-page-art");
-    await expect(art.locator("img")).toHaveAttribute("src", /testimonials-transition/);
+    await expect(art.locator("img")).toHaveAttribute("src", /\/media\/home\/testimonials-transition-\d+\.webp$/);
     await expect(art).toHaveCSS("rotate", "180deg");
     const geometry = await page.evaluate(() => {
       const band = document.querySelector(".contact-page-graphic")!.getBoundingClientRect();

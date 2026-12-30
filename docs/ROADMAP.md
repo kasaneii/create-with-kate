@@ -121,6 +121,8 @@ Status: read-only discovery and planning audit authorized under D087. Recovery, 
 - [x] Video recovery proposal for the 15 mandatory originals and 28 Mux references (owner exports still required).
 - [x] Reference backup to an approved destination with SHA-256 and restore verification (local, D088). A second copy on an external disk is outstanding.
 - [x] Master asset archive outside the repository, the nine missing assets recovered for archival, portable tools, and the Phosphor icons integrated (Phase 7D.2, D089; approved and closed under D090 with the final hover and colour corrections).
+- [x] Image and artwork optimization and integration (Phase 7D.3, D091; approved and closed under D092): 236 assets render from pre-built local derivatives (674 files, 40.56 MB), no runtime image optimizer. Videos and fonts remain separate gates.
+- [ ] Video recovery (Phase 7D.4): prepared only ([readiness](migration/PHASE-7D4-VIDEO-READINESS.md)); needs owner exports or a decision, and its own instruction.
 - [ ] Approved optimization and integration of rights-cleared images, fonts, documents and videos, with untouched masters kept separately.
 
 ## Phase 8 — SEO, Accessibility and Performance Optimization

@@ -208,7 +208,7 @@
 .resume-entry-location { display: flex; justify-content: space-between; align-items: center; gap: 10px; }
 .resume-entry-name { display: flex; align-items: center; gap: 6px; min-height: 32px; }
 .resume-entry-heading h3, .resume-tool-name { font: 600 var(--resume-body-size)/1.5 var(--font-jakarta); letter-spacing: -.03em; }
-.resume-employer-mark { width: 32px; height: 32px; flex: 0 0 32px; border-radius: 6px; background: var(--tile-fill); }
+.resume-employer-mark { width: 32px; height: 32px; flex: 0 0 32px; border-radius: 6px; background: var(--tile-fill); object-fit: cover; }
 .resume-date { margin-inline-start: auto; text-align: end; }
 .resume-page .resume-bullets { display: grid; gap: 8px; padding-inline-start: 1.4318em; list-style: disc; }
 /* Phase 7A: Firefox draws disc markers in its internal bullet font, whose metrics
@@ -221,7 +221,8 @@
 
 .resume-page .resume-stack { display: grid; gap: 20px; padding: 0; list-style: none; }
 .resume-stack a { display: flex; align-items: center; gap: 12px; min-height: 46px; }
-.resume-stack-icon { width: 46px; height: 46px; flex: 0 0 46px; border: 1px solid #ddd; border-radius: 8px; background: white; }
+.resume-stack-icon { display: grid; place-items: center; width: 46px; height: 46px; flex: 0 0 46px; border: 1px solid #ddd; border-radius: 8px; background: white; }
+.resume-stack-icon img { width: 30px; height: 30px; object-fit: contain; }
 .resume-tool-name { display: flex; align-items: center; gap: 4px; }
 /* Source: a 16px Phosphor arrow centred in an 18px slot after the tool name. */
 .resume-tool-name svg { width: 16px; height: 16px; margin-inline: 1px; color: var(--resume-muted); }
@@ -275,7 +276,6 @@
   transform-origin: left;
 }
 .resume-work-media { overflow: clip; }
-.resume-work-media::before { content: ""; display: block; height: 100%; background: var(--tile-fill); }
 .resume-copy-status:not(.sr-only) { white-space: nowrap; }
 .resume-copy-email:is(:hover, :focus-visible) > span { color: var(--color-ink); }
 .resume-page :is(.resume-profile-actions a, .resume-view-work, .resume-stack a):is(:hover, :focus-visible),
@@ -306,7 +306,7 @@
 }
 
 @media (prefers-reduced-motion: no-preference) {
-  .resume-work-content svg, .resume-work-media::before {
+  .resume-work-content svg, .resume-work-media img {
     transition: transform .45s cubic-bezier(.2,.75,.25,1);
   }
   /* Sampled open/close: settled by about 220 ms in the source captures. */
@@ -323,8 +323,8 @@
   }
   /* Sampled from the source: about .3s each way, fitted within .5% of the turn. */
   .resume-content .resume-work-content svg { transition: color .24s, transform .3s cubic-bezier(.45,0,.55,1); }
-  .resume-work-card:focus-visible .resume-work-media::before { transform: scale(1.047); }
+  .resume-work-card:focus-visible .resume-work-media img { transform: scale(1.047); }
   @media (hover: hover) and (pointer: fine) {
-    .resume-work-card:hover .resume-work-media::before { transform: scale(1.047); }
+    .resume-work-card:hover .resume-work-media img { transform: scale(1.047); }
   }
 }

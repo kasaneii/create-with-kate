@@ -12,7 +12,8 @@ test("cold entry and refresh settle, loader is finite and the pointer dot follow
   await expect(title).toHaveCSS("transform", "none");
   await expect(page.locator(".home-statement")).toHaveCSS("transform", "none");
   await expect(page.locator(".home-grain")).toHaveCSS("opacity", "0.05");
-  await expect(page.locator(".home-grain")).toHaveCSS("background-image", /data:image/);
+  // Phase 7D.3: the source grain texture (asset-051) replaces the generated noise.
+  await expect(page.locator(".home-grain")).toHaveCSS("background-image", /\/media\/textures\/hero-grain-400\.webp/);
   const dot = page.locator(".pointer-dot");
   await page.mouse.move(300, 500);
   await expect(dot).toHaveCSS("opacity", "1");

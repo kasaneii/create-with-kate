@@ -3,14 +3,7 @@
 import { useCallback, useEffect, useLayoutEffect, useRef, useState, type CSSProperties } from "react";
 import { useGSAP } from "@/lib/animation/gsap";
 import { attachField, type Point } from "./field-motion";
-
-// Field order and intrinsic heights audited on /playground. Every original is 585px wide.
-const artwork = [
-  [223, 731], [224, 439], [228, 731], [227, 878], [226, 585],
-  [225, 819], [229, 731], [230, 390], [215, 679], [214, 848],
-  [213, 819], [212, 731], [211, 350], [216, 603], [217, 745],
-  [218, 819], [219, 330], [220, 819], [221, 439], [222, 398],
-] as const;
+import { artwork, artworkSizes, type ArtworkImages } from "./playground-artwork";
 
 const gap = 64;
 type Frame = { width: number; height: number; pitch: number };
@@ -41,7 +34,7 @@ function artworkFor(column: number, row: number) {
   return artwork[Math.abs((column * 92821 + row * 12347) % artwork.length)]!;
 }
 
-function FieldTiles({ origin, frame }: { origin: Point; frame: Frame }) {
+function FieldTiles({ origin, frame, images }: { origin: Point; frame: Frame; images: ArtworkImages }) {
   const firstColumn = origin.x - 1;
   const firstRow = origin.y - 1;
   const columns = Math.ceil(frame.width / frame.pitch) + 3;
@@ -59,7 +52,10 @@ function FieldTiles({ origin, frame }: { origin: Point; frame: Frame }) {
       } as CSSProperties;
       tiles.push(
         <div className="playground-tile" key={column + "," + row} data-column={column} data-row={row} style={style}>
-          <div className="playground-artwork" data-source-asset={"asset-" + id} data-media-state="provisional" />
+          <div className="playground-artwork" data-source-asset={"asset-" + id}>
+            {/* eslint-disable-next-line @next/next/no-img-element -- pre-optimized static derivatives (D091) */}
+            <img {...images[id]} sizes={artworkSizes} alt="" loading="lazy" decoding="async" draggable={false} />
+          </div>
         </div>,
       );
     }
@@ -76,7 +72,7 @@ function FieldTiles({ origin, frame }: { origin: Point; frame: Frame }) {
   );
 }
 
-export function PlaygroundField() {
+export function PlaygroundField({ images }: { images: ArtworkImages }) {
   const field = useRef<HTMLDivElement>(null);
   const frame = useFieldFrame(field);
   const pitch = useRef(initialFrame.pitch);
@@ -116,7 +112,7 @@ export function PlaygroundField() {
         data-native-scroll
         data-panning="false"
       >
-        <FieldTiles origin={origin} frame={frame} />
+        <FieldTiles origin={origin} frame={frame} images={images} />
       </div>
     </>
   );

@@ -2,7 +2,8 @@ import type { ReactNode } from "react";
 import { Container, Layout, Section } from "@/components/layout/primitives";
 import { SiteFooter } from "@/components/layout/site-footer";
 import { SiteHeader } from "@/components/navigation/site-header";
-import { ArrowIcon, BookingLink, Label, MediaFrame, ProjectCard, ProjectFacts, SectionHeading, Tag, TextLink } from "@/components/ui/elements";
+import { BookingLink } from "@/components/ui/booking-link";
+import { ArrowIcon, Label, MediaFrame, ProjectCard, ProjectFacts, SectionHeading, Tag, TextLink } from "@/components/ui/elements";
 
 function Example({ id, title, children }: { id: string; title: string; children: ReactNode }) {
   return (

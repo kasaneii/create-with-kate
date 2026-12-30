@@ -4,25 +4,32 @@ import { ViewportBlur } from "@/components/inner-pages/viewport-blur";
 import { SiteFooter } from "@/components/layout/site-footer";
 import { SiteHeader } from "@/components/navigation/site-header";
 import { MediaFrame } from "@/components/ui/elements";
+import { SourceImage, type SourceAssetId } from "@/components/media/source-image";
 import { caseStudies, workProjects, type CaseStudyProject, type WorkProject } from "./project-data";
 import "@/app/home-contact.css";
 import "./project-listing.css";
 
 type ListingKind = "work" | "case-study";
 type Project = WorkProject | CaseStudyProject;
+const image = (asset: string) => asset as SourceAssetId;
+// Rendered widths measured on the source listings (Phase 7D.3).
+const posterSizes = "(min-width: 1728px) 50vw, (min-width: 810px) calc(100vw - 96px), calc(100vw - 56px)";
+const casePrimarySizes = "(min-width: 1728px) 55vw, (min-width: 810px) calc(100vw - 112px), calc(100vw - 56px)";
+const caseSideSizes = "(min-width: 1728px) 300px, 200px";
+
 export type ProjectPreview = Omit<WorkProject, "kind"> & { kind: ListingKind };
 
 function WorkCardBody({ project }: { project: ProjectPreview }) {
   return (
     <>
       <MediaFrame className="listing-work-media">
-        <div className="listing-work-poster" data-media-state="provisional" data-source-asset={project.poster} aria-hidden="true" />
+        <div className="listing-work-poster" aria-hidden="true"><SourceImage asset={image(project.poster)} className="source-cover" sizes={posterSizes} /></div>
         <div className="listing-work-preview" data-media-state="provisional" data-source-asset={project.preview} data-motion-target="project-preview" aria-hidden="true" />
       </MediaFrame>
       <div className="listing-work-caption">
         <div className="listing-work-meta">
           <div className="listing-card-identity">
-            <span className="listing-card-mark" data-media-state="provisional" data-source-asset={project.mark} aria-hidden="true" />
+            <SourceImage asset={image(project.mark)} className="listing-card-mark" />
             <h2 id={project.slug}><span>{project.title}</span></h2>
           </div>
           <p className="listing-work-industry">{project.industry}</p>
@@ -45,7 +52,7 @@ function CaseStudyCardBody({ project }: { project: CaseStudyProject }) {
     <>
       <div className="listing-case-copy">
         <div className="listing-card-identity">
-          <span className="listing-card-mark" data-media-state="provisional" data-source-asset={project.mark} aria-hidden="true" />
+          <SourceImage asset={image(project.mark)} className="listing-card-mark" />
           <h2 id={project.slug}>{project.title}</h2>
         </div>
         <p className="listing-case-description">{project.description}</p>
@@ -54,12 +61,12 @@ function CaseStudyCardBody({ project }: { project: CaseStudyProject }) {
           <div><dt>Project Type</dt><dd>{project.projectType}</dd></div>
         </dl>
       </div>
-      <div className="listing-case-media" data-motion-target="case-study-media" data-media-state="provisional" aria-hidden="true">
-        <div className="listing-case-secondary"><div data-source-asset={project.preview} /></div>
+      <div className="listing-case-media" data-motion-target="case-study-media" aria-hidden="true">
+        <div className="listing-case-secondary"><div data-source-asset={project.preview} data-media-state="provisional" /></div>
         <MediaFrame className="listing-case-primary">
-          <div className="listing-case-artwork" data-source-asset={project.primary} />
+          <div className="listing-case-artwork"><SourceImage asset={image(project.primary)} className="source-cover" sizes={casePrimarySizes} /></div>
         </MediaFrame>
-        <div className="listing-case-side" data-source-asset={project.side} />
+        <div className="listing-case-side" data-side-asset={project.side}><SourceImage asset={image(project.side)} className="source-cover" sizes={caseSideSizes} /></div>
       </div>
     </>
   );

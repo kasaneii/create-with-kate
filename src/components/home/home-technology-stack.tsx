@@ -1,3 +1,4 @@
+import { SourceImage } from "@/components/media/source-image";
 import { SectionHeading } from "@/components/ui/elements";
 import { technologyLinks } from "./home-content-data";
 
@@ -5,9 +6,13 @@ const mainTools = technologyLinks.slice(0, 4);
 const supportingTools = technologyLinks.slice(4);
 
 function ToolLinks({ tools }: { tools: readonly (typeof technologyLinks)[number][] }) {
-  return tools.map(({ name, href, asset }) => (
+  // Source: on hover the tile turns blue and its logo swaps at once to a light variant.
+  return tools.map(({ name, href, asset, hoverAsset }) => (
     <a key={name} className="home-tool-link" href={href} aria-label={name}>
-      <span className="home-tool-mark" data-media-state="provisional" data-source-asset={asset} aria-hidden="true">{name}</span>
+      <span className="home-tool-mark" aria-hidden="true">
+        <SourceImage asset={asset} className="home-tool-logo" />
+        <SourceImage asset={hoverAsset} className="home-tool-logo home-tool-logo-hover" />
+      </span>
     </a>
   ));
 }

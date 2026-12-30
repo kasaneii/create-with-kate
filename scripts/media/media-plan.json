@@ -1,0 +1,2539 @@
+{
+  "notes": "Phase 7D.3 (D091). One entry per placed asset. widths are candidate srcset widths below maxWidth; maxWidth is about twice the largest width measured on the original site (capped at the master). See docs/migration/PHASE-7D3-REPORT.md.",
+  "assets": [
+    {
+      "asset": "asset-001",
+      "group": "site",
+      "name": "favicon",
+      "mode": "copy",
+      "target": "src/app/icon.png",
+      "placement": "Favicon on all routes (source: same PNG for light and dark schemes)"
+    },
+    {
+      "asset": "asset-053",
+      "group": "social",
+      "name": "home",
+      "mode": "jpeg",
+      "placement": "Open Graph and Twitter image: homepage and the eleven Work detail pages (the source detail pages use asset-002, a palette-quantized copy of this upload)"
+    },
+    {
+      "asset": "asset-253",
+      "group": "social",
+      "name": "work",
+      "mode": "jpeg",
+      "placement": "Open Graph and Twitter image: /work"
+    },
+    {
+      "asset": "asset-208",
+      "group": "social",
+      "name": "case-study",
+      "mode": "jpeg",
+      "placement": "Open Graph and Twitter image: /case-study"
+    },
+    {
+      "asset": "asset-189",
+      "group": "social",
+      "name": "case-study-molly",
+      "mode": "jpeg",
+      "placement": "Open Graph and Twitter image: /case-study/molly"
+    },
+    {
+      "asset": "asset-196",
+      "group": "social",
+      "name": "case-study-oh-japan",
+      "mode": "jpeg",
+      "placement": "Open Graph and Twitter image: /case-study/oh-japan"
+    },
+    {
+      "asset": "asset-201",
+      "group": "social",
+      "name": "case-study-upcountry",
+      "mode": "jpeg",
+      "placement": "Open Graph and Twitter image: /case-study/upcountry-manpower-agency"
+    },
+    {
+      "asset": "asset-210",
+      "group": "social",
+      "name": "contact",
+      "mode": "jpeg",
+      "placement": "Open Graph and Twitter image: /contact"
+    },
+    {
+      "asset": "asset-231",
+      "group": "social",
+      "name": "playground",
+      "mode": "jpeg",
+      "placement": "Open Graph and Twitter image: /playground"
+    },
+    {
+      "asset": "asset-245",
+      "group": "social",
+      "name": "resume",
+      "mode": "jpeg",
+      "placement": "Open Graph and Twitter image: /resume"
+    },
+    {
+      "asset": "asset-211",
+      "group": "playground",
+      "name": "art-211",
+      "maxWidth": 585,
+      "widths": [
+        320
+      ],
+      "placement": "Playground field artwork (largest source render 400px)"
+    },
+    {
+      "asset": "asset-212",
+      "group": "playground",
+      "name": "art-212",
+      "maxWidth": 585,
+      "widths": [
+        320
+      ],
+      "placement": "Playground field artwork (largest source render 320.1px)"
+    },
+    {
+      "asset": "asset-213",
+      "group": "playground",
+      "name": "art-213",
+      "maxWidth": 572,
+      "widths": [
+        320
+      ],
+      "placement": "Playground field artwork (largest source render 285.7px)"
+    },
+    {
+      "asset": "asset-214",
+      "group": "playground",
+      "name": "art-214",
+      "maxWidth": 552,
+      "widths": [
+        320
+      ],
+      "placement": "Playground field artwork (largest source render 275.9px)"
+    },
+    {
+      "asset": "asset-215",
+      "group": "playground",
+      "name": "art-215",
+      "maxWidth": 585,
+      "widths": [
+        320
+      ],
+      "placement": "Playground field artwork (largest source render 344.6px)"
+    },
+    {
+      "asset": "asset-216",
+      "group": "playground",
+      "name": "art-216",
+      "maxWidth": 585,
+      "widths": [
+        320
+      ],
+      "placement": "Playground field artwork (largest source render 388px)"
+    },
+    {
+      "asset": "asset-217",
+      "group": "playground",
+      "name": "art-217",
+      "maxWidth": 585,
+      "widths": [
+        320
+      ],
+      "placement": "Playground field artwork (largest source render 314.1px)"
+    },
+    {
+      "asset": "asset-218",
+      "group": "playground",
+      "name": "art-218",
+      "maxWidth": 572,
+      "widths": [
+        320
+      ],
+      "placement": "Playground field artwork (largest source render 285.7px)"
+    },
+    {
+      "asset": "asset-219",
+      "group": "playground",
+      "name": "art-219",
+      "maxWidth": 585,
+      "widths": [
+        320
+      ],
+      "placement": "Playground field artwork (largest source render 400px)"
+    },
+    {
+      "asset": "asset-220",
+      "group": "playground",
+      "name": "art-220",
+      "maxWidth": 572,
+      "widths": [
+        320
+      ],
+      "placement": "Playground field artwork (largest source render 285.7px)"
+    },
+    {
+      "asset": "asset-221",
+      "group": "playground",
+      "name": "art-221",
+      "maxWidth": 585,
+      "widths": [
+        320
+      ],
+      "placement": "Playground field artwork (largest source render 400px)"
+    },
+    {
+      "asset": "asset-222",
+      "group": "playground",
+      "name": "art-222",
+      "maxWidth": 585,
+      "widths": [
+        320
+      ],
+      "placement": "Playground field artwork (largest source render 400px)"
+    },
+    {
+      "asset": "asset-223",
+      "group": "playground",
+      "name": "art-223",
+      "maxWidth": 585,
+      "widths": [
+        320
+      ],
+      "placement": "Playground field artwork (largest source render 320.1px)"
+    },
+    {
+      "asset": "asset-224",
+      "group": "playground",
+      "name": "art-224",
+      "maxWidth": 585,
+      "widths": [
+        320
+      ],
+      "placement": "Playground field artwork (largest source render 400px)"
+    },
+    {
+      "asset": "asset-225",
+      "group": "playground",
+      "name": "art-225",
+      "maxWidth": 572,
+      "widths": [
+        320
+      ],
+      "placement": "Playground field artwork (largest source render 285.7px)"
+    },
+    {
+      "asset": "asset-226",
+      "group": "playground",
+      "name": "art-226",
+      "maxWidth": 585,
+      "widths": [
+        320
+      ],
+      "placement": "Playground field artwork (largest source render 400px)"
+    },
+    {
+      "asset": "asset-227",
+      "group": "playground",
+      "name": "art-227",
+      "maxWidth": 533,
+      "widths": [
+        320
+      ],
+      "placement": "Playground field artwork (largest source render 266.5px)"
+    },
+    {
+      "asset": "asset-228",
+      "group": "playground",
+      "name": "art-228",
+      "maxWidth": 585,
+      "widths": [
+        320
+      ],
+      "placement": "Playground field artwork (largest source render 320.1px)"
+    },
+    {
+      "asset": "asset-229",
+      "group": "playground",
+      "name": "art-229",
+      "maxWidth": 585,
+      "widths": [
+        320
+      ],
+      "placement": "Playground field artwork (largest source render 320.1px)"
+    },
+    {
+      "asset": "asset-230",
+      "group": "playground",
+      "name": "art-230",
+      "maxWidth": 585,
+      "widths": [
+        320
+      ],
+      "placement": "Playground field artwork (largest source render 400px)"
+    },
+    {
+      "asset": "asset-051",
+      "group": "textures",
+      "name": "hero-grain",
+      "maxWidth": 400,
+      "widths": [],
+      "lossless": true,
+      "placement": "Hero grain, tiled at 200px, opacity .05 (largest source render 200px)"
+    },
+    {
+      "asset": "asset-050",
+      "group": "textures",
+      "name": "noise",
+      "maxWidth": 256,
+      "widths": [],
+      "lossless": true,
+      "placement": "Services panel and end-of-page loader noise, 256px tiles, opacity .09 in a .3 layer (largest source render 256px)"
+    },
+    {
+      "asset": "asset-012",
+      "group": "home",
+      "name": "service-012",
+      "maxWidth": 1242,
+      "widths": [
+        320,
+        640,
+        960
+      ],
+      "placement": "Homepage Services artwork (largest source render 621px)"
+    },
+    {
+      "asset": "asset-013",
+      "group": "home",
+      "name": "service-013",
+      "maxWidth": 1242,
+      "widths": [
+        320,
+        640,
+        960
+      ],
+      "placement": "Homepage Services artwork (largest source render 621px)"
+    },
+    {
+      "asset": "asset-014",
+      "group": "home",
+      "name": "service-014",
+      "maxWidth": 1242,
+      "widths": [
+        320,
+        640,
+        960
+      ],
+      "placement": "Homepage Services artwork (largest source render 621px)"
+    },
+    {
+      "asset": "asset-062",
+      "group": "home",
+      "name": "ticker-062",
+      "maxWidth": 1400,
+      "widths": [
+        320,
+        640,
+        960
+      ],
+      "placement": "Homepage Recent works ticker (>=1728px) (largest source render 700px)"
+    },
+    {
+      "asset": "asset-064",
+      "group": "home",
+      "name": "ticker-064",
+      "maxWidth": 1400,
+      "widths": [
+        320,
+        640,
+        960
+      ],
+      "placement": "Homepage Recent works ticker (>=1728px) (largest source render 700px)"
+    },
+    {
+      "asset": "asset-066",
+      "group": "home",
+      "name": "ticker-066",
+      "maxWidth": 1000,
+      "widths": [
+        320,
+        640
+      ],
+      "placement": "Homepage Recent works ticker (>=1728px) (largest source render 700px)"
+    },
+    {
+      "asset": "asset-068",
+      "group": "home",
+      "name": "ticker-068",
+      "maxWidth": 1400,
+      "widths": [
+        320,
+        640,
+        960
+      ],
+      "placement": "Homepage Recent works ticker (>=1728px) (largest source render 700px)"
+    },
+    {
+      "asset": "asset-078",
+      "group": "home",
+      "name": "ticker-078",
+      "maxWidth": 1400,
+      "widths": [
+        320,
+        640,
+        960
+      ],
+      "placement": "Homepage Recent works ticker (>=1728px) (largest source render 700px)"
+    },
+    {
+      "asset": "asset-079",
+      "group": "home",
+      "name": "ticker-079",
+      "maxWidth": 1000,
+      "widths": [
+        320,
+        640
+      ],
+      "placement": "Homepage Recent works ticker (>=1728px) (largest source render 700px)"
+    },
+    {
+      "asset": "asset-004",
+      "group": "projects",
+      "name": "poster-004",
+      "maxWidth": 2060,
+      "widths": [
+        320,
+        640,
+        960,
+        1280
+      ],
+      "placement": "Recent works poster (homepage) and /work listing poster (largest source render 1029.6px)"
+    },
+    {
+      "asset": "asset-006",
+      "group": "projects",
+      "name": "poster-006",
+      "maxWidth": 2060,
+      "widths": [
+        320,
+        640,
+        960,
+        1280
+      ],
+      "placement": "Recent works poster (homepage) and /work listing poster (largest source render 1029.6px)"
+    },
+    {
+      "asset": "asset-008",
+      "group": "projects",
+      "name": "poster-008",
+      "maxWidth": 2060,
+      "widths": [
+        320,
+        640,
+        960,
+        1280
+      ],
+      "placement": "Recent works poster (homepage) and /work listing poster (largest source render 1029.6px)"
+    },
+    {
+      "asset": "asset-010",
+      "group": "projects",
+      "name": "poster-010",
+      "maxWidth": 2060,
+      "widths": [
+        320,
+        640,
+        960,
+        1280
+      ],
+      "placement": "Recent works poster (homepage) and /work listing poster (largest source render 1029.6px)"
+    },
+    {
+      "asset": "asset-067",
+      "group": "projects",
+      "name": "poster-067",
+      "maxWidth": 1945,
+      "widths": [
+        320,
+        640,
+        960,
+        1280
+      ],
+      "placement": "Recent works ticker (homepage) and /work listing poster (largest source render 972.4px)"
+    },
+    {
+      "asset": "asset-069",
+      "group": "projects",
+      "name": "poster-069",
+      "maxWidth": 1945,
+      "widths": [
+        320,
+        640,
+        960,
+        1280
+      ],
+      "placement": "Recent works ticker (homepage) and /work listing poster (largest source render 972.4px)"
+    },
+    {
+      "asset": "asset-005",
+      "group": "projects",
+      "name": "mark-005",
+      "maxWidth": 100,
+      "widths": [],
+      "lossless": true,
+      "placement": "Project mark: homepage Recent works and /work listing (largest source render 36px)"
+    },
+    {
+      "asset": "asset-007",
+      "group": "projects",
+      "name": "mark-007",
+      "maxWidth": 100,
+      "widths": [],
+      "lossless": true,
+      "placement": "Project mark: homepage Recent works and /work listing (largest source render 36px)"
+    },
+    {
+      "asset": "asset-009",
+      "group": "projects",
+      "name": "mark-009",
+      "maxWidth": 100,
+      "widths": [],
+      "lossless": true,
+      "placement": "Project mark: homepage Recent works and /work listing (largest source render 36px)"
+    },
+    {
+      "asset": "asset-011",
+      "group": "projects",
+      "name": "mark-011",
+      "maxWidth": 100,
+      "widths": [],
+      "lossless": true,
+      "placement": "Project mark: homepage Recent works and /work listing (largest source render 36px)"
+    },
+    {
+      "asset": "asset-035",
+      "group": "contact",
+      "name": "person-035",
+      "maxWidth": 380,
+      "widths": [
+        320
+      ],
+      "quality": 80,
+      "placement": "Contact CTA ticker portrait (homepage, listings) (largest source render 190px)"
+    },
+    {
+      "asset": "asset-036",
+      "group": "contact",
+      "name": "person-036",
+      "maxWidth": 380,
+      "widths": [
+        320
+      ],
+      "quality": 80,
+      "placement": "Contact CTA ticker portrait (homepage, listings) (largest source render 190px)"
+    },
+    {
+      "asset": "asset-037",
+      "group": "contact",
+      "name": "person-037",
+      "maxWidth": 264,
+      "widths": [],
+      "quality": 80,
+      "placement": "Contact CTA ticker portrait (homepage, listings) (largest source render 132px)"
+    },
+    {
+      "asset": "asset-038",
+      "group": "contact",
+      "name": "person-038",
+      "maxWidth": 308,
+      "widths": [],
+      "quality": 80,
+      "placement": "Contact CTA ticker portrait (homepage, listings) (largest source render 154px)"
+    },
+    {
+      "asset": "asset-039",
+      "group": "contact",
+      "name": "person-039",
+      "maxWidth": 300,
+      "widths": [],
+      "quality": 80,
+      "placement": "Contact CTA ticker portrait (homepage, listings) (largest source render 150px)"
+    },
+    {
+      "asset": "asset-040",
+      "group": "contact",
+      "name": "person-040",
+      "maxWidth": 330,
+      "widths": [],
+      "quality": 80,
+      "placement": "Contact CTA ticker portrait (homepage, listings) (largest source render 165px)"
+    },
+    {
+      "asset": "asset-041",
+      "group": "contact",
+      "name": "person-041",
+      "maxWidth": 308,
+      "widths": [],
+      "quality": 80,
+      "placement": "Contact CTA ticker portrait (homepage, listings) (largest source render 154px)"
+    },
+    {
+      "asset": "asset-042",
+      "group": "contact",
+      "name": "person-042",
+      "maxWidth": 264,
+      "widths": [],
+      "quality": 80,
+      "placement": "Contact CTA ticker portrait (homepage, listings) (largest source render 132px)"
+    },
+    {
+      "asset": "asset-043",
+      "group": "contact",
+      "name": "person-043",
+      "maxWidth": 380,
+      "widths": [
+        320
+      ],
+      "quality": 80,
+      "placement": "Contact CTA ticker portrait (homepage, listings) (largest source render 190px)"
+    },
+    {
+      "asset": "asset-044",
+      "group": "footer",
+      "name": "briefcase",
+      "mode": "svg",
+      "placement": "Footer tile icon, 24px (all routes with the shared footer)"
+    },
+    {
+      "asset": "asset-045",
+      "group": "footer",
+      "name": "book",
+      "mode": "svg",
+      "placement": "Footer tile icon, 24px (all routes with the shared footer)"
+    },
+    {
+      "asset": "asset-046",
+      "group": "footer",
+      "name": "dribbble",
+      "mode": "svg",
+      "placement": "Footer tile icon, 24px (all routes with the shared footer)"
+    },
+    {
+      "asset": "asset-047",
+      "group": "footer",
+      "name": "github",
+      "mode": "svg",
+      "placement": "Footer tile icon, 24px (all routes with the shared footer)"
+    },
+    {
+      "asset": "asset-048",
+      "group": "footer",
+      "name": "linkedin",
+      "mode": "svg",
+      "placement": "Footer tile icon, 24px (all routes with the shared footer)"
+    },
+    {
+      "asset": "asset-049",
+      "group": "footer",
+      "name": "arrow-up",
+      "mode": "svg",
+      "placement": "Footer tile icon, 24px (all routes with the shared footer)"
+    },
+    {
+      "asset": "asset-7d-08",
+      "group": "audio",
+      "name": "see-all-works-hover",
+      "mode": "copy",
+      "target": "public/media/audio/see-all-works-hover.wav",
+      "placement": "Homepage Recent works 'See all works' hover sound (>=1728px, mouse pointer, volume .5, preload none)"
+    },
+    {
+      "asset": "asset-056",
+      "group": "projects",
+      "name": "poster-056",
+      "maxWidth": 1945,
+      "widths": [
+        320,
+        640,
+        960,
+        1280
+      ],
+      "placement": "Work listing poster, cover (largest source render 972.4px)"
+    },
+    {
+      "asset": "asset-246",
+      "group": "projects",
+      "name": "poster-246",
+      "maxWidth": 1945,
+      "widths": [
+        320,
+        640,
+        960,
+        1280
+      ],
+      "placement": "Work listing poster, cover (largest source render 972.4px)"
+    },
+    {
+      "asset": "asset-054",
+      "group": "projects",
+      "name": "poster-054",
+      "maxWidth": 1945,
+      "widths": [
+        320,
+        640,
+        960,
+        1280
+      ],
+      "placement": "Work listing poster, cover (largest source render 972.4px)"
+    },
+    {
+      "asset": "asset-055",
+      "group": "projects",
+      "name": "poster-055",
+      "maxWidth": 1945,
+      "widths": [
+        320,
+        640,
+        960,
+        1280
+      ],
+      "placement": "Work listing poster, cover (largest source render 972.4px)"
+    },
+    {
+      "asset": "asset-057",
+      "group": "projects",
+      "name": "poster-057",
+      "maxWidth": 1945,
+      "widths": [
+        320,
+        640,
+        960,
+        1280
+      ],
+      "placement": "Work listing poster, cover (largest source render 972.4px)"
+    },
+    {
+      "asset": "asset-092",
+      "group": "projects",
+      "name": "mark-092",
+      "maxWidth": 96,
+      "widths": [],
+      "lossless": true,
+      "placement": "Work listing project mark, cover, radius 6 (largest source render 32px)"
+    },
+    {
+      "asset": "asset-247",
+      "group": "projects",
+      "name": "mark-247",
+      "maxWidth": 96,
+      "widths": [],
+      "lossless": true,
+      "placement": "Work listing project mark, cover, radius 6 (largest source render 32px)"
+    },
+    {
+      "asset": "asset-248",
+      "group": "projects",
+      "name": "mark-248",
+      "maxWidth": 96,
+      "widths": [],
+      "lossless": true,
+      "placement": "Work listing project mark, cover, radius 6 (largest source render 32px)"
+    },
+    {
+      "asset": "asset-249",
+      "group": "projects",
+      "name": "mark-249",
+      "maxWidth": 96,
+      "widths": [],
+      "lossless": true,
+      "placement": "Work listing project mark, cover, radius 6 (largest source render 32px)"
+    },
+    {
+      "asset": "asset-250",
+      "group": "projects",
+      "name": "mark-250",
+      "maxWidth": 96,
+      "widths": [],
+      "lossless": true,
+      "placement": "Work listing project mark, cover, radius 6 (largest source render 32px)"
+    },
+    {
+      "asset": "asset-251",
+      "group": "projects",
+      "name": "mark-251",
+      "maxWidth": 96,
+      "widths": [],
+      "lossless": true,
+      "placement": "Work listing project mark, cover, radius 6 (largest source render 32px)"
+    },
+    {
+      "asset": "asset-252",
+      "group": "projects",
+      "name": "mark-252",
+      "maxWidth": 96,
+      "widths": [],
+      "lossless": true,
+      "placement": "Work listing project mark, cover, radius 6 (largest source render 32px)"
+    },
+    {
+      "asset": "asset-186",
+      "group": "projects",
+      "name": "mark-186",
+      "maxWidth": 140,
+      "widths": [],
+      "lossless": true,
+      "placement": "Case-study listing mark, cover, radius 6 (largest source render 64px)"
+    },
+    {
+      "asset": "asset-195",
+      "group": "projects",
+      "name": "mark-195",
+      "maxWidth": 192,
+      "widths": [],
+      "lossless": true,
+      "placement": "Case-study listing mark, cover, radius 6 (largest source render 64px)"
+    },
+    {
+      "asset": "asset-188",
+      "group": "projects",
+      "name": "mark-188",
+      "maxWidth": 108,
+      "widths": [],
+      "lossless": true,
+      "placement": "Case-study listing mark, cover, radius 6 (largest source render 64px)"
+    },
+    {
+      "asset": "asset-202",
+      "group": "case-study",
+      "name": "case-202",
+      "maxWidth": 1569,
+      "widths": [
+        320,
+        640,
+        960,
+        1280
+      ],
+      "placement": "Case-study listing primary artwork, cover (largest source render 1045px)"
+    },
+    {
+      "asset": "asset-204",
+      "group": "case-study",
+      "name": "case-204",
+      "maxWidth": 1567,
+      "widths": [
+        320,
+        640,
+        960,
+        1280
+      ],
+      "placement": "Case-study listing primary artwork, cover (largest source render 1045px)"
+    },
+    {
+      "asset": "asset-206",
+      "group": "case-study",
+      "name": "case-206",
+      "maxWidth": 1566,
+      "widths": [
+        320,
+        640,
+        960,
+        1280
+      ],
+      "placement": "Case-study listing primary artwork, cover (largest source render 1045px)"
+    },
+    {
+      "asset": "asset-203",
+      "group": "case-study",
+      "name": "case-203",
+      "maxWidth": 600,
+      "widths": [
+        320
+      ],
+      "placement": "Case-study listing side artwork, cover, radius 8 (largest source render 300px)"
+    },
+    {
+      "asset": "asset-205",
+      "group": "case-study",
+      "name": "case-205",
+      "maxWidth": 600,
+      "widths": [
+        320
+      ],
+      "placement": "Case-study listing side artwork, cover, radius 8 (largest source render 300px)"
+    },
+    {
+      "asset": "asset-207",
+      "group": "case-study",
+      "name": "case-207",
+      "maxWidth": 600,
+      "widths": [
+        320
+      ],
+      "placement": "Case-study listing side artwork, cover, radius 8 (largest source render 300px)"
+    },
+    {
+      "asset": "asset-232",
+      "group": "resume",
+      "name": "work-232",
+      "maxWidth": 680,
+      "widths": [
+        320
+      ],
+      "placement": "Resume work card media, cover, radius 8 8 0 0 (largest source render 340px)"
+    },
+    {
+      "asset": "asset-233",
+      "group": "resume",
+      "name": "work-233",
+      "maxWidth": 680,
+      "widths": [
+        320
+      ],
+      "placement": "Resume work card media, cover, radius 8 8 0 0 (largest source render 340px)"
+    },
+    {
+      "asset": "asset-234",
+      "group": "resume",
+      "name": "work-234",
+      "maxWidth": 680,
+      "widths": [
+        320
+      ],
+      "placement": "Resume work card media, cover, radius 8 8 0 0 (largest source render 340px)"
+    },
+    {
+      "asset": "asset-235",
+      "group": "resume",
+      "name": "work-235",
+      "maxWidth": 680,
+      "widths": [
+        320
+      ],
+      "placement": "Resume work card media, cover, radius 8 8 0 0 (largest source render 340px)"
+    },
+    {
+      "asset": "asset-026",
+      "group": "people",
+      "name": "avatar-026",
+      "maxWidth": 100,
+      "widths": [],
+      "quality": 88,
+      "placement": "Testimonial avatar, cover, radius 5 (largest source render 50px)"
+    },
+    {
+      "asset": "asset-028",
+      "group": "people",
+      "name": "avatar-028",
+      "maxWidth": 100,
+      "widths": [],
+      "quality": 88,
+      "placement": "Testimonial avatar, cover, radius 5 (largest source render 50px)"
+    },
+    {
+      "asset": "asset-029",
+      "group": "people",
+      "name": "avatar-029",
+      "maxWidth": 150,
+      "widths": [],
+      "quality": 88,
+      "placement": "Testimonial avatar, cover, radius 5 (largest source render 50px)"
+    },
+    {
+      "asset": "asset-030",
+      "group": "people",
+      "name": "avatar-030",
+      "maxWidth": 100,
+      "widths": [],
+      "quality": 88,
+      "placement": "Testimonial avatar, cover, radius 5 (largest source render 50px)"
+    },
+    {
+      "asset": "asset-031",
+      "group": "people",
+      "name": "avatar-031",
+      "maxWidth": 150,
+      "widths": [],
+      "quality": 88,
+      "placement": "Testimonial avatar, cover, radius 5 (largest source render 50px)"
+    },
+    {
+      "asset": "asset-032",
+      "group": "people",
+      "name": "avatar-032",
+      "maxWidth": 150,
+      "widths": [],
+      "quality": 88,
+      "placement": "Testimonial avatar, cover, radius 5 (largest source render 50px)"
+    },
+    {
+      "asset": "asset-027",
+      "group": "people",
+      "name": "testimonial-mark",
+      "maxWidth": 195,
+      "widths": [],
+      "lossless": true,
+      "placement": "Testimonial company mark, contain (largest source render 65px)"
+    },
+    {
+      "asset": "asset-058",
+      "group": "people",
+      "name": "history-058",
+      "maxWidth": 610,
+      "widths": [
+        320
+      ],
+      "placement": "Work history note photo, cover, radius 10 (largest source render 305px)"
+    },
+    {
+      "asset": "asset-059",
+      "group": "people",
+      "name": "history-059",
+      "maxWidth": 610,
+      "widths": [
+        320
+      ],
+      "placement": "Work history note photo, cover, radius 10 (largest source render 305px)"
+    },
+    {
+      "asset": "asset-060",
+      "group": "people",
+      "name": "history-060",
+      "maxWidth": 610,
+      "widths": [
+        320
+      ],
+      "placement": "Work history note photo, cover, radius 10 (largest source render 305px)"
+    },
+    {
+      "asset": "asset-061",
+      "group": "people",
+      "name": "history-061",
+      "maxWidth": 610,
+      "widths": [
+        320
+      ],
+      "placement": "Work history note photo, cover, radius 10 (largest source render 305px)"
+    },
+    {
+      "asset": "asset-236",
+      "group": "resume",
+      "name": "employer-236",
+      "maxWidth": 96,
+      "widths": [],
+      "lossless": true,
+      "placement": "Resume employer mark, cover, radius 6 (largest source render 32px)"
+    },
+    {
+      "asset": "asset-237",
+      "group": "resume",
+      "name": "employer-237",
+      "maxWidth": 96,
+      "widths": [],
+      "lossless": true,
+      "placement": "Resume employer mark, cover, radius 6 (largest source render 32px)"
+    },
+    {
+      "asset": "asset-238",
+      "group": "resume",
+      "name": "employer-238",
+      "maxWidth": 96,
+      "widths": [],
+      "lossless": true,
+      "placement": "Resume employer mark, cover, radius 6 (largest source render 32px)"
+    },
+    {
+      "asset": "asset-239",
+      "group": "resume",
+      "name": "employer-239",
+      "maxWidth": 96,
+      "widths": [],
+      "lossless": true,
+      "placement": "Resume employer mark, cover, radius 6 (largest source render 32px)"
+    },
+    {
+      "asset": "asset-240",
+      "group": "resume",
+      "name": "employer-240",
+      "maxWidth": 96,
+      "widths": [],
+      "lossless": true,
+      "placement": "Resume employer mark, cover, radius 6 (largest source render 32px)"
+    },
+    {
+      "asset": "asset-242",
+      "group": "tools",
+      "name": "tool-242",
+      "maxWidth": 90,
+      "widths": [],
+      "lossless": true,
+      "placement": "Tool icon, contain (largest source render 30px)"
+    },
+    {
+      "asset": "asset-243",
+      "group": "tools",
+      "name": "tool-243",
+      "maxWidth": 90,
+      "widths": [],
+      "lossless": true,
+      "placement": "Tool icon, contain (largest source render 30px)"
+    },
+    {
+      "asset": "asset-244",
+      "group": "tools",
+      "name": "tool-244",
+      "maxWidth": 90,
+      "widths": [],
+      "lossless": true,
+      "placement": "Tool icon, contain (largest source render 30px)"
+    },
+    {
+      "asset": "asset-114",
+      "group": "tools",
+      "name": "tool-114",
+      "maxWidth": 108,
+      "widths": [],
+      "lossless": true,
+      "placement": "Tool icon, contain (largest source render 36px)"
+    },
+    {
+      "asset": "asset-123",
+      "group": "tools",
+      "name": "tool-123",
+      "maxWidth": 108,
+      "widths": [],
+      "lossless": true,
+      "placement": "Tool icon, contain (largest source render 36px)"
+    },
+    {
+      "asset": "asset-096",
+      "group": "tools",
+      "name": "tool-096",
+      "maxWidth": 108,
+      "widths": [],
+      "lossless": true,
+      "placement": "Tool icon, contain (largest source render 36px)"
+    },
+    {
+      "asset": "asset-148",
+      "group": "tools",
+      "name": "tool-148",
+      "maxWidth": 108,
+      "widths": [],
+      "lossless": true,
+      "placement": "Tool icon, contain (largest source render 36px)"
+    },
+    {
+      "asset": "asset-157",
+      "group": "tools",
+      "name": "tool-157",
+      "maxWidth": 108,
+      "widths": [],
+      "lossless": true,
+      "placement": "Tool icon, contain (largest source render 36px)"
+    },
+    {
+      "asset": "asset-015",
+      "group": "tools",
+      "name": "tool-015",
+      "maxWidth": 96,
+      "widths": [],
+      "lossless": true,
+      "placement": "Homepage technology stack mark, contain (largest source render 96px)"
+    },
+    {
+      "asset": "asset-016",
+      "group": "tools",
+      "name": "tool-016",
+      "maxWidth": 96,
+      "widths": [],
+      "lossless": true,
+      "placement": "Homepage technology stack mark, contain (largest source render 96px)"
+    },
+    {
+      "asset": "asset-017",
+      "group": "tools",
+      "name": "tool-017",
+      "maxWidth": 96,
+      "widths": [],
+      "lossless": true,
+      "placement": "Homepage technology stack mark, contain (largest source render 96px)"
+    },
+    {
+      "asset": "asset-018",
+      "group": "tools",
+      "name": "tool-018",
+      "maxWidth": 96,
+      "widths": [],
+      "lossless": true,
+      "placement": "Homepage technology stack mark, contain (largest source render 96px)"
+    },
+    {
+      "asset": "asset-019",
+      "group": "tools",
+      "name": "tool-019",
+      "maxWidth": 96,
+      "widths": [],
+      "lossless": true,
+      "placement": "Homepage technology stack mark, contain (largest source render 96px)"
+    },
+    {
+      "asset": "asset-020",
+      "group": "tools",
+      "name": "tool-020",
+      "maxWidth": 96,
+      "widths": [],
+      "lossless": true,
+      "placement": "Homepage technology stack mark, contain (largest source render 96px)"
+    },
+    {
+      "asset": "asset-021",
+      "group": "tools",
+      "name": "tool-021",
+      "maxWidth": 96,
+      "widths": [],
+      "lossless": true,
+      "placement": "Homepage technology stack mark, contain (largest source render 96px)"
+    },
+    {
+      "asset": "asset-022",
+      "group": "tools",
+      "name": "tool-022",
+      "maxWidth": 96,
+      "widths": [],
+      "lossless": true,
+      "placement": "Homepage technology stack mark, contain (largest source render 96px)"
+    },
+    {
+      "asset": "asset-023",
+      "group": "tools",
+      "name": "tool-023",
+      "maxWidth": 96,
+      "widths": [],
+      "lossless": true,
+      "placement": "Homepage technology stack mark, contain (largest source render 96px)"
+    },
+    {
+      "asset": "asset-024",
+      "group": "tools",
+      "name": "tool-024",
+      "maxWidth": 96,
+      "widths": [],
+      "lossless": true,
+      "placement": "Homepage technology stack mark, contain (largest source render 96px)"
+    },
+    {
+      "asset": "asset-241",
+      "group": "tools",
+      "name": "tool-241",
+      "mode": "svg",
+      "placement": "Resume stack icon, contain (SVG)"
+    },
+    {
+      "asset": "asset-7d-01",
+      "group": "tools",
+      "name": "tool-hover-01",
+      "maxWidth": 96,
+      "widths": [],
+      "lossless": true,
+      "placement": "Homepage technology stack hover logo, contain (largest source render 96px)"
+    },
+    {
+      "asset": "asset-7d-02",
+      "group": "tools",
+      "name": "tool-hover-02",
+      "maxWidth": 96,
+      "widths": [],
+      "lossless": true,
+      "placement": "Homepage technology stack hover logo, contain (largest source render 96px)"
+    },
+    {
+      "asset": "asset-7d-03",
+      "group": "tools",
+      "name": "tool-hover-03",
+      "maxWidth": 96,
+      "widths": [],
+      "lossless": true,
+      "placement": "Homepage technology stack hover logo, contain (largest source render 96px)"
+    },
+    {
+      "asset": "asset-7d-04",
+      "group": "tools",
+      "name": "tool-hover-04",
+      "maxWidth": 96,
+      "widths": [],
+      "lossless": true,
+      "placement": "Homepage technology stack hover logo, contain (largest source render 96px)"
+    },
+    {
+      "asset": "asset-7d-05",
+      "group": "tools",
+      "name": "tool-hover-05",
+      "maxWidth": 96,
+      "widths": [],
+      "lossless": true,
+      "placement": "Homepage technology stack hover logo, contain (largest source render 96px)"
+    },
+    {
+      "asset": "asset-7d-06",
+      "group": "tools",
+      "name": "tool-hover-06",
+      "maxWidth": 96,
+      "widths": [],
+      "lossless": true,
+      "placement": "Homepage technology stack hover logo, contain (largest source render 96px)"
+    },
+    {
+      "asset": "asset-7d-07",
+      "group": "tools",
+      "name": "tool-hover-07",
+      "maxWidth": 96,
+      "widths": [],
+      "lossless": true,
+      "placement": "Homepage technology stack hover logo, contain (largest source render 96px)"
+    },
+    {
+      "asset": "asset-7d-10",
+      "group": "tools",
+      "name": "tool-hover-10",
+      "maxWidth": 96,
+      "widths": [],
+      "lossless": true,
+      "placement": "Homepage technology stack hover logo, contain (largest source render 96px)"
+    },
+    {
+      "asset": "asset-7d-11",
+      "group": "tools",
+      "name": "tool-hover-11",
+      "maxWidth": 96,
+      "widths": [],
+      "lossless": true,
+      "placement": "Homepage technology stack hover logo, contain (largest source render 96px)"
+    },
+    {
+      "asset": "asset-7d-12",
+      "group": "tools",
+      "name": "tool-hover-12",
+      "maxWidth": 96,
+      "widths": [],
+      "lossless": true,
+      "placement": "Homepage technology stack hover logo, contain (largest source render 96px)"
+    },
+    {
+      "asset": "asset-131",
+      "group": "projects",
+      "name": "detail-131",
+      "maxWidth": 2560,
+      "widths": [
+        640,
+        960,
+        1280,
+        1920
+      ],
+      "placement": "Project detail media, cover (largest source render 1620px)"
+    },
+    {
+      "asset": "asset-132",
+      "group": "projects",
+      "name": "detail-132",
+      "maxWidth": 2560,
+      "widths": [
+        640,
+        960,
+        1280,
+        1920
+      ],
+      "placement": "Project detail media, cover (largest source render 1620px)"
+    },
+    {
+      "asset": "asset-133",
+      "group": "projects",
+      "name": "detail-133",
+      "maxWidth": 1599,
+      "widths": [
+        640,
+        960,
+        1280
+      ],
+      "placement": "Project detail media, cover (largest source render 799.2px)"
+    },
+    {
+      "asset": "asset-134",
+      "group": "projects",
+      "name": "detail-134",
+      "maxWidth": 1599,
+      "widths": [
+        640,
+        960,
+        1280
+      ],
+      "placement": "Project detail media, cover (largest source render 799.2px)"
+    },
+    {
+      "asset": "asset-135",
+      "group": "projects",
+      "name": "detail-135",
+      "maxWidth": 2560,
+      "widths": [
+        640,
+        960,
+        1280,
+        1920
+      ],
+      "placement": "Project detail media, cover (largest source render 1620px)"
+    },
+    {
+      "asset": "asset-136",
+      "group": "projects",
+      "name": "detail-136",
+      "maxWidth": 2560,
+      "widths": [
+        640,
+        960,
+        1280,
+        1920
+      ],
+      "placement": "Project detail media, cover (largest source render 1620px)"
+    },
+    {
+      "asset": "asset-137",
+      "group": "projects",
+      "name": "detail-137",
+      "maxWidth": 1920,
+      "widths": [
+        640,
+        960,
+        1280
+      ],
+      "placement": "Project detail media, cover (largest source render 1620px)"
+    },
+    {
+      "asset": "asset-139",
+      "group": "projects",
+      "name": "detail-139",
+      "maxWidth": 2560,
+      "widths": [
+        640,
+        960,
+        1280,
+        1920
+      ],
+      "placement": "Project detail media, cover (largest source render 1620px)"
+    },
+    {
+      "asset": "asset-140",
+      "group": "projects",
+      "name": "detail-140",
+      "maxWidth": 2560,
+      "widths": [
+        640,
+        960,
+        1280,
+        1920
+      ],
+      "placement": "Project detail media, cover (largest source render 1620px)"
+    },
+    {
+      "asset": "asset-141",
+      "group": "projects",
+      "name": "detail-141",
+      "maxWidth": 1599,
+      "widths": [
+        640,
+        960,
+        1280
+      ],
+      "placement": "Project detail media, cover (largest source render 799.2px)"
+    },
+    {
+      "asset": "asset-142",
+      "group": "projects",
+      "name": "detail-142",
+      "maxWidth": 1599,
+      "widths": [
+        640,
+        960,
+        1280
+      ],
+      "placement": "Project detail media, cover (largest source render 799.2px)"
+    },
+    {
+      "asset": "asset-143",
+      "group": "projects",
+      "name": "detail-143",
+      "maxWidth": 2560,
+      "widths": [
+        640,
+        960,
+        1280,
+        1920
+      ],
+      "placement": "Project detail media, cover (largest source render 1620px)"
+    },
+    {
+      "asset": "asset-144",
+      "group": "projects",
+      "name": "detail-144",
+      "maxWidth": 2560,
+      "widths": [
+        640,
+        960,
+        1280,
+        1920
+      ],
+      "placement": "Project detail media, cover (largest source render 1620px)"
+    },
+    {
+      "asset": "asset-145",
+      "group": "projects",
+      "name": "detail-145",
+      "maxWidth": 1920,
+      "widths": [
+        640,
+        960,
+        1280
+      ],
+      "placement": "Project detail media, cover (largest source render 1620px)"
+    },
+    {
+      "asset": "asset-095",
+      "group": "projects",
+      "name": "detail-095",
+      "maxWidth": 2560,
+      "widths": [
+        640,
+        960,
+        1280,
+        1920
+      ],
+      "placement": "Project detail media, cover (largest source render 1620px)"
+    },
+    {
+      "asset": "asset-097",
+      "group": "projects",
+      "name": "detail-097",
+      "maxWidth": 2560,
+      "widths": [
+        640,
+        960,
+        1280,
+        1920
+      ],
+      "placement": "Project detail media, cover (largest source render 1620px)"
+    },
+    {
+      "asset": "asset-098",
+      "group": "projects",
+      "name": "detail-098",
+      "maxWidth": 1599,
+      "widths": [
+        640,
+        960,
+        1280
+      ],
+      "placement": "Project detail media, cover (largest source render 799.2px)"
+    },
+    {
+      "asset": "asset-099",
+      "group": "projects",
+      "name": "detail-099",
+      "maxWidth": 1599,
+      "widths": [
+        640,
+        960,
+        1280
+      ],
+      "placement": "Project detail media, cover (largest source render 799.2px)"
+    },
+    {
+      "asset": "asset-100",
+      "group": "projects",
+      "name": "detail-100",
+      "maxWidth": 2560,
+      "widths": [
+        640,
+        960,
+        1280,
+        1920
+      ],
+      "placement": "Project detail media, cover (largest source render 1620px)"
+    },
+    {
+      "asset": "asset-101",
+      "group": "projects",
+      "name": "detail-101",
+      "maxWidth": 2560,
+      "widths": [
+        640,
+        960,
+        1280,
+        1920
+      ],
+      "placement": "Project detail media, cover (largest source render 1620px)"
+    },
+    {
+      "asset": "asset-102",
+      "group": "projects",
+      "name": "detail-102",
+      "maxWidth": 1920,
+      "widths": [
+        640,
+        960,
+        1280
+      ],
+      "placement": "Project detail media, cover (largest source render 1620px)"
+    },
+    {
+      "asset": "asset-147",
+      "group": "projects",
+      "name": "detail-147",
+      "maxWidth": 1600,
+      "widths": [
+        640,
+        960,
+        1280
+      ],
+      "placement": "Project detail media, cover (largest source render 1620px)"
+    },
+    {
+      "asset": "asset-149",
+      "group": "projects",
+      "name": "detail-149",
+      "maxWidth": 1600,
+      "widths": [
+        640,
+        960,
+        1280
+      ],
+      "placement": "Project detail media, cover (largest source render 1620px)"
+    },
+    {
+      "asset": "asset-150",
+      "group": "projects",
+      "name": "detail-150",
+      "maxWidth": 1599,
+      "widths": [
+        640,
+        960,
+        1280
+      ],
+      "placement": "Project detail media, cover (largest source render 799.2px)"
+    },
+    {
+      "asset": "asset-151",
+      "group": "projects",
+      "name": "detail-151",
+      "maxWidth": 1599,
+      "widths": [
+        640,
+        960,
+        1280
+      ],
+      "placement": "Project detail media, cover (largest source render 799.2px)"
+    },
+    {
+      "asset": "asset-152",
+      "group": "projects",
+      "name": "detail-152",
+      "maxWidth": 1600,
+      "widths": [
+        640,
+        960,
+        1280
+      ],
+      "placement": "Project detail media, cover (largest source render 1620px)"
+    },
+    {
+      "asset": "asset-153",
+      "group": "projects",
+      "name": "detail-153",
+      "maxWidth": 1600,
+      "widths": [
+        640,
+        960,
+        1280
+      ],
+      "placement": "Project detail media, cover (largest source render 1620px)"
+    },
+    {
+      "asset": "asset-154",
+      "group": "projects",
+      "name": "detail-154",
+      "maxWidth": 1920,
+      "widths": [
+        640,
+        960,
+        1280
+      ],
+      "placement": "Project detail media, cover (largest source render 1620px)"
+    },
+    {
+      "asset": "asset-165",
+      "group": "projects",
+      "name": "detail-165",
+      "maxWidth": 1600,
+      "widths": [
+        640,
+        960,
+        1280
+      ],
+      "placement": "Project detail media, cover (largest source render 1620px)"
+    },
+    {
+      "asset": "asset-166",
+      "group": "projects",
+      "name": "detail-166",
+      "maxWidth": 1600,
+      "widths": [
+        640,
+        960,
+        1280
+      ],
+      "placement": "Project detail media, cover (largest source render 1620px)"
+    },
+    {
+      "asset": "asset-167",
+      "group": "projects",
+      "name": "detail-167",
+      "maxWidth": 1599,
+      "widths": [
+        640,
+        960,
+        1280
+      ],
+      "placement": "Project detail media, cover (largest source render 799.2px)"
+    },
+    {
+      "asset": "asset-168",
+      "group": "projects",
+      "name": "detail-168",
+      "maxWidth": 1599,
+      "widths": [
+        640,
+        960,
+        1280
+      ],
+      "placement": "Project detail media, cover (largest source render 799.2px)"
+    },
+    {
+      "asset": "asset-169",
+      "group": "projects",
+      "name": "detail-169",
+      "maxWidth": 1600,
+      "widths": [
+        640,
+        960,
+        1280
+      ],
+      "placement": "Project detail media, cover (largest source render 1620px)"
+    },
+    {
+      "asset": "asset-170",
+      "group": "projects",
+      "name": "detail-170",
+      "maxWidth": 1600,
+      "widths": [
+        640,
+        960,
+        1280
+      ],
+      "placement": "Project detail media, cover (largest source render 1620px)"
+    },
+    {
+      "asset": "asset-171",
+      "group": "projects",
+      "name": "detail-171",
+      "maxWidth": 1920,
+      "widths": [
+        640,
+        960,
+        1280
+      ],
+      "placement": "Project detail media, cover (largest source render 1620px)"
+    },
+    {
+      "asset": "asset-173",
+      "group": "projects",
+      "name": "detail-173",
+      "maxWidth": 1600,
+      "widths": [
+        640,
+        960,
+        1280
+      ],
+      "placement": "Project detail media, cover (largest source render 1620px)"
+    },
+    {
+      "asset": "asset-174",
+      "group": "projects",
+      "name": "detail-174",
+      "maxWidth": 1600,
+      "widths": [
+        640,
+        960,
+        1280
+      ],
+      "placement": "Project detail media, cover (largest source render 1620px)"
+    },
+    {
+      "asset": "asset-175",
+      "group": "projects",
+      "name": "detail-175",
+      "maxWidth": 1599,
+      "widths": [
+        640,
+        960,
+        1280
+      ],
+      "placement": "Project detail media, cover (largest source render 799.2px)"
+    },
+    {
+      "asset": "asset-176",
+      "group": "projects",
+      "name": "detail-176",
+      "maxWidth": 1599,
+      "widths": [
+        640,
+        960,
+        1280
+      ],
+      "placement": "Project detail media, cover (largest source render 799.2px)"
+    },
+    {
+      "asset": "asset-177",
+      "group": "projects",
+      "name": "detail-177",
+      "maxWidth": 1600,
+      "widths": [
+        640,
+        960,
+        1280
+      ],
+      "placement": "Project detail media, cover (largest source render 1620px)"
+    },
+    {
+      "asset": "asset-178",
+      "group": "projects",
+      "name": "detail-178",
+      "maxWidth": 1600,
+      "widths": [
+        640,
+        960,
+        1280
+      ],
+      "placement": "Project detail media, cover (largest source render 1620px)"
+    },
+    {
+      "asset": "asset-179",
+      "group": "projects",
+      "name": "detail-179",
+      "maxWidth": 1920,
+      "widths": [
+        640,
+        960,
+        1280
+      ],
+      "placement": "Project detail media, cover (largest source render 1620px)"
+    },
+    {
+      "asset": "asset-122",
+      "group": "projects",
+      "name": "detail-122",
+      "maxWidth": 2560,
+      "widths": [
+        640,
+        960,
+        1280,
+        1920
+      ],
+      "placement": "Project detail media, cover (largest source render 1620px)"
+    },
+    {
+      "asset": "asset-124",
+      "group": "projects",
+      "name": "detail-124",
+      "maxWidth": 2560,
+      "widths": [
+        640,
+        960,
+        1280,
+        1920
+      ],
+      "placement": "Project detail media, cover (largest source render 1620px)"
+    },
+    {
+      "asset": "asset-125",
+      "group": "projects",
+      "name": "detail-125",
+      "maxWidth": 1599,
+      "widths": [
+        640,
+        960,
+        1280
+      ],
+      "placement": "Project detail media, cover (largest source render 799.2px)"
+    },
+    {
+      "asset": "asset-126",
+      "group": "projects",
+      "name": "detail-126",
+      "maxWidth": 1599,
+      "widths": [
+        640,
+        960,
+        1280
+      ],
+      "placement": "Project detail media, cover (largest source render 799.2px)"
+    },
+    {
+      "asset": "asset-127",
+      "group": "projects",
+      "name": "detail-127",
+      "maxWidth": 2560,
+      "widths": [
+        640,
+        960,
+        1280,
+        1920
+      ],
+      "placement": "Project detail media, cover (largest source render 1620px)"
+    },
+    {
+      "asset": "asset-128",
+      "group": "projects",
+      "name": "detail-128",
+      "maxWidth": 2560,
+      "widths": [
+        640,
+        960,
+        1280,
+        1920
+      ],
+      "placement": "Project detail media, cover (largest source render 1620px)"
+    },
+    {
+      "asset": "asset-129",
+      "group": "projects",
+      "name": "detail-129",
+      "maxWidth": 1920,
+      "widths": [
+        640,
+        960,
+        1280
+      ],
+      "placement": "Project detail media, cover (largest source render 1620px)"
+    },
+    {
+      "asset": "asset-113",
+      "group": "projects",
+      "name": "detail-113",
+      "maxWidth": 2560,
+      "widths": [
+        640,
+        960,
+        1280,
+        1920
+      ],
+      "placement": "Project detail media, cover (largest source render 1620px)"
+    },
+    {
+      "asset": "asset-115",
+      "group": "projects",
+      "name": "detail-115",
+      "maxWidth": 2560,
+      "widths": [
+        640,
+        960,
+        1280,
+        1920
+      ],
+      "placement": "Project detail media, cover (largest source render 1620px)"
+    },
+    {
+      "asset": "asset-116",
+      "group": "projects",
+      "name": "detail-116",
+      "maxWidth": 1599,
+      "widths": [
+        640,
+        960,
+        1280
+      ],
+      "placement": "Project detail media, cover (largest source render 799.2px)"
+    },
+    {
+      "asset": "asset-117",
+      "group": "projects",
+      "name": "detail-117",
+      "maxWidth": 1599,
+      "widths": [
+        640,
+        960,
+        1280
+      ],
+      "placement": "Project detail media, cover (largest source render 799.2px)"
+    },
+    {
+      "asset": "asset-118",
+      "group": "projects",
+      "name": "detail-118",
+      "maxWidth": 2560,
+      "widths": [
+        640,
+        960,
+        1280,
+        1920
+      ],
+      "placement": "Project detail media, cover (largest source render 1620px)"
+    },
+    {
+      "asset": "asset-119",
+      "group": "projects",
+      "name": "detail-119",
+      "maxWidth": 2560,
+      "widths": [
+        640,
+        960,
+        1280,
+        1920
+      ],
+      "placement": "Project detail media, cover (largest source render 1620px)"
+    },
+    {
+      "asset": "asset-120",
+      "group": "projects",
+      "name": "detail-120",
+      "maxWidth": 1920,
+      "widths": [
+        640,
+        960,
+        1280
+      ],
+      "placement": "Project detail media, cover (largest source render 1620px)"
+    },
+    {
+      "asset": "asset-104",
+      "group": "projects",
+      "name": "detail-104",
+      "maxWidth": 2560,
+      "widths": [
+        640,
+        960,
+        1280,
+        1920
+      ],
+      "placement": "Project detail media, cover (largest source render 1620px)"
+    },
+    {
+      "asset": "asset-105",
+      "group": "projects",
+      "name": "detail-105",
+      "maxWidth": 2560,
+      "widths": [
+        640,
+        960,
+        1280,
+        1920
+      ],
+      "placement": "Project detail media, cover (largest source render 1620px)"
+    },
+    {
+      "asset": "asset-106",
+      "group": "projects",
+      "name": "detail-106",
+      "maxWidth": 1599,
+      "widths": [
+        640,
+        960,
+        1280
+      ],
+      "placement": "Project detail media, cover (largest source render 799.2px)"
+    },
+    {
+      "asset": "asset-107",
+      "group": "projects",
+      "name": "detail-107",
+      "maxWidth": 1599,
+      "widths": [
+        640,
+        960,
+        1280
+      ],
+      "placement": "Project detail media, cover (largest source render 799.2px)"
+    },
+    {
+      "asset": "asset-108",
+      "group": "projects",
+      "name": "detail-108",
+      "maxWidth": 2560,
+      "widths": [
+        640,
+        960,
+        1280,
+        1920
+      ],
+      "placement": "Project detail media, cover (largest source render 1620px)"
+    },
+    {
+      "asset": "asset-109",
+      "group": "projects",
+      "name": "detail-109",
+      "maxWidth": 2560,
+      "widths": [
+        640,
+        960,
+        1280,
+        1920
+      ],
+      "placement": "Project detail media, cover (largest source render 1620px)"
+    },
+    {
+      "asset": "asset-110",
+      "group": "projects",
+      "name": "detail-110",
+      "maxWidth": 1920,
+      "widths": [
+        640,
+        960,
+        1280
+      ],
+      "placement": "Project detail media, cover (largest source render 1620px)"
+    },
+    {
+      "asset": "asset-156",
+      "group": "projects",
+      "name": "detail-156",
+      "maxWidth": 1600,
+      "widths": [
+        640,
+        960,
+        1280
+      ],
+      "placement": "Project detail media, cover (largest source render 1620px)"
+    },
+    {
+      "asset": "asset-158",
+      "group": "projects",
+      "name": "detail-158",
+      "maxWidth": 1600,
+      "widths": [
+        640,
+        960,
+        1280
+      ],
+      "placement": "Project detail media, cover (largest source render 1620px)"
+    },
+    {
+      "asset": "asset-159",
+      "group": "projects",
+      "name": "detail-159",
+      "maxWidth": 1599,
+      "widths": [
+        640,
+        960,
+        1280
+      ],
+      "placement": "Project detail media, cover (largest source render 799.2px)"
+    },
+    {
+      "asset": "asset-160",
+      "group": "projects",
+      "name": "detail-160",
+      "maxWidth": 1599,
+      "widths": [
+        640,
+        960,
+        1280
+      ],
+      "placement": "Project detail media, cover (largest source render 799.2px)"
+    },
+    {
+      "asset": "asset-161",
+      "group": "projects",
+      "name": "detail-161",
+      "maxWidth": 1600,
+      "widths": [
+        640,
+        960,
+        1280
+      ],
+      "placement": "Project detail media, cover (largest source render 1620px)"
+    },
+    {
+      "asset": "asset-162",
+      "group": "projects",
+      "name": "detail-162",
+      "maxWidth": 1600,
+      "widths": [
+        640,
+        960,
+        1280
+      ],
+      "placement": "Project detail media, cover (largest source render 1620px)"
+    },
+    {
+      "asset": "asset-163",
+      "group": "projects",
+      "name": "detail-163",
+      "maxWidth": 1920,
+      "widths": [
+        640,
+        960,
+        1280
+      ],
+      "placement": "Project detail media, cover (largest source render 1620px)"
+    },
+    {
+      "asset": "asset-185",
+      "group": "projects",
+      "name": "detail-185",
+      "maxWidth": 1954,
+      "widths": [
+        640,
+        960,
+        1280
+      ],
+      "placement": "Project detail media, cover (largest source render 976.8px)"
+    },
+    {
+      "asset": "asset-194",
+      "group": "projects",
+      "name": "detail-194",
+      "maxWidth": 1954,
+      "widths": [
+        640,
+        960,
+        1280
+      ],
+      "placement": "Project detail media, cover (largest source render 976.8px)"
+    },
+    {
+      "asset": "asset-187",
+      "group": "projects",
+      "name": "detail-187",
+      "maxWidth": 1954,
+      "widths": [
+        640,
+        960,
+        1280
+      ],
+      "placement": "Project detail media, cover (largest source render 976.8px)"
+    },
+    {
+      "asset": "asset-084",
+      "group": "projects",
+      "name": "detail-084",
+      "maxWidth": 2560,
+      "widths": [
+        640,
+        960,
+        1280,
+        1920
+      ],
+      "placement": "Project detail media, cover (largest source render 1620px)"
+    },
+    {
+      "asset": "asset-086",
+      "group": "projects",
+      "name": "detail-086",
+      "maxWidth": 2560,
+      "widths": [
+        640,
+        960,
+        1280,
+        1920
+      ],
+      "placement": "Project detail media, cover (largest source render 1620px)"
+    },
+    {
+      "asset": "asset-087",
+      "group": "projects",
+      "name": "detail-087",
+      "maxWidth": 1599,
+      "widths": [
+        640,
+        960,
+        1280
+      ],
+      "placement": "Project detail media, cover (largest source render 799.2px)"
+    },
+    {
+      "asset": "asset-088",
+      "group": "projects",
+      "name": "detail-088",
+      "maxWidth": 1599,
+      "widths": [
+        640,
+        960,
+        1280
+      ],
+      "placement": "Project detail media, cover (largest source render 799.2px)"
+    },
+    {
+      "asset": "asset-089",
+      "group": "projects",
+      "name": "detail-089",
+      "maxWidth": 2560,
+      "widths": [
+        640,
+        960,
+        1280,
+        1920
+      ],
+      "placement": "Project detail media, cover (largest source render 1620px)"
+    },
+    {
+      "asset": "asset-090",
+      "group": "projects",
+      "name": "detail-090",
+      "maxWidth": 2560,
+      "widths": [
+        640,
+        960,
+        1280,
+        1920
+      ],
+      "placement": "Project detail media, cover (largest source render 1620px)"
+    },
+    {
+      "asset": "asset-091",
+      "group": "projects",
+      "name": "detail-091",
+      "maxWidth": 1920,
+      "widths": [
+        640,
+        960,
+        1280
+      ],
+      "placement": "Project detail media, cover (largest source render 1620px)"
+    },
+    {
+      "asset": "asset-197",
+      "group": "projects",
+      "name": "detail-197",
+      "maxWidth": 1920,
+      "widths": [
+        640,
+        960,
+        1280
+      ],
+      "placement": "Project detail media, cover (largest source render 1620px)"
+    },
+    {
+      "asset": "asset-198",
+      "group": "projects",
+      "name": "detail-198",
+      "maxWidth": 1920,
+      "widths": [
+        640,
+        960,
+        1280
+      ],
+      "placement": "Project detail media, cover (largest source render 1620px)"
+    },
+    {
+      "asset": "asset-199",
+      "group": "projects",
+      "name": "detail-199",
+      "maxWidth": 1920,
+      "widths": [
+        640,
+        960,
+        1280
+      ],
+      "placement": "Project detail media, cover (largest source render 1620px)"
+    },
+    {
+      "asset": "asset-200",
+      "group": "projects",
+      "name": "detail-200",
+      "maxWidth": 1920,
+      "widths": [
+        640,
+        960,
+        1280
+      ],
+      "placement": "Project detail media, cover (largest source render 1620px)"
+    },
+    {
+      "asset": "asset-181",
+      "group": "projects",
+      "name": "detail-181",
+      "maxWidth": 1920,
+      "widths": [
+        640,
+        960,
+        1280
+      ],
+      "placement": "Project detail media, cover (largest source render 1620px)"
+    },
+    {
+      "asset": "asset-182",
+      "group": "projects",
+      "name": "detail-182",
+      "maxWidth": 1920,
+      "widths": [
+        640,
+        960,
+        1280
+      ],
+      "placement": "Project detail media, cover (largest source render 1620px)"
+    },
+    {
+      "asset": "asset-183",
+      "group": "projects",
+      "name": "detail-183",
+      "maxWidth": 1920,
+      "widths": [
+        640,
+        960,
+        1280
+      ],
+      "placement": "Project detail media, cover (largest source render 1620px)"
+    },
+    {
+      "asset": "asset-184",
+      "group": "projects",
+      "name": "detail-184",
+      "maxWidth": 1920,
+      "widths": [
+        640,
+        960,
+        1280
+      ],
+      "placement": "Project detail media, cover (largest source render 1620px)"
+    },
+    {
+      "asset": "asset-190",
+      "group": "projects",
+      "name": "detail-190",
+      "maxWidth": 1920,
+      "widths": [
+        640,
+        960,
+        1280
+      ],
+      "placement": "Project detail media, cover (largest source render 1620px)"
+    },
+    {
+      "asset": "asset-191",
+      "group": "projects",
+      "name": "detail-191",
+      "maxWidth": 1920,
+      "widths": [
+        640,
+        960,
+        1280
+      ],
+      "placement": "Project detail media, cover (largest source render 1620px)"
+    },
+    {
+      "asset": "asset-192",
+      "group": "projects",
+      "name": "detail-192",
+      "maxWidth": 1920,
+      "widths": [
+        640,
+        960,
+        1280
+      ],
+      "placement": "Project detail media, cover (largest source render 1620px)"
+    },
+    {
+      "asset": "asset-193",
+      "group": "projects",
+      "name": "detail-193",
+      "maxWidth": 1920,
+      "widths": [
+        640,
+        960,
+        1280
+      ],
+      "placement": "Project detail media, cover (largest source render 1620px)"
+    },
+    {
+      "asset": "asset-209",
+      "group": "contact",
+      "name": "contact-preview",
+      "maxWidth": 1440,
+      "widths": [
+        640,
+        960,
+        1280
+      ],
+      "placement": "Contact page preview, cover, object-position 50% 0% (largest source render 1920px)"
+    },
+    {
+      "asset": "asset-085",
+      "group": "tools",
+      "name": "tool-085",
+      "maxWidth": 108,
+      "widths": [],
+      "lossless": true,
+      "placement": "Project detail tool icon, contain (largest source render 36px)"
+    },
+    {
+      "asset": "asset-294",
+      "group": "documents",
+      "name": "cv",
+      "mode": "copy",
+      "target": "public/media/documents/kate-pearzel-cayabyab-cv.pdf",
+      "placement": "Resume 'Download my cv' link (source: download attribute, opens in a new tab)"
+    },
+    {
+      "asset": "asset-003",
+      "group": "home",
+      "name": "hero-gradient",
+      "maxWidth": 3840,
+      "widths": [
+        640,
+        960,
+        1280,
+        1920,
+        2560
+      ],
+      "placement": "Homepage Hero gradient artwork, full width, loaded eagerly (renders at 100vw)"
+    },
+    {
+      "asset": "asset-025",
+      "group": "home",
+      "name": "testimonials-transition",
+      "maxWidth": 3840,
+      "widths": [
+        640,
+        960,
+        1280,
+        1920,
+        2560
+      ],
+      "placement": "Homepage Tech Stack to Testimonials transition and Contact page graphic, full width (renders at 100vw)"
+    },
+    {
+      "asset": "asset-033",
+      "group": "home",
+      "name": "contact-gradient",
+      "widths": [
+        640,
+        960,
+        1280,
+        1920
+      ],
+      "source": {
+        "archivePath": "02-framer-derivatives/delivered-images/asset-033-delivered.avif",
+        "sha256": "2d0eb934b304ebac98a96787ffcb2122a5ff370c55c5826fce37f13a458d79ba",
+        "note": "Framer-delivered AVIF (smooth alpha); the archived palette PNG quantizes alpha into a visible patch the live page never shows (D078)."
+      },
+      "placement": "Get in Touch CTA gradient on the homepage and the shared CTA on 16 project routes (renders at 100vw)"
+    },
+    {
+      "asset": "asset-034",
+      "group": "people",
+      "name": "kate-booking-portrait",
+      "maxWidth": 310,
+      "widths": [
+        128,
+        192
+      ],
+      "placement": "Booking portrait: 64px booking link, 96px booking card, 155px resume portrait"
+    }
+  ]
+}

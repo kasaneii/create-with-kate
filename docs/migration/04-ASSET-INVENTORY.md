@@ -37,6 +37,41 @@ The initial 15-reference list remains in asset-manifest.json as historical evide
 ## Final review correction and rights/storage disposition
 Current video scope and every requested playback field are in [09-VIDEO-INVENTORY.md](09-VIDEO-INVENTORY.md). The original 296 downloads remain unchanged; 13 additional posters are in evidence/additional-video-metadata.json and references/video-posters/. Rights and font provenance are separately classified in [11-RIGHTS-REVIEW.md](11-RIGHTS-REVIEW.md). Rights isolation can allow initialization after authorization; production use still requires clearance. Updated storage/category totals are in [10-STORAGE-PLAN.md](10-STORAGE-PLAN.md). Earlier byte counts in this document describe the original snapshot.
 
+## Phase 7D.3 status (D091, closed under D092) — read this before the tables below
+
+D091 records the owner's confirmation that every original portfolio asset is theirs or authorized, and removes the per-asset permission gates. D092 approved and closed Phase 7D.3.
+
+At closure, 236 records render from optimized local derivatives built from the master archive by `scripts/media/build-media.mjs`: 673 files in `public/media/` plus `src/app/icon.png` (674 derivatives, 40.56 MB; 40.81 MB including `provenance.json`).
+- The four earlier-phase images (Hero gradient 003, testimonials transition 025, contact gradient 033, booking portrait 034) and the five Hero thumbnails moved from `next/image` and `public/images` to the same pipeline.
+- `public/images` is retired. No page uses a runtime image optimizer.
+
+The "pending rights clearance" and "reserved geometry" entries in the tables below are therefore **superseded for every image, logo, icon, texture, portrait, sharing image, the hover sound and the CV PDF**. Per-asset placement, settings and production paths are in [asset-inventory-7d.json](asset-inventory-7d.json) and `public/media/provenance.json`; the summary is in the [Phase 7D.3 report](PHASE-7D3-REPORT.md).
+
+### Reconciled totals (2026-12-30)
+
+| Measure | Count |
+| --- | --- |
+| Logical records | 407 (404 at the 7D.2 closure + the three hover logos `asset-7d-10` to `asset-7d-12`) |
+| Unique physical local files (by SHA-256) | 368 (187.5 MB) |
+| Master archive | 393 files (252 unique masters, 130 Framer derivatives, 11 licences, provenance and manifest files); 188.0 MB |
+| Integrated | 259: 236 as Phase 7D.3 derivatives, 13 OFL fonts and 10 Phosphor icon components from earlier phases |
+| Reference only | 47 inline-markup snapshots |
+| Intentionally not rendered | 73: 41 font files, 15 Mux thumbnails, 13 Mux video posters, the showreel MP4, ArrowRight, asset-002, the spinner asset-7d-09 |
+| Placeholder-backed / missing videos | 28 / 28 (Mux playback IDs; originals required) |
+| Pending fonts | 1 (General Sans, asset-296: official ITF package required) |
+| Production derivatives | 674 files, 40.56 MB (responsive widths are not counted as records) |
+
+Availability, integration, quality and licensing stay separate fields in the JSON (`availability`, `integration`, `qualityClass`, `rightsClearance`/`publicationPermission`); see `summary.phase7d3Closure`.
+
+Still open after 7D.3:
+
+| Item | Status |
+| --- | --- |
+| 28 project videos, the showreel, their Mux posters | Mandatory video gate unchanged. Slots stay provisional; no stream reconstruction. Prepared in [PHASE-7D4-VIDEO-READINESS.md](PHASE-7D4-VIDEO-READINESS.md). |
+| Fonts | OFL families keep D042; General Sans still needs the official ITF package. |
+| Work listing spinner (asset-7d-09) | Archived, not placed: the source keeps it invisible because all projects load at once. |
+| asset-002 | Archived, not placed: quantized copy of asset-053, which the Work detail pages inherit. |
+
 ## Outstanding homepage assets through Phase 4C
 
 This list consolidates all ten implemented homepage sections and was verified in Phase 4E. Numbered asset links identify the original Framer source. Retained local paths, integrity hashes and formats are in [asset-manifest.json](asset-manifest.json). Video preview identifiers and original export status are in [video-inventory.json](video-inventory.json). The six approved Hero images and cleared local fonts stay in production. Phase 4D reuses the existing owner-cleared booking portrait. No new production asset clearance was granted.

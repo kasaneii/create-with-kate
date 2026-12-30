@@ -75,9 +75,12 @@ test("Resume fades once, work and profile respond, copy restores and failure ann
   });
   await go(page, "/resume");
   await expect(page.locator(".resume-intro .resume-inner")).toHaveCSS("opacity", "1");
-  const portfolio = page.locator(".resume-profile-actions a");
+  const portfolio = page.locator(".resume-profile-actions a").first();
   await portfolio.hover();
   await expect(portfolio).toHaveCSS("color", "rgb(29, 100, 255)");
+  const cv = page.locator(".resume-profile-actions a").nth(1);
+  await cv.hover();
+  await expect(cv).toHaveCSS("color", "rgb(29, 100, 255)");
   const copy = page.locator(".resume-copy-email");
   await copy.press("Enter");
   await expect(copy).toHaveText("Copied!");
@@ -117,7 +120,7 @@ test("Resume all eight sections support activation and retain focus with the aud
       return Math.abs(scrollY - Math.max(0, Math.min(y, document.documentElement.scrollHeight - innerHeight)));
     })).toBeLessThanOrEqual(1);
   }
-  await expect(page.locator("[data-source-asset=asset-294]")).toHaveAttribute("aria-disabled", "true");
+  await expect(page.locator("[data-source-asset=asset-294]")).toHaveAttribute("href", "/media/documents/kate-pearzel-cayabyab-cv.pdf");
 });
 
 test("Playground interpolates to the drag target, coasts to a bounded stop and releases capture", async ({ page }) => {

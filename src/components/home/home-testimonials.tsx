@@ -1,5 +1,5 @@
-import Image from "next/image";
 import { PhSealCheckFill } from "@/components/icons/phosphor";
+import { SourceImage, type SourceAssetId } from "@/components/media/source-image";
 import { SectionHeading } from "@/components/ui/elements";
 import { clientTestimonials } from "./home-content-data";
 
@@ -10,7 +10,7 @@ export function HomeTestimonials() {
     <section className="home-testimonials" aria-labelledby="home-testimonials-title">
       {/* Source layer: asset-025 drawn upside down, rising above the section into Tech Stack. */}
       <div className="home-testimonial-transition" aria-hidden="true">
-        <Image src="/images/home/testimonials-transition.png" alt="" width={3952} height={1802} sizes="100vw" />
+        <SourceImage asset="asset-025" sizes="100vw" />
       </div>
       <div className="home-testimonial-stage" data-motion-target="testimonial-sticky">
         <div className="home-testimonial-heading">
@@ -31,12 +31,12 @@ export function HomeTestimonials() {
               <figure className="home-testimonial-card" key={name}>
                 <blockquote>{quote}</blockquote>
                 <figcaption>
-                  <span className="home-testimonial-avatar" aria-hidden="true" data-media-state="provisional" data-source-asset={portrait} />
+                  <SourceImage asset={portrait as SourceAssetId} className="home-testimonial-avatar" />
                   <div className="home-testimonial-person">
                     <span className="home-testimonial-name"><span>{name}</span><PhSealCheckFill className="home-testimonial-badge" /></span>
                     <span className="home-testimonial-role">{role}</span>
                   </div>
-                  <span className="home-testimonial-mark" aria-hidden="true" data-media-state="provisional" data-source-asset="asset-027" />
+                  <SourceImage asset="asset-027" className="home-testimonial-mark" />
                 </figcaption>
               </figure>
             ))}

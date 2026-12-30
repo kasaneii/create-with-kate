@@ -78,9 +78,12 @@
 .playground-artwork {
   width: var(--artwork-width);
   height: var(--artwork-height);
+  overflow: clip;
   border-radius: 10px;
-  background: #dddde3;
 }
+
+/* D091: the original artwork fills its box exactly (source object-fit: fill at the native ratio). */
+.playground-artwork img { display: block; width: 100%; height: 100%; }
 
 @media (min-width: 810px) {
   .playground-page { --playground-title-top: 401px; }

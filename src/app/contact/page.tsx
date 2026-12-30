@@ -1,15 +1,16 @@
 import type { Metadata } from "next";
-import Image from "next/image";
 import { ViewportBlur } from "@/components/inner-pages/viewport-blur";
 import { ContactArtworkTicker } from "@/components/home/home-contact";
 import { ActionLink } from "@/components/inner-pages/action-link";
 import { SiteFooter } from "@/components/layout/site-footer";
+import { SourceImage } from "@/components/media/source-image";
 import { SiteHeader } from "@/components/navigation/site-header";
 import "@/app/home-contact.css";
 import { ContactContent } from "./contact-content";
 import "./contact.css";
+import { socialImages } from "../social-images";
 
-export const metadata: Metadata = { title: "Contact \u2022 Work With Kate Pearzel" };
+export const metadata: Metadata = { title: "Contact \u2022 Work With Kate Pearzel", ...socialImages("contact") };
 
 const actions = [
   { label: "Book a call with me", href: "https://cal.com/katepearzel/call" },
@@ -32,8 +33,8 @@ export default function ContactPage() {
             <div className="contact-page-status" data-motion-target="contact-status">
               <ul role="list">{statuses.map(status => <li key={status}>{status}</li>)}</ul>
             </div>
-            <div className="contact-page-preview" aria-hidden="true" data-source-asset="asset-209" data-media-state="provisional">
-              <div className="contact-preview-layer" />
+            <div className="contact-page-preview" aria-hidden="true">
+              <div className="contact-preview-layer"><SourceImage asset="asset-209" className="source-cover contact-preview-image" sizes="100vw" eager /></div>
             </div>
             <ul className="contact-page-actions" role="list">
               {actions.map(action => <li key={action.href}><ActionLink rollLabel {...action} className="contact-page-action" /></li>)}
@@ -47,8 +48,8 @@ export default function ContactPage() {
         {/* Source FAQ layer: asset-025, the homepage wave artwork, drawn upside down
             and rising above the dark band into the light hero (D078, Phase 7A.1). */}
         <div className="contact-page-graphic" aria-hidden="true">
-          <div className="contact-page-art" data-source-asset="asset-025">
-            <Image src="/images/home/testimonials-transition.png" alt="" width={3952} height={1802} sizes="100vw" />
+          <div className="contact-page-art">
+            <SourceImage asset="asset-025" sizes="100vw" />
           </div>
         </div>
         <ContactArtworkTicker />

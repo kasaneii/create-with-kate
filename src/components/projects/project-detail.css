@@ -150,7 +150,8 @@ a.detail-line-link:focus-visible::after { width: 100%; }
   overflow-wrap: anywhere;
 }
 
-.detail-tool-slot { width: 48px; height: 48px; flex: 0 0 48px; border-radius: 8px; }
+/* Source: a 36px contained icon centred on a white 48px tile. */
+.detail-tool-slot { box-sizing: border-box; width: 48px; height: 48px; flex: 0 0 48px; padding: 6px; border-radius: 8px; background: white; object-fit: contain; }
 
 .detail-gallery {
   display: grid;

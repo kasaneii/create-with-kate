@@ -18,7 +18,7 @@ test("the Tech Stack transition is the static, inverted original rising above Te
   await expect(page.locator("html")).toHaveAttribute("data-scroll-mode", "smooth");
   const layer = page.locator(".home-testimonial-transition");
   await expect(layer).toHaveAttribute("aria-hidden", "true");
-  await expect(layer.locator("img")).toHaveAttribute("src", /testimonials-transition/);
+  await expect(layer.locator("img")).toHaveAttribute("src", /\/media\/home\/testimonials-transition-\d+\.webp$/);
   await expect(layer).toHaveCSS("rotate", "180deg");
   for (const width of [1920, 1024, 390]) {
     await page.setViewportSize({ width, height: width > 768 ? 1000 : 900 });
@@ -69,7 +69,7 @@ test("the final testimonial is fully visible above the contact gradient at every
 test("the contact gradient is the local original image behind the CTA content", async ({ page }) => {
   await page.goto("/");
   const art = page.locator(".home-contact-art");
-  await expect(art.locator("img")).toHaveAttribute("src", /contact-gradient/);
+  await expect(art.locator("img")).toHaveAttribute("src", /\/media\/home\/contact-gradient-\d+\.webp$/);
   await expect(art.locator("img")).toHaveCSS("object-fit", "cover");
   const content = await art.evaluate(node => getComputedStyle(node, "::before").content);
   expect(content).toBe("none");
@@ -77,11 +77,12 @@ test("the contact gradient is the local original image behind the CTA content", 
 
 // The archived palette PNG quantizes alpha into a rounded patch (steps of ~27
 // out of 255) that showed the dark section through it. The live page, and now
-// the local one, use the smooth-alpha AVIF the Framer image service delivers.
+// the local one, use the smooth-alpha AVIF the Framer image service delivers
+// (Phase 7D.3 closure: served as WebP derivatives of that archived AVIF, D092).
 test("the contact gradient has smooth alpha where the archived PNG showed a spot", async ({ page }) => {
   await page.goto("/");
   const image = page.locator(".home-contact-art img");
-  await expect(image).toHaveAttribute("src", /contact-gradient\.avif/);
+  await expect(image).toHaveAttribute("src", /\/media\/home\/contact-gradient-\d+\.webp$/);
   await image.scrollIntoViewIfNeeded();
   await expect.poll(() => image.evaluate((node: HTMLImageElement) => node.complete ? node.naturalWidth : 0)).toBeGreaterThan(0);
   const largestStep = await image.evaluate(async (node: HTMLImageElement) => {

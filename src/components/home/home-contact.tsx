@@ -1,5 +1,6 @@
-import Image from "next/image";
-import { BookingLink, SectionHeading } from "@/components/ui/elements";
+import { BookingLink } from "@/components/ui/booking-link";
+import { SectionHeading } from "@/components/ui/elements";
+import { SourceImage, type SourceAssetId } from "@/components/media/source-image";
 
 const contactLabels = ["COLLABORATE", "CREATE", "DESIGN", "CODE", "LAUNCH", "LET'S BEGIN"];
 
@@ -24,8 +25,8 @@ const tickerFrames = [
 export function HomeContact({ variant = "default" }: { variant?: "default" | "listing" }) {
   return (
     <section id="home-contact" className={variant === "listing" ? "home-contact home-contact-listing" : "home-contact"} aria-labelledby="home-contact-title" data-motion-target="contact-sticky" data-contact-variant={variant}>
-      <div className="home-contact-art" aria-hidden="true" data-source-asset="asset-033">
-        <Image src="/images/home/contact-gradient.avif" alt="" width={2440} height={2851} sizes="100vw" />
+      <div className="home-contact-art" aria-hidden="true">
+        <SourceImage asset="asset-033" sizes="100vw" />
       </div>
       <div className="home-contact-content">
         <SectionHeading id="home-contact-title" className="home-contact-title" data-motion-target="contact-heading">
@@ -43,11 +44,13 @@ export function HomeContact({ variant = "default" }: { variant?: "default" | "li
 
 export function ContactArtworkTicker() {
   return (
-    <div className="home-contact-ticker" aria-hidden="true" data-motion-target="contact-ticker" data-media-state="provisional">
+    <div className="home-contact-ticker" aria-hidden="true" data-motion-target="contact-ticker">
       <div className="home-contact-strip">
         <div className="home-contact-ticker-track">
           {tickerFrames.map(({ asset, width, height }) => (
-            <div key={asset} data-source-asset={asset} style={{ width, height }} />
+            <div key={asset} style={{ width, height }}>
+              <SourceImage asset={asset as SourceAssetId} className="source-cover" sizes={width + "px"} />
+            </div>
           ))}
         </div>
       </div>

@@ -169,6 +169,7 @@
   height: 36px;
   border-radius: 8px;
   flex: 0 0 36px;
+  object-fit: cover;
 }
 
 .home-recent-title-row h3 {
@@ -336,7 +337,7 @@
     font: 600 14px/1.2 var(--font-display);
     pointer-events: none;
   }
-  .home-history-photo { width: 305px; aspect-ratio: 305 / 184.984375; border-radius: 10px; }
+  .home-history-photo { width: 305px; aspect-ratio: 305 / 184.984375; border-radius: 10px; overflow: clip; }
   .home-history-note blockquote { letter-spacing: -.04em; width: 297px; margin: 0; padding-left: 42px; }
   .home-recent { padding: 200px 16px 100px; gap: 90px; }
   .home-recent-list { gap: 80px; }

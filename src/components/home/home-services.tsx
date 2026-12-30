@@ -2,7 +2,10 @@ import { Fragment } from "react";
 import { MediaFrame, Tag } from "@/components/ui/elements";
 import { serviceOfferings } from "./home-content-data";
 import { HomeSectionHeading } from "./home-section-heading";
+import { SourceImage, type SourceAssetId } from "@/components/media/source-image";
 
+// Measured on the source: 272px at 390, 621px at 810, 360px at 1920 (the row layout).
+const serviceArtSizes = "(min-width: 1728px) 360px, (min-width: 810px) 77vw, 70vw";
 const labels = ["IDEAS INTO INTERFACES", "SOLUTIONS WITH PURPOSE", "DESIGNING FOR CLARITY", "CREATIVITY MEETS FUNCTIONALITY"];
 const introduction = "Every project starts with your vision and ends with something you’re proud to share. I combine design, development, and strategy to make websites that connect, engage, and leave a lasting impression.";
 
@@ -26,8 +29,8 @@ export function HomeServices() {
                   </ul>
                 </div>
                 <MediaFrame className="home-service-media">
-                  <div className="home-service-art" data-media-state="provisional" data-source-asset={asset}>
-                    {process.env.NODE_ENV === "development" && <span>Source artwork pending clearance</span>}
+                  <div className="home-service-art">
+                    <SourceImage asset={asset as SourceAssetId} className="source-cover" sizes={serviceArtSizes} alt="service" />
                   </div>
                 </MediaFrame>
               </article>

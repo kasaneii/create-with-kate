@@ -88,11 +88,9 @@ export function HomeMotion() {
     if (!main || !overlay || !hero || !intro) return;
 
     const canvas = hero.querySelector("canvas")!;
-    const grain = hero.querySelector<HTMLElement>(".home-grain")!;
     let disposeField: (() => void) | undefined;
     try {
-      disposeField = mountHeroField(canvas, grain);
-      overlay.style.setProperty("--loader-noise", grain.style.backgroundImage);
+      disposeField = mountHeroField(canvas);
     } catch {
       // Preserve the CSS field on browsers that cannot allocate a canvas.
       canvas.hidden = true;
@@ -113,7 +111,7 @@ export function HomeMotion() {
     media.add(normal + " and (min-width: 1728px)", () => shrinkIntro(hero, intro));
     media.add(normal, () => revealWorkHeadings(main));
     media.add(normal + " and (min-width: 1728px)", () => expandShowreel(main));
-    animateLowerHome(main, media, normal, grain.style.backgroundImage);
+    animateLowerHome(main, media, normal);
     return () => {
       reduced.removeEventListener("change", skipLoader);
       media.revert();

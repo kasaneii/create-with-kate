@@ -4,6 +4,7 @@ import { ViewportBlur } from "@/components/inner-pages/viewport-blur";
 import { SiteFooter } from "@/components/layout/site-footer";
 import { ProjectPreviewCard } from "@/components/listing/project-listing";
 import { SiteHeader } from "@/components/navigation/site-header";
+import { SourceImage, type SourceAssetId } from "@/components/media/source-image";
 import { ArrowIcon, MediaFrame } from "@/components/ui/elements";
 import type { Detail, EditorialSection, Media, WorkDetail, CaseDetail } from "./detail-data";
 import "./project-detail.css";
@@ -21,10 +22,20 @@ function ProjectFacts({ detail }: { detail: Detail }) {
   );
 }
 
+// Rendered widths measured on the source detail pages at 1920, 810 and 390 (Phase 7D.3).
+const mediaSizes: Record<Media["shape"], string> = {
+  cover: "(min-width: 1728px) 51vw, (min-width: 810px) 97vw, 78vw",
+  wide: "(min-width: 1728px) 85vw, (min-width: 810px) 78vw, 74vw",
+  video: "(min-width: 1728px) 85vw, (min-width: 810px) 78vw, 74vw",
+  square: "(min-width: 1728px) 42vw, (min-width: 810px) 37vw, 34vw",
+};
+
 function ProjectMedia({ media }: { media: Media }) {
   return (
     <MediaFrame className={`detail-media detail-media-${media.shape}`}>
-      <div className="detail-media-layer" data-source-asset={media.asset} data-media-state="provisional" aria-hidden="true" />
+      <div className="detail-media-layer" aria-hidden="true">
+        {media.asset && <SourceImage asset={media.asset as SourceAssetId} className="source-cover" sizes={mediaSizes[media.shape]} />}
+      </div>
       {media.video && <div className="detail-video-slot" data-source-asset={media.video} data-media-state="provisional" data-motion-target="detail-video" aria-hidden="true" />}
     </MediaFrame>
   );
@@ -54,7 +65,7 @@ function WorkBody({ detail }: { detail: WorkDetail }) {
                 <div key={label}>
                   <dt>{label}</dt>
                   <dd>
-                    {asset && <span className="detail-tool-slot" data-source-asset={asset} data-media-state="provisional" aria-hidden="true" />}
+                    {asset && <SourceImage asset={asset as SourceAssetId} className="detail-tool-slot" />}
                     {value}
                   </dd>
                 </div>

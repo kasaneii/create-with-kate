@@ -75,6 +75,14 @@ test("Playground keeps browser zoom, ignores secondary buttons and never selects
   await expect(field(page)).toHaveAttribute("data-prevented", "0");
   await page.waitForTimeout(300);
   expect(await offset(page)).toEqual({ x: 0, y: 0 });
+  // Firefox applies that zoom (to 90%) per site and keeps it for every later page on this origin in
+  // the same browser, which shifted pointer input in later tests. Restore 100% (Phase 7D.3 closure).
+  // Ctrl+0 does not reach the browser here, so reverse the step with the opposite Ctrl+wheel.
+  await page.keyboard.down("Control");
+  await page.mouse.wheel(0, -100);
+  await page.keyboard.up("Control");
+  await expect.poll(() => page.evaluate(() => innerWidth)).toBe(1440);
+  expect(await offset(page)).toEqual({ x: 0, y: 0 });
 
   // Middle and right buttons do not start a drag.
   for (const button of ["middle", "right"] as const) {

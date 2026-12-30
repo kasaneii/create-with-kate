@@ -284,7 +284,7 @@
   padding-block-start: 10px;
 }
 
-.home-contact-ticker-track > div { flex: none; }
+.home-contact-ticker-track > div { flex: none; overflow: clip; border-radius: 4px; }
 
 /* The source Footer covers the last 170px of the CTA's noninteractive ticker area. */
 .home-page + .site-footer { position: relative; margin-block-start: -170px; }

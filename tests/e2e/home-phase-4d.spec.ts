@@ -36,7 +36,7 @@ test("the booking control has its original destination and a keyboard-accessible
   await booking.focus();
   await expect(booking).toBeFocused();
   await expect(booking.locator(".booking-contact-people")).toBeVisible();
-  await expect(booking.locator("img")).toHaveAttribute("src", /kate-booking-portrait/);
+  await expect(booking.locator("img")).toHaveAttribute("src", /\/media\/people\/kate-booking-portrait-\d+\.webp$/);
 });
 
 test("the compact CTA and footer remain available without animation initialization", async ({ browser, baseURL }) => {

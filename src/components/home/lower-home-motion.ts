@@ -13,7 +13,7 @@ function reveal(mask: HTMLElement, targets: gsap.TweenTarget, distance: number) 
   });
 }
 
-function services(main: HTMLElement, noise: string) {
+function services(main: HTMLElement) {
   const panel = main.querySelector<HTMLElement>(".home-services-panel")!;
   const intro = panel.querySelector("p")!;
   reveal(intro.parentElement!, intro, 160);
@@ -34,8 +34,7 @@ function services(main: HTMLElement, noise: string) {
     scrollTrigger: { trigger: panel.parentElement!, start: "top top", end: "bottom top", scrub: 1.25 },
   });
 
-  if (!noise) return;
-  panel.style.setProperty("--service-grain", noise);
+  // The original noise texture is CSS (asset-050); only its stepped drift waits for visibility.
   let visible = false;
   const sync = () => panel.toggleAttribute("data-visible", visible && !document.hidden);
   const observer = new IntersectionObserver(([entry]) => {
@@ -48,7 +47,6 @@ function services(main: HTMLElement, noise: string) {
     observer.disconnect();
     document.removeEventListener("visibilitychange", sync);
     panel.removeAttribute("data-visible");
-    panel.style.removeProperty("--service-grain");
   };
 }
 
@@ -131,8 +129,8 @@ function testimonials(main: HTMLElement) {
   };
 }
 
-export function animateLowerHome(main: HTMLElement, media: gsap.MatchMedia, normal: string, noise: string) {
-  media.add(normal, () => services(main, noise));
+export function animateLowerHome(main: HTMLElement, media: gsap.MatchMedia, normal: string) {
+  media.add(normal, () => services(main));
   media.add(normal + " and (min-width: 810px)", () => {
     for (const copy of main.querySelectorAll<HTMLElement>(".home-service-copy p")) {
       reveal(copy.parentElement!, copy, 60);

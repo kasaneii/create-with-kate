@@ -41,52 +41,62 @@ export const technologyLinks = [
   {
     "name": "React",
     "href": "https://react.dev/",
-    "asset": "asset-015"
+    "asset": "asset-015",
+    "hoverAsset": "asset-7d-01"
   },
   {
     "name": "Next.js",
     "href": "https://nextjs.org/",
-    "asset": "asset-016"
+    "asset": "asset-016",
+    "hoverAsset": "asset-7d-10"
   },
   {
     "name": "Tailwind CSS",
     "href": "https://tailwindcss.com/",
-    "asset": "asset-017"
+    "asset": "asset-017",
+    "hoverAsset": "asset-7d-02"
   },
   {
     "name": "Figma",
     "href": "https://www.figma.com/",
-    "asset": "asset-018"
+    "asset": "asset-018",
+    "hoverAsset": "asset-7d-11"
   },
   {
     "name": "Bootstrap",
     "href": "https://getbootstrap.com/",
-    "asset": "asset-019"
+    "asset": "asset-019",
+    "hoverAsset": "asset-7d-03"
   },
   {
     "name": "Framer",
     "href": "https://www.framer.com/",
-    "asset": "asset-020"
+    "asset": "asset-020",
+    "hoverAsset": "asset-7d-04"
   },
   {
     "name": "Shopify",
     "href": "https://www.shopify.com/",
-    "asset": "asset-021"
+    "asset": "asset-021",
+    "hoverAsset": "asset-7d-12"
   },
   {
     "name": "WordPress",
     "href": "https://wordpress.com/",
-    "asset": "asset-022"
+    "asset": "asset-022",
+    "hoverAsset": "asset-7d-05"
   },
   {
     "name": "GitHub",
     "href": "https://github.com/",
-    "asset": "asset-023"
+    "asset": "asset-023",
+    "hoverAsset": "asset-7d-06"
   },
   {
     "name": "GSAP",
     "href": "https://gsap.com/",
-    "asset": "asset-024"
+    "asset": "asset-024",
+    "hoverAsset": "asset-7d-07"
   }
 ] as const;
 

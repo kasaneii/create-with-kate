@@ -1,5 +1,9 @@
+import { SourceImage, type SourceAssetId } from "@/components/media/source-image";
 import { HomeSectionHeading } from "./home-section-heading";
 import { workHistory } from "./home-work-data";
+
+// Source note photos by row (the fourth image repeats on the fifth row).
+const photos: readonly SourceAssetId[] = ["asset-058", "asset-059", "asset-060", "asset-061", "asset-061"];
 
 const labels = ["JOURNEY BEHIND", "EXPERIENCE", "CRAFTING IMPACT", "STORY OF GROWTH", "BUILDING BRANDS"];
 
@@ -19,9 +23,9 @@ export function HomeWorkHistory() {
               <p className="home-history-meta">{company}<span className="home-history-date">{dates}</span></p>
             </div>
             <p className="home-history-summary">{summary}</p>
-            <div className="home-history-note" data-media-state="provisional">
-              <div className="home-history-photo home-pending-media" aria-hidden="true">
-                {process.env.NODE_ENV === "development" && <span>Source image pending clearance</span>}
+            <div className="home-history-note">
+              <div className="home-history-photo" aria-hidden="true">
+                <SourceImage asset={photos[index] ?? "asset-061"} className="source-cover" sizes="305px" />
               </div>
               <blockquote>{quote}</blockquote>
             </div>

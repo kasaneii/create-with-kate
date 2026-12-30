@@ -1,15 +1,16 @@
 import type { Metadata } from "next";
-import Image from "next/image";
 import type { ReactNode } from "react";
 import { ActionLink } from "@/components/inner-pages/action-link";
 import { ResumeCopyEmail, ResumeNavigation } from "@/components/inner-pages/resume-controls";
 import { about, contactActions, contract, education, experience, introContact, recommendations, skills, stack, work } from "@/components/inner-pages/resume-data";
 import { SiteHeader } from "@/components/navigation/site-header";
+import { SourceImage, type SourceAssetId } from "@/components/media/source-image";
 import { PhArrowUp, PhArrowUpRight, PhDownloadSimple, PhDribbbleLogo, PhLinkedinLogo, PhLinkSimple, PhMapPin } from "@/components/icons/phosphor";
 import { ResumeSurface } from "./resume-surface";
 import "./resume.css";
+import { socialImages } from "../social-images";
 
-export const metadata: Metadata = { title: "Resume \u2022 Designer & Developer \u2022 Kate Pearzel" };
+export const metadata: Metadata = { title: "Resume \u2022 Designer & Developer \u2022 Kate Pearzel", ...socialImages("resume") };
 
 const email = "hello@katepearzel.com";
 
@@ -46,7 +47,7 @@ function ResumeTimeline({ items, academic = false }: { items: readonly TimelineE
               {academic && <span>{item.date}</span>}
             </div>
             <div className="resume-entry-name">
-              <span className="resume-employer-mark" aria-hidden="true" data-source-asset={item.asset} data-media-state="provisional" />
+              <SourceImage asset={item.asset as SourceAssetId} className="resume-employer-mark" />
               <h3>{item.title}</h3>
               {!academic && <span className="resume-date">{item.date}</span>}
             </div>
@@ -71,7 +72,7 @@ export default function ResumePage() {
           <div className="resume-inner">
             <div className="resume-profile">
               <div className="resume-profile-info">
-                <Image className="resume-portrait" src="/images/kate-booking-portrait.jpg" alt="Kate Pearzel Cayabyab" width={155} height={155} />
+                <SourceImage asset="asset-034" className="resume-portrait" alt="Kate Pearzel Cayabyab" sizes="155px" />
                 <div className="resume-profile-title">
                   <div>
                     <h1 id="resume-name">Kate Pearzel Cayabyab</h1>
@@ -83,9 +84,9 @@ export default function ResumePage() {
               </div>
               <div className="resume-profile-actions">
                 <a href="https://www.katepearzel.com/"><PhLinkSimple /> Visit my portfolio</a>
-                <span role="link" aria-disabled="true" aria-label="Download my cv, unavailable" data-source-asset="asset-294" data-media-state="provisional">
+                <a href="/media/documents/kate-pearzel-cayabyab-cv.pdf" download target="_blank" data-source-asset="asset-294">
                   <PhDownloadSimple className="resume-download-icon" /> Download my cv
-                </span>
+                </a>
               </div>
             </div>
             <div className="resume-profile-links">
@@ -104,7 +105,7 @@ export default function ResumePage() {
           <div className="resume-work-grid">
             {work.map(project => (
               <a className="resume-work-card" key={project.title} href={project.href}>
-                <div className="resume-work-media" aria-hidden="true" data-source-asset={project.asset} data-media-state="provisional" />
+                <div className="resume-work-media" aria-hidden="true"><SourceImage asset={project.asset as SourceAssetId} className="source-cover" sizes="(min-width: 810px) 340px, calc(50vw - 26px)" /></div>
                 <div className="resume-work-content">
                   <div><h3>{project.title}</h3><PhArrowUpRight /></div>
                   <p>{project.description}</p>
@@ -124,7 +125,7 @@ export default function ResumePage() {
             {stack.map(tool => (
               <li key={tool.title}>
                 <a href={tool.href}>
-                  <span className="resume-stack-icon" data-source-asset={tool.asset} data-media-state="provisional" aria-hidden="true" />
+                  <span className="resume-stack-icon" aria-hidden="true"><SourceImage asset={tool.asset as SourceAssetId} /></span>
                   <span>
                     <span className="resume-tool-name">{tool.title}<PhArrowUpRight /></span>
                     <small>{tool.description}</small>

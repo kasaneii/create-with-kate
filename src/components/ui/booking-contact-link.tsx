@@ -1,6 +1,6 @@
 "use client";
 
-import Image from "next/image";
+import type { SourceImageAttributes } from "@/components/media/source-image";
 import { useEffect, useRef, useState, type FocusEvent } from "react";
 
 /**
@@ -14,7 +14,7 @@ type BookingState = "default" | "start" | "end";
 
 const endDelay = 500;
 
-export function BookingContactLink({ href, portrait }: { href: string; portrait: string }) {
+export function BookingContactLink({ href, portrait }: { href: string; portrait: SourceImageAttributes }) {
   const [state, setState] = useState<BookingState>("default");
   const link = useRef<HTMLAnchorElement>(null);
   const timer = useRef<number | undefined>(undefined);
@@ -67,7 +67,8 @@ export function BookingContactLink({ href, portrait }: { href: string; portrait:
       </span>
       <span className="booking-contact-people" aria-hidden="true" data-motion-target="booking-people">
         <span className="booking-contact-avatar">
-          <Image src={portrait} alt="" width={96} height={96} />
+          {/* eslint-disable-next-line @next/next/no-img-element -- pre-optimized static derivatives (D091) */}
+          <img src={portrait.src} srcSet={portrait.srcSet} sizes="96px" width={portrait.width} height={portrait.height} alt="" loading="lazy" decoding="async" data-source-asset="asset-034" />
         </span>
         <span className="booking-contact-plus">+</span>
         <span className="booking-contact-guest"><span>YOU</span></span>

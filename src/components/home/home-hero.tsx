@@ -1,12 +1,7 @@
-import Image from "next/image";
+import { SourceImage, type SourceAssetId } from "@/components/media/source-image";
 
-const projectThumbnails = [
-  "/images/home/hero-project-01.png",
-  "/images/home/hero-project-02.png",
-  "/images/home/hero-project-03.png",
-  "/images/home/hero-project-04.png",
-  "/images/home/hero-project-05.png",
-];
+// Source order of the five Hero thumbnails (the same masters as the project posters).
+const projectThumbnails: SourceAssetId[] = ["asset-006", "asset-054", "asset-057", "asset-055", "asset-056"];
 
 export function HomeHero() {
   return (
@@ -15,15 +10,7 @@ export function HomeHero() {
         <canvas />
         <div className="home-grain" />
       </div>
-      <Image
-        alt=""
-        className="home-hero-art"
-        src="/images/home/hero-gradient.png"
-        width={4000}
-        height={3107}
-        sizes="100vw"
-        loading="eager"
-      />
+      <SourceImage asset="asset-003" className="home-hero-art" sizes="100vw" eager />
       <h1 id="home-title" className="home-title">Create with Kate</h1>
       <div className="home-hero-content">
         <p className="home-statement">
@@ -31,7 +18,7 @@ export function HomeHero() {
           <span>Into Thoughtful </span><em>Designs</em>{" "}<span>Built To Inspire Action</span>
         </p>
         <div className="home-hero-projects" aria-hidden="true">
-          {projectThumbnails.map(src => <Image key={src} src={src} alt="" width={140} height={140} />)}
+          {projectThumbnails.map(asset => <SourceImage key={asset} asset={asset} sizes="140px" />)}
           <span className="home-hero-project-dot" />
         </div>
       </div>
