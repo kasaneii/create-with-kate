@@ -55,6 +55,10 @@ export const test = base.extend<{ browserErrors: void }>({
     let navigations = 0;
     const requestedDuring = new Map<string, number>();
     const interrupted = new Set<string>();
+    // Phase 7D.4B (D095): Firefox reports a showreel download that a resize, reload or navigation
+    // supersedes as NS_BINDING_ABORTED. Only same-origin /media/video/ files are set aside, and each is
+    // fetched again after the test and must arrive complete.
+    const interruptedVideos = new Set<string>();
     page.on("framenavigated", frame => { if (frame === page.mainFrame()) navigations++; });
     page.on("request", request => {
       if (request.resourceType() === "image" && request.url().startsWith(baseURL ?? "")) requestedDuring.set(request.url(), navigations);
@@ -79,6 +83,12 @@ export const test = base.extend<{ browserErrors: void }>({
       const browserCanceled = reason === "net::ERR_ABORTED"
         || (reason === "NS_BINDING_ABORTED" && resource === "image")
         || (reason === "Load request cancelled" && (resource === "image" || resource === "font"));
+      const videoCanceled = browserName === "firefox" && reason === "NS_BINDING_ABORTED" && resource === "media"
+        && request.url().startsWith(baseURL ?? "") && /^\/media\/video\/[\w.-]+\.mp4$/.test(new URL(request.url()).pathname);
+      if (videoCanceled) {
+        interruptedVideos.add(request.url());
+        return;
+      }
       if (request.url().startsWith(baseURL ?? "") && !browserCanceled) {
         errors.push("request: " + request.url() + " " + reason);
       }
@@ -91,7 +101,15 @@ export const test = base.extend<{ browserErrors: void }>({
       const problem = page.isClosed() ? "page closed before verification" : await verifyLocalImage(page, url).catch(error => String(error));
       if (problem) errors.push("console: interrupted image failed verification (" + problem + "): " + url);
     }
-    await testInfo.attach("browser-errors", { body: JSON.stringify({ errors, verifiedInterruptedImages: [...interrupted] }, null, 2), contentType: "application/json" });
+    for (const url of interruptedVideos) {
+      const response = await page.request.get(url).catch(() => null);
+      const length = Number(response?.headers()["content-length"] ?? -1);
+      const body = response?.ok() ? await response.body() : null;
+      if (!response?.ok() || response.headers()["content-type"] !== "video/mp4" || !body || body.length !== length) {
+        errors.push("request: interrupted video failed verification: " + url);
+      }
+    }
+    await testInfo.attach("browser-errors", { body: JSON.stringify({ errors, verifiedInterruptedImages: [...interrupted], verifiedInterruptedVideos: [...interruptedVideos] }, null, 2), contentType: "application/json" });
     expect(errors, "Unexpected console, hydration or application resource errors").toEqual([]);
   }, { auto: true }],
 });

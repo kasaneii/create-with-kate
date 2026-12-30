@@ -14,7 +14,7 @@ test("the next three sections keep their source order and links", async ({ page 
   await expect(page.locator(".home-testimonial-card blockquote")).toHaveCount(6);
   await expect(page.locator("main canvas")).toHaveCount(1);
   await expect(page.locator(".home-color-field canvas")).toHaveCount(1);
-  await expect(page.locator("main video, main iframe")).toHaveCount(0);
+  await expect(page.locator("main video:not(.showreel-video), main iframe")).toHaveCount(0);
 });
 
 test("new section text is available without script or motion", async ({ browser, baseURL }) => {

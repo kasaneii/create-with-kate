@@ -3306,10 +3306,13 @@
    ],
    "localPath": "docs/migration/references/assets/videos/f9539380c826bf83.mp4",
    "localPresent": true,
-   "productionPath": null,
-   "integrationStatus": "preserved, not placed",
+   "productionPath": "public/media/video/showreel-1080p.mp4",
+   "integrationStatus": "integrated",
    "liveReferencedOn2026-12-28": true,
-   "dimensions": null,
+   "dimensions": {
+    "width": 1920,
+    "height": 1080
+   },
    "bytes": 50130642,
    "sha256": "f9539380c826bf837e3cadda4f22b67d9a05c4020721afd495ac4f7ed5588f01",
    "format": "mp4",
@@ -3319,10 +3322,10 @@
    "rightsCategory": "Client project imagery/video candidate",
    "rightsStatus": "cleared (D091 owner confirmation)",
    "recommendedRecovery": "none needed: original already preserved locally (verify SHA-256 before use)",
-   "proposedDestination": "public/videos/ (or approved media host)",
+   "proposedDestination": "public/media/video/ (D094)",
    "recordType": "physical file",
    "availability": "local file",
-   "integration": "saved, not placed",
+   "integration": "integrated (Phase 7D.4B)",
    "qualityClass": "original upload (local)",
    "originalOrDerivative": "original",
    "rightsClearance": "cleared for publication",
@@ -3333,7 +3336,68 @@
    "referencedRoutes": 1,
    "masterArchivePath": "C:/Users/Pearzel/Documents/Portfolio Assets/create-with-kate/03-video-originals/asset-052.mp4",
    "archiveRole": "master",
-   "rightsDecision": "D091"
+   "rightsDecision": "D091",
+   "productionPaths": [
+    "public/media/video/showreel-720p.mp4",
+    "public/media/video/showreel-1080p.mp4",
+    "public/media/home/showreel-poster-frame72-640.webp",
+    "public/media/home/showreel-poster-frame72-1280.webp",
+    "public/media/home/showreel-poster-frame72-1920.webp"
+   ],
+   "productionSettings": {
+    "video": [
+     {
+      "path": "public/media/video/showreel-720p.mp4",
+      "bytes": 7636175,
+      "sha256": "08f70b4c46f1a1740fd1fd41f1f78bb900ce35b57bc8dfd0262defd0e89800e6",
+      "derivedFrom": "09-production-optimized/showreel/showreel-720p60-h264-crf22.mp4",
+      "settings": "-vf scale=1280:720:flags=lanczos -crf 22 -level 3.2 libx264 -preset slow -profile:v high -pix_fmt yuv420p -g 120 -bf 3 -x264-params aq-mode=3 -movflags +faststart -an -map_metadata -1 -fps_mode passthrough"
+     },
+     {
+      "path": "public/media/video/showreel-1080p.mp4",
+      "bytes": 14124475,
+      "sha256": "ca1bc12a0e185bafae4fe13b4ae6286ba1454b6202826dcf2e6009f070791079",
+      "derivedFrom": "09-production-optimized/showreel/showreel-1080p60-h264-crf23.mp4",
+      "settings": "-crf 23 -level 4.2 libx264 -preset slow -profile:v high -pix_fmt yuv420p -g 120 -bf 3 -x264-params aq-mode=3 -movflags +faststart -an -map_metadata -1 -fps_mode passthrough"
+     }
+    ],
+    "poster": {
+     "source": "C:/Users/Pearzel/Documents/Portfolio Assets/create-with-kate/09-production-optimized/showreel/poster/asset-052-frame-0072.png",
+     "sourceSha256": "cd607efd68f87ce701d361f71bf6af8df9a766ca4ce3be8efcce198c51714aba",
+     "frame": 72,
+     "time": 1.2,
+     "format": "webp",
+     "quality": 90,
+     "widths": [
+      640,
+      1280,
+      1920
+     ],
+     "files": [
+      {
+       "path": "public/media/home/showreel-poster-frame72-640.webp",
+       "bytes": 16054,
+       "sha256": "0478a4e47ddddb22b6dd0639e384017166c98accbb3d104ee661596389138913"
+      },
+      {
+       "path": "public/media/home/showreel-poster-frame72-1280.webp",
+       "bytes": 29282,
+       "sha256": "4f3bd665d48272494fce3421a240abf2e49053340fedac14f484e7cbc27025df"
+      },
+      {
+       "path": "public/media/home/showreel-poster-frame72-1920.webp",
+       "bytes": 40578,
+       "sha256": "02c788647cc36a8e225ef5aefb69b9bac2223d15dceb1316bc13a5540f2e4a3f"
+      }
+     ],
+     "superseded": {
+      "decision": "D095",
+      "source": "09-production-optimized/showreel/poster/asset-052-frame-0000.png (archived; its three WebP derivatives were removed from public/media)"
+     }
+    }
+   },
+   "productionPlacement": "Homepage Showreel: 1080p at viewports 810px and wider, 720p below or when the browser reports a reduced-data preference; representative frame-72 poster; lazy, muted, looping, inline (D094, D095)",
+   "integrationNote": "Phase 7D.4B (D094): renditions are the approved Phase 7D.4A candidates (D093) copied byte for byte from 09-production-optimized/showreel; the master is unchanged. The WebM and the CRF 20/26 candidates stay archived and are not published."
   },
   {
    "id": "asset-053",
@@ -21572,11 +21636,12 @@
   },
   "byIntegration": {
    "integrated (Phase 7D.3)": 236,
-   "saved, not placed": 71,
+   "saved, not placed": 70,
    "reference only": 47,
    "placeholder-backed": 28,
    "integrated": 23,
-   "archived, not placed": 2
+   "archived, not placed": 2,
+   "integrated (Phase 7D.4B)": 1
   },
   "byQualityClass": {
    "original upload (local)": 239,
@@ -21686,6 +21751,39 @@
    "derivativeBytes": 40563453,
    "derivativeFilesInPublicMedia": 673,
    "changeFrom404": "404 records at the Phase 7D.2 closure; Phase 7D.3 added asset-7d-10, asset-7d-11 and asset-7d-12 (three technology hover logos recovered from the live site, D091) = 407. Responsive variants are not counted as records."
+  },
+  "phase7d4b": {
+   "decision": "D094",
+   "date": "2026-12-30",
+   "integratedRecords": 260,
+   "intentionallyNotRendered": 72,
+   "intentionallyNotRenderedByCategoryChange": {
+    "video": -1
+   },
+   "placeholderBackedRecords": 28,
+   "missingVideoRecords": 28,
+   "showreelFiles": {
+    "video": [
+     "/media/video/showreel-720p.mp4",
+     "/media/video/showreel-1080p.mp4"
+    ],
+    "poster": [
+     "/media/home/showreel-poster-frame72-640.webp",
+     "/media/home/showreel-poster-frame72-1280.webp",
+     "/media/home/showreel-poster-frame72-1920.webp"
+    ],
+    "bytes": 21846564
+   },
+   "derivativeFiles": 679,
+   "derivativeBytes": 62410017,
+   "note": "asset-052 (homepage showreel) moved from 'saved, not placed' to integrated. Record count unchanged (407); the poster is a derivative of asset-052, not a new record.",
+   "closure": {
+    "decision": "D095",
+    "poster": "frame 72 replaces frame 0",
+    "publicMediaFiles": 679,
+    "publicMediaBytes": 62662244,
+    "fileCountReconciliation": "679 provenance files = 678 under public/media + src/app/icon.png (the favicon is a Next metadata file outside public/media). public/media on disk = those 678 + provenance.json = 679 files. The media test counts the 678 recorded files under public/media and excludes provenance.json (the record itself) and src/app/icon.png (outside public/media; covered by the favicon test)."
+   }
   }
  },
  "updatedAt": "2026-12-30"

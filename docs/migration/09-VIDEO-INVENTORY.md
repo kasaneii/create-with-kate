@@ -6,6 +6,19 @@ Review: 2026-12-10. **Correction:** iframe inspection verified 28 distinct Mux p
 
 The owner requires all 15 previously identified videos and forbids screenshot/placeholder/generic substitutions. The additional 13 are source functionality requiring export mapping and owner confirmation; they must not be silently omitted. [video-inventory.json](video-inventory.json) has every requested field and every observed page/section use at desktop/mobile sizes.
 
+## Phase 7D.4B status (D094, closed under D095)
+
+video-direct-01 (asset-052, the homepage showreel) now plays from local files: `public/media/video/showreel-1080p.mp4` (H.264 CRF 23, 14.1 MB, 810px and wider) and `showreel-720p.mp4` (H.264 CRF 22, 7.6 MB, below 810px). Both are byte-identical copies of the Phase 7D.4A candidates (D093). The master is unchanged.
+
+Playback differs from the "Already preserved direct MP4" table below, as approved:
+- the files are progressive (faststart);
+- loading is lazy (the source preloads the full file);
+- there is a poster: frame 72, the settled opening text (D095; the source has none);
+- 720p is chosen at every width when the browser explicitly reports a reduced-data preference (D095);
+- playback is paused under reduced motion, with a play/pause control (the source keeps playing).
+
+Looping, muted, inline playback, `object-fit: contain` and pausing off-screen are unchanged. The 28 Mux records are untouched. See the [Phase 7D.4B report](PHASE-7D4B-REPORT.md).
+
 ## Status groups
 
 - Downloaded and validated: video-direct-01, homepage showreel, 50,130,642 bytes; published MP4 container/hash validated, 1920×1080 and 31.583333 seconds measured from source playback.

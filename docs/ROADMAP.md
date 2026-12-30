@@ -122,7 +122,10 @@ Status: read-only discovery and planning audit authorized under D087. Recovery, 
 - [x] Reference backup to an approved destination with SHA-256 and restore verification (local, D088). A second copy on an external disk is outstanding.
 - [x] Master asset archive outside the repository, the nine missing assets recovered for archival, portable tools, and the Phosphor icons integrated (Phase 7D.2, D089; approved and closed under D090 with the final hover and colour corrections).
 - [x] Image and artwork optimization and integration (Phase 7D.3, D091; approved and closed under D092): 236 assets render from pre-built local derivatives (674 files, 40.56 MB), no runtime image optimizer. Videos and fonts remain separate gates.
-- [ ] Video recovery (Phase 7D.4): prepared only ([readiness](migration/PHASE-7D4-VIDEO-READINESS.md)); needs owner exports or a decision, and its own instruction.
+- [ ] Video recovery (Phase 7D.4): prepared only ([readiness](migration/PHASE-7D4-VIDEO-READINESS.md)); needs owner exports or a decision, and its own instruction. Phase 7D.4A (D093): showreel candidates encoded and archived, integration proposed, export checklist ready ([report](migration/PHASE-7D4A-REPORT.md)); approved under D094.
+- [x] Homepage showreel integration (Phase 7D.4B, D094; approved and closed under D095): native lazy video, 1080p/720p with a reduced-data choice, a frame-72 poster ([report](migration/PHASE-7D4B-REPORT.md)), committed as "feat: integrate optimized responsive homepage showreel".
+- [ ] Mux video recovery (Phase 7D.4C): authorized under D095 (28 videos from public streams, no access bypass, masters validated, no bulk encoding or integration); waits for the detailed instruction.
+- [ ] **Required (D095):** a complete full-suite re-run (all specs, three engines, development and production) in Phase 7D.7 and again in Phase 9.
 - [ ] Approved optimization and integration of rights-cleared images, fonts, documents and videos, with untouched masters kept separately.
 
 ## Phase 8 — SEO, Accessibility and Performance Optimization
@@ -131,6 +134,8 @@ Dependencies: stable routes, content, and interactions.
 - [ ] Audit semantics, labels, headings, keyboard navigation, focus, alternatives, and contrast.
 - [ ] Resolve agreed accessibility issues and document approved parity exceptions.
 - [ ] Measure loading, media/font delivery, layout shift, and client script impact.
+- [ ] **Required (D095):** an accessible pause/play control for the showreel for all visitors (WCAG 2.2.2): mouse, touch and keyboard; accessible name and visible focus; preserves explicit pauses; discoverable; no layout shift; no interference with the expansion; matches the design system. Audit all other automatically moving or looping content too.
+- [ ] Evaluate whether a lower-bandwidth showreel rendition is needed for links below about 2 Mb/s (D095; 720p stalls at 1.6 Mb/s).
 - [ ] Optimize within the approved visual/functional requirements and confirm production build.
 Deliverables: SEO/accessibility/performance findings, measured results, Phase 8 report.
 Checkpoint: approve optimization results and release criteria before final QA.
@@ -150,6 +155,7 @@ Checkpoint: owner signs off final QA; merge, deployment, and DNS require explici
 
 ## Phase 10 — Vercel Deployment and Domain Migration
 Dependencies: approved final QA and explicit hosting, merge/deployment, and DNS authorization.
+Hosting direction (D095): Cloudflare Pages + Cloudflare R2 preferred, subject to the verification list in the [Phase 7D.4B report, section 12.5](migration/PHASE-7D4B-REPORT.md); Vercel Pro is the fallback. The phase title is kept for history.
 - [ ] Verify plan eligibility/cost and approved repository/build/environment settings.
 - [ ] Configure authorized preview/production deployment and confirm build output.
 - [ ] Document current domain/DNS state and rollback before changes.

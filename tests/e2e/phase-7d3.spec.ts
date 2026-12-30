@@ -70,12 +70,13 @@ test("every published media file is served complete, and every image decodes in 
   const files = Object.values(provenance).flatMap(entry => entry.files)
     .map(file => ({ url: file.path.replace(/^public/, ""), bytes: file.bytes }))
     .filter(file => file.url.startsWith("/media/"));
-  // Every file in public/media except provenance.json itself is a recorded derivative (673 at the 7D.3 closure).
+  // Every file in public/media except provenance.json itself is a recorded derivative (673 at the 7D.3 closure;
+  // 678 after Phase 7D.4B added the two showreel renditions and three poster widths, D094).
   const onDisk = readdirSync("public/media", { recursive: true, withFileTypes: true })
     .filter(entry => entry.isFile() && entry.name !== "provenance.json")
     .map(entry => "/" + path.relative("public", path.join(entry.parentPath, entry.name)).replaceAll("\\", "/"));
   expect(files.map(file => file.url).sort()).toEqual(onDisk.sort());
-  expect(files.length).toBe(673);
+  expect(files.length).toBe(678);
   await settle(page, "/resume");
   for (const { url, bytes } of files) {
     if (/\.(webp|jpg|png|svg)$/.test(url)) expect.soft(await verifyLocalImage(page, url), url).toBeNull();

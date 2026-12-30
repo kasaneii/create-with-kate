@@ -2534,6 +2534,56 @@
         192
       ],
       "placement": "Booking portrait: 64px booking link, 96px booking card, 155px resume portrait"
+    },
+    {
+      "asset": "asset-052",
+      "key": "asset-052-poster",
+      "group": "home",
+      "name": "showreel-poster-frame72",
+      "widths": [
+        640,
+        1280
+      ],
+      "maxWidth": 1920,
+      "quality": 90,
+      "source": {
+        "archivePath": "09-production-optimized/showreel/poster/asset-052-frame-0072.png",
+        "sha256": "cd607efd68f87ce701d361f71bf6af8df9a766ca4ce3be8efcce198c51714aba",
+        "note": "Frame 72 (1.200 s) of the showreel master, the middle of the still span after the 'LET'S CREATE SOMETHING SPECIAL TOGETHER' entrance settles (frames 62-84), extracted losslessly with the portable FFmpeg (BT.601 limited-to-full RGB, the closest standard conversion to how Chromium and Firefox display the untagged video) (D095). Replaces the plain frame-0 poster (D094), whose source stays archived."
+      },
+      "placement": "Homepage Showreel poster: representative frame with the complete opening text (shown until the lazy video has a frame, under reduced motion and on failure)"
+    },
+    {
+      "asset": "asset-052",
+      "key": "asset-052",
+      "group": "video",
+      "name": "showreel",
+      "mode": "video",
+      "duration": 31.583333,
+      "frameRate": 60,
+      "renditions": [
+        {
+          "file": "showreel-720p.mp4",
+          "minWidth": 0,
+          "width": 1280,
+          "height": 720,
+          "type": "video/mp4",
+          "archivePath": "09-production-optimized/showreel/showreel-720p60-h264-crf22.mp4",
+          "sha256": "08f70b4c46f1a1740fd1fd41f1f78bb900ce35b57bc8dfd0262defd0e89800e6",
+          "settings": "-vf scale=1280:720:flags=lanczos -crf 22 -level 3.2 libx264 -preset slow -profile:v high -pix_fmt yuv420p -g 120 -bf 3 -x264-params aq-mode=3 -movflags +faststart -an -map_metadata -1 -fps_mode passthrough"
+        },
+        {
+          "file": "showreel-1080p.mp4",
+          "minWidth": 810,
+          "width": 1920,
+          "height": 1080,
+          "type": "video/mp4",
+          "archivePath": "09-production-optimized/showreel/showreel-1080p60-h264-crf23.mp4",
+          "sha256": "ca1bc12a0e185bafae4fe13b4ae6286ba1454b6202826dcf2e6009f070791079",
+          "settings": "-crf 23 -level 4.2 libx264 -preset slow -profile:v high -pix_fmt yuv420p -g 120 -bf 3 -x264-params aq-mode=3 -movflags +faststart -an -map_metadata -1 -fps_mode passthrough"
+        }
+      ],
+      "placement": "Homepage Showreel video: 1080p at viewports 810px and wider, 720p below (D094)"
     }
   ]
 }

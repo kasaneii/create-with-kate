@@ -10,7 +10,9 @@ test("home sections and project destinations follow the approved order", async (
   for (const route of ["sevendollarsites", "alex-carter", "the-builder-brand", "lumenvoice"]) {
     await expect(page.locator('.home-recent-preview[href="/work/' + route + '"]')).toBeVisible();
   }
-  await expect(page.locator("main video, main iframe, main canvas:not(.home-color-field canvas)")).toHaveCount(0);
+  await expect(page.locator("main video:not(.showreel-video), main iframe, main canvas:not(.home-color-field canvas)")).toHaveCount(0);
+  // Phase 7D.4B (D094): the showreel is the only delivered video; the project videos stay pending.
+  await expect(page.locator("main video.showreel-video")).toHaveCount(1);
   await expect(page.locator(".home-color-field canvas")).toHaveCount(1);
 });
 

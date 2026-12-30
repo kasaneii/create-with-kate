@@ -472,6 +472,17 @@
     "width": 400,
     "height": 400
   },
+  "asset-052-poster": {
+    "base": "/media/home/showreel-poster-frame72",
+    "ext": "webp",
+    "widths": [
+      640,
+      1280,
+      1920
+    ],
+    "width": 1920,
+    "height": 1080
+  },
   "asset-053": {
     "base": "/media/social/home",
     "ext": "jpg",

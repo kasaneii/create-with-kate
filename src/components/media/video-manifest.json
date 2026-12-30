@@ -1,0 +1,25 @@
+{
+  "asset-052": {
+    "asset": "asset-052",
+    "duration": 31.583333,
+    "frameRate": 60,
+    "sources": [
+      {
+        "src": "/media/video/showreel-720p.mp4",
+        "minWidth": 0,
+        "width": 1280,
+        "height": 720,
+        "bytes": 7636175,
+        "type": "video/mp4"
+      },
+      {
+        "src": "/media/video/showreel-1080p.mp4",
+        "minWidth": 810,
+        "width": 1920,
+        "height": 1080,
+        "bytes": 14124475,
+        "type": "video/mp4"
+      }
+    ]
+  }
+}

@@ -76,3 +76,13 @@ export function PhDribbbleLogo(props: PhosphorIconProps) {
 export function PhLinkedinLogo(props: PhosphorIconProps) {
   return <PhosphorIcon {...props} d="M216,24H40A16,16,0,0,0,24,40V216a16,16,0,0,0,16,16H216a16,16,0,0,0,16-16V40A16,16,0,0,0,216,24Zm0,192H40V40H216V216ZM96,112v64a8,8,0,0,1-16,0V112a8,8,0,0,1,16,0Zm88,28v36a8,8,0,0,1-16,0V140a20,20,0,0,0-40,0v36a8,8,0,0,1-16,0V112a8,8,0,0,1,15.79-1.78A36,36,0,0,1,184,140ZM100,84A12,12,0,1,1,88,72,12,12,0,0,1,100,84Z" />;
 }
+
+/** play-fill (fill): Homepage Showreel play control (reduced motion, or when autoplay is refused). */
+export function PhPlayFill(props: PhosphorIconProps) {
+  return <PhosphorIcon {...props} d="M240,128a15.74,15.74,0,0,1-7.6,13.51L88.32,229.65a16,16,0,0,1-16.2.3A15.86,15.86,0,0,1,64,216.13V39.87a15.86,15.86,0,0,1,8.12-13.82,16,16,0,0,1,16.2.3L232.4,114.49A15.74,15.74,0,0,1,240,128Z" />;
+}
+
+/** pause-fill (fill): Homepage Showreel pause control. */
+export function PhPauseFill(props: PhosphorIconProps) {
+  return <PhosphorIcon {...props} d="M216,48V208a16,16,0,0,1-16,16H160a16,16,0,0,1-16-16V48a16,16,0,0,1,16-16h40A16,16,0,0,1,216,48ZM96,32H56A16,16,0,0,0,40,48V208a16,16,0,0,0,16,16H96a16,16,0,0,0,16-16V48A16,16,0,0,0,96,32Z" />;
+}

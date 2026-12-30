@@ -66,7 +66,7 @@ test("hover and keyboard reveal independently of media and leave card geometry u
   await page.mouse.move(0, 0);
   await expect(video).toHaveCSS("opacity", "0");
   await expect.poll(async () => (await matrix(poster)).scale).toBeCloseTo(1.1, 6);
-  await expect(page.locator("main video, main iframe")).toHaveCount(0);
+  await expect(page.locator("main video:not(.showreel-video), main iframe")).toHaveCount(0);
   await link.focus();
   await page.keyboard.press("Enter");
   await expect(page).toHaveURL(/\/work\/sevendollarsites$/);

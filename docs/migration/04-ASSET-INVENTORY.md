@@ -37,6 +37,20 @@ The initial 15-reference list remains in asset-manifest.json as historical evide
 ## Final review correction and rights/storage disposition
 Current video scope and every requested playback field are in [09-VIDEO-INVENTORY.md](09-VIDEO-INVENTORY.md). The original 296 downloads remain unchanged; 13 additional posters are in evidence/additional-video-metadata.json and references/video-posters/. Rights and font provenance are separately classified in [11-RIGHTS-REVIEW.md](11-RIGHTS-REVIEW.md). Rights isolation can allow initialization after authorization; production use still requires clearance. Updated storage/category totals are in [10-STORAGE-PLAN.md](10-STORAGE-PLAN.md). Earlier byte counts in this document describe the original snapshot.
 
+## Phase 7D.4B showreel integration (D094, closed under D095)
+
+The homepage showreel (asset-052) is integrated:
+- **Video:** the two approved Phase 7D.4A renditions, copied byte for byte from `09-production-optimized/showreel`, at `public/media/video/showreel-1080p.mp4` (14,124,475 bytes, 810px and wider) and `showreel-720p.mp4` (7,636,175 bytes, below 810px).
+- **Poster:** three WebP widths of the representative frame 72 at `public/media/home/showreel-poster-frame72-*.webp` (85,914 bytes in total; D095). The frame-0 poster source stays archived, and its derivatives were removed.
+
+Totals after integration:
+- Integrated records: 260.
+- Intentionally not rendered: 72 (the showreel MP4 is no longer in that group).
+- Production derivatives: 679 files, 62.41 MB.
+- `public/media`: 62.66 MB (678 derivatives + `provenance.json`; the 679th derivative is `src/app/icon.png`).
+
+The 28 project videos are unchanged. See the [Phase 7D.4B report](PHASE-7D4B-REPORT.md) and `summary.phase7d4b`.
+
 ## Phase 7D.3 status (D091, closed under D092) — read this before the tables below
 
 D091 records the owner's confirmation that every original portfolio asset is theirs or authorized, and removes the per-asset permission gates. D092 approved and closed Phase 7D.3.
@@ -67,7 +81,7 @@ Still open after 7D.3:
 
 | Item | Status |
 | --- | --- |
-| 28 project videos, the showreel, their Mux posters | Mandatory video gate unchanged. Slots stay provisional; no stream reconstruction. Prepared in [PHASE-7D4-VIDEO-READINESS.md](PHASE-7D4-VIDEO-READINESS.md). |
+| 28 project videos and their Mux posters (the showreel is integrated under D094) | Mandatory video gate unchanged. Slots stay provisional; no stream reconstruction. Prepared in [PHASE-7D4-VIDEO-READINESS.md](PHASE-7D4-VIDEO-READINESS.md). |
 | Fonts | OFL families keep D042; General Sans still needs the official ITF package. |
 | Work listing spinner (asset-7d-09) | Archived, not placed: the source keeps it invisible because all projects load at once. |
 | asset-002 | Archived, not placed: quantized copy of asset-053, which the Work detail pages inherit. |

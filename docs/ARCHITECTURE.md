@@ -46,7 +46,7 @@ Six top-level routes cover Home, Work, Case Studies, Playground, Resume and Cont
 
 ## Asset foundation
 
-Cleared local imagery lives under public/media as pre-built responsive derivatives (scripts/media/build-media.mjs, provenance in public/media/provenance.json); WOFF2 files live under public/fonts with source and rights records. src/types/assets.ts requires dimensions, provenance and rights clearance. Original files remain untouched locally.
+Cleared local imagery lives under public/media as pre-built responsive derivatives (scripts/media/build-media.mjs, provenance in public/media/provenance.json); WOFF2 files live under public/fonts with source and rights records. src/types/assets.ts requires dimensions, provenance and rights clearance. Original files remain untouched locally. Video renditions (Phase 7D.4B, D094) are copied unchanged from the archive into public/media/video and listed in src/components/media/video-manifest.json. src/components/media/video-sources.ts resolves their URLs, prefixing the optional build-time MEDIA_ORIGIN (a bare https origin, unset by default) so they can move to another static host without component changes.
 
 Use next/image for suitable raster images with explicit dimensions or a reserved aspect-ratio container and measured sizes. Preserve source crop/object-position, responsive variants, quality and original gradient artwork. SVGs require individual review; do not execute untrusted markup or ship the HTML-bearing foreignObject snapshot.
 
